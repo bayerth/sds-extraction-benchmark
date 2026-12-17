@@ -1,0 +1,72 @@
+{
+  "World_Accidental_Release_Measures": {
+    "Personal_Precautions": [
+      {
+        "Source_Headings": [
+          "Personal precautions, protective equipment and emergency procedures",
+          "For non-emergency personnel"
+        ],
+        "Text": [
+          "Avoid contact with skin, eyes and clothes. Do not breathe vapour/spray. Avoidance of ignition sources."
+        ],
+        "Audience": "non_emergency_personnel"
+      }
+    ],
+    "Environmental_Precautions": [
+      {
+        "Source_Headings": [
+          "Environmental precautions"
+        ],
+        "Text": [
+          "Keep away from drains, surface and ground water. Retain contaminated washing water and dispose of it."
+        ]
+      }
+    ],
+    "Containment": [
+      {
+        "Source_Headings": [
+          "Methods and material for containment and cleaning up",
+          "Advice on how to contain a spill"
+        ],
+        "Text": [
+          "Covering of drains."
+        ]
+      }
+    ],
+    "Cleaning_Up": [
+      {
+        "Source_Headings": [
+          "Methods and material for containment and cleaning up",
+          "Advice on how to clean up a spill"
+        ],
+        "Text": [
+          "Absorb with liquid-binding material (sand, diatomaceous earth, acid- or universal binding agents)."
+        ]
+      }
+    ],
+    "References_to_Other_Sections": [
+      {
+        "Source_Headings": [
+          "Reference to other sections"
+        ],
+        "Text": [
+          "Hazardous combustion products: see section 5. Personal protective equipment: see section 8. Incompatible materials: see section 10. Disposal considerations: see section 13."
+        ]
+      }
+    ],
+    "Other_Information": [
+      {
+        "Source_Headings": [
+          "Methods and material for containment and cleaning up",
+          "Other information relating to spills and releases"
+        ],
+        "Text": [
+          "Place in appropriate containers for disposal. Ventilate affected area."
+        ],
+        "Context": [
+          "Other information relating to spills and releases"
+        ]
+      }
+    ]
+  }
+}

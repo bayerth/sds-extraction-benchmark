@@ -1,0 +1,24 @@
+{
+  "Identifiers": {
+    "Names": [
+      {
+        "Type": "Product_Name",
+        "Name": "ecovio® PS1606",
+        "Language": "de",
+        "Sequence": 1
+      }
+    ],
+    "Numbers": [
+      {
+        "Type": "Version",
+        "Number": "7.0",
+        "Sequence": 1
+      },
+      {
+        "Type": "SDS_Number",
+        "Number": "30605083/SDS_GEN_DE/DE",
+        "Sequence": 2
+      }
+    ]
+  }
+}

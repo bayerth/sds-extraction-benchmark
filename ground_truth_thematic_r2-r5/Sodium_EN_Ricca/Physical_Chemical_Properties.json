@@ -1,0 +1,84 @@
+{
+  "Physical_Chemical_Properties": {
+    "General": {
+      "Physical_State": [
+        {
+          "Value": "Liquid"
+        }
+      ],
+      "Color": [
+        {
+          "Value": "Colorless"
+        }
+      ],
+      "Odor": [
+        {
+          "Value": "Odorless"
+        }
+      ],
+      "Odor_Threshold": [
+        {
+          "Status": "no_data"
+        }
+      ]
+    },
+    "Phase_Transitions": {
+      "Melting_Point": [
+        {
+          "Unit": "°C",
+          "Value": "0.0"
+        }
+      ],
+      "Boiling_Point": [
+        {
+          "Unit": "°C",
+          "Value": "100",
+          "Other_Information": "- 100°C"
+        }
+      ],
+      "Vapor_Pressure": [
+        {
+          "Status": "not_applicable",
+          "Status_Text": "Not Applicable."
+        }
+      ],
+      "Partition_Coefficient_n-Octanol/Water": [
+        {
+          "Status": "no_data",
+          "Status_Text": "Data not available."
+        }
+      ],
+      "Evaporation_Rate": [
+        {
+          "Status": "no_data",
+          "Status_Text": "Data not available."
+        }
+      ]
+    },
+    "Solutions": {
+      "Solubility_in_Water": [
+        {
+          "Assessment": "Miscible"
+        }
+      ],
+      "pH": [
+        {
+          "Value": "> 12"
+        }
+      ]
+    },
+    "Density": {
+      "Relative_Density": [
+        {
+          "Value": "1.00"
+        }
+      ],
+      "Relative_Vapor_Density": [
+        {
+          "Status_Text": "Data not available.",
+          "Status": "no_data"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,729 @@
+1/660 USD 0.000853344 / 3.22 qwen4-images-zs.SDS_Acetone_DE-EN_Roth_T906.DE_TRGS_510_Storage_class
+2/660 USD 0.001200408 / 3.22 qwen4-text-zs.SDS_Acetone_DE-EN_Roth_T906.DE_TRGS_510_Storage_class
+3/660 USD 0.002057712 / 3.22 qwen4-images-ss.SDS_Acetone_DE-EN_Roth_T906.DE_TRGS_510_Storage_class
+4/660 USD 0.002911320 / 3.22 qwen4-images-cot.SDS_Acetone_DE-EN_Roth_T906.DE_TRGS_510_Storage_class
+5/660 USD 0.003262344 / 3.22 qwen4-text-ss.SDS_Acetone_DE-EN_Roth_T906.DE_TRGS_510_Storage_class
+6/660 USD 0.003610392 / 3.22 qwen4-text-cot.SDS_Acetone_DE-EN_Roth_T906.DE_TRGS_510_Storage_class
+7/660 USD 0.004530408 / 3.22 qwen4-images-zs.SDS_Acetone_DE-EN_Roth_T906.Identifiers
+8/660 USD 0.004977408 / 3.22 qwen4-text-zs.SDS_Acetone_DE-EN_Roth_T906.Identifiers
+9/660 USD 0.005905992 / 3.22 qwen4-images-ss.SDS_Acetone_DE-EN_Roth_T906.Identifiers
+10/660 USD 0.006825696 / 3.22 qwen4-images-cot.SDS_Acetone_DE-EN_Roth_T906.Identifiers
+11/660 USD 0.007243392 / 3.22 qwen4-text-ss.SDS_Acetone_DE-EN_Roth_T906.Identifiers
+12/660 USD 0.007658112 / 3.22 qwen4-text-cot.SDS_Acetone_DE-EN_Roth_T906.Identifiers
+13/660 USD 0.008568432 / 3.22 qwen4-images-zs.SDS_Acetone_DE-EN_Roth_T906.Physical_Chemical_Properties
+14/660 USD 0.009064056 / 3.22 qwen4-text-zs.SDS_Acetone_DE-EN_Roth_T906.Physical_Chemical_Properties
+15/660 USD 0.009983640 / 3.22 qwen4-images-ss.SDS_Acetone_DE-EN_Roth_T906.Physical_Chemical_Properties
+16/660 USD 0.010894944 / 3.22 qwen4-images-cot.SDS_Acetone_DE-EN_Roth_T906.Physical_Chemical_Properties
+17/660 USD 0.011391480 / 3.22 qwen4-text-ss.SDS_Acetone_DE-EN_Roth_T906.Physical_Chemical_Properties
+18/660 USD 0.011886504 / 3.22 qwen4-text-cot.SDS_Acetone_DE-EN_Roth_T906.Physical_Chemical_Properties
+19/660 USD 0.012797784 / 3.22 qwen4-images-zs.SDS_Acetone_DE-EN_Roth_T906.Safety_Related_Properties
+20/660 USD 0.013237200 / 3.22 qwen4-text-zs.SDS_Acetone_DE-EN_Roth_T906.Safety_Related_Properties
+21/660 USD 0.014157696 / 3.22 qwen4-images-ss.SDS_Acetone_DE-EN_Roth_T906.Safety_Related_Properties
+22/660 USD 0.015116184 / 3.22 qwen4-images-cot.SDS_Acetone_DE-EN_Roth_T906.Safety_Related_Properties
+23/660 USD 0.015582816 / 3.22 qwen4-text-ss.SDS_Acetone_DE-EN_Roth_T906.Safety_Related_Properties
+24/660 USD 0.016023360 / 3.22 qwen4-text-cot.SDS_Acetone_DE-EN_Roth_T906.Safety_Related_Properties
+25/660 USD 0.016964904 / 3.22 qwen4-images-zs.SDS_Acetone_DE-EN_Roth_T906.World_Accidental_Release_Measures
+26/660 USD 0.017393832 / 3.22 qwen4-text-zs.SDS_Acetone_DE-EN_Roth_T906.World_Accidental_Release_Measures
+27/660 USD 0.018357096 / 3.22 qwen4-images-ss.SDS_Acetone_DE-EN_Roth_T906.World_Accidental_Release_Measures
+28/660 USD 0.019309992 / 3.22 qwen4-images-cot.SDS_Acetone_DE-EN_Roth_T906.World_Accidental_Release_Measures
+29/660 USD 0.019763952 / 3.22 qwen4-text-ss.SDS_Acetone_DE-EN_Roth_T906.World_Accidental_Release_Measures
+30/660 USD 0.020193864 / 3.22 qwen4-text-cot.SDS_Acetone_DE-EN_Roth_T906.World_Accidental_Release_Measures
+31/660 USD 0.021139032 / 3.22 qwen4-images-zs.SDS_Acetone_DE-EN_Roth_T906.World_Firefighting_Measures
+32/660 USD 0.021579792 / 3.22 qwen4-text-zs.SDS_Acetone_DE-EN_Roth_T906.World_Firefighting_Measures
+33/660 USD 0.022547160 / 3.22 qwen4-images-ss.SDS_Acetone_DE-EN_Roth_T906.World_Firefighting_Measures
+34/660 USD 0.023514336 / 3.22 qwen4-images-cot.SDS_Acetone_DE-EN_Roth_T906.World_Firefighting_Measures
+35/660 USD 0.023967792 / 3.22 qwen4-text-ss.SDS_Acetone_DE-EN_Roth_T906.World_Firefighting_Measures
+36/660 USD 0.024409536 / 3.22 qwen4-text-cot.SDS_Acetone_DE-EN_Roth_T906.World_Firefighting_Measures
+37/660 USD 0.025286016 / 3.22 qwen4-images-zs.SDS_Acetone_DE-EN_Roth_T906.World_First_Aid_Measures
+38/660 USD 0.025718712 / 3.22 qwen4-text-zs.SDS_Acetone_DE-EN_Roth_T906.World_First_Aid_Measures
+Traceback (most recent call last):
+  File "paper_experiments/thematic_matrix_r4_20261213/qwen4_run.py", line 140, in <module>
+    start(index)
+    ~~~~~^^^^^^^
+  File "paper_experiments/thematic_matrix_r4_20261213/qwen4_run.py", line 129, in start
+    process(OUT, index["items"], staged(index), post)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "paper_experiments/thematic_matrix_r4_20261213/qwen4_run.py", line 111, in process
+    spent += cost(record)
+             ~~~~^^^^^^^^
+  File "paper_experiments/thematic_matrix_r4_20261213/qwen4_run.py", line 63, in cost
+    require(record["status"] == 200 and not reply.get("error") and reply.get("choices")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            and reply.get("model") == MODEL and reply.get("provider") == "Darkbloom",
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            "Inspect API response or provider before continuing")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "paper_experiments/thematic_matrix_r4_20261213/carbon_run.py", line 36, in require
+    raise RuntimeError(message)
+RuntimeError: Inspect API response or provider before continuing
+Resume 38/660 USD 0.025718712, held USD 0.031
+Darkbloom HTTP 429 qwen4-images-ss.SDS_Acetone_DE-EN_Roth_T906.World_First_Aid_Measures retry 1/6 in 0s, held USD 0.031
+39/660 USD 0.026662032 / 3.22 qwen4-images-ss.SDS_Acetone_DE-EN_Roth_T906.World_First_Aid_Measures
+40/660 USD 0.027539496 / 3.22 qwen4-images-cot.SDS_Acetone_DE-EN_Roth_T906.World_First_Aid_Measures
+41/660 USD 0.027990072 / 3.22 qwen4-text-ss.SDS_Acetone_DE-EN_Roth_T906.World_First_Aid_Measures
+42/660 USD 0.028431816 / 3.22 qwen4-text-cot.SDS_Acetone_DE-EN_Roth_T906.World_First_Aid_Measures
+43/660 USD 0.029357928 / 3.22 qwen4-images-zs.SDS_Acetone_DE-EN_Roth_T906.World_GHS_Classification
+44/660 USD 0.029777760 / 3.22 qwen4-text-zs.SDS_Acetone_DE-EN_Roth_T906.World_GHS_Classification
+45/660 USD 0.030721512 / 3.22 qwen4-images-ss.SDS_Acetone_DE-EN_Roth_T906.World_GHS_Classification
+46/660 USD 0.031647888 / 3.22 qwen4-images-cot.SDS_Acetone_DE-EN_Roth_T906.World_GHS_Classification
+47/660 USD 0.032076432 / 3.22 qwen4-text-ss.SDS_Acetone_DE-EN_Roth_T906.World_GHS_Classification
+48/660 USD 0.032497248 / 3.22 qwen4-text-cot.SDS_Acetone_DE-EN_Roth_T906.World_GHS_Classification
+49/660 USD 0.033439968 / 3.22 qwen4-images-zs.SDS_Acetone_DE-EN_Roth_T906.World_GHS_Labeling
+50/660 USD 0.033892680 / 3.22 qwen4-text-zs.SDS_Acetone_DE-EN_Roth_T906.World_GHS_Labeling
+51/660 USD 0.034856712 / 3.22 qwen4-images-ss.SDS_Acetone_DE-EN_Roth_T906.World_GHS_Labeling
+52/660 USD 0.035800416 / 3.22 qwen4-images-cot.SDS_Acetone_DE-EN_Roth_T906.World_GHS_Labeling
+53/660 USD 0.036268536 / 3.22 qwen4-text-ss.SDS_Acetone_DE-EN_Roth_T906.World_GHS_Labeling
+54/660 USD 0.036722232 / 3.22 qwen4-text-cot.SDS_Acetone_DE-EN_Roth_T906.World_GHS_Labeling
+55/660 USD 0.037722312 / 3.22 qwen4-images-zs.SDS_Acetone_DE-EN_Roth_T906.World_Handling_and_Storage
+56/660 USD 0.038187888 / 3.22 qwen4-text-zs.SDS_Acetone_DE-EN_Roth_T906.World_Handling_and_Storage
+57/660 USD 0.039191688 / 3.22 qwen4-images-ss.SDS_Acetone_DE-EN_Roth_T906.World_Handling_and_Storage
+58/660 USD 0.040201968 / 3.22 qwen4-images-cot.SDS_Acetone_DE-EN_Roth_T906.World_Handling_and_Storage
+59/660 USD 0.040669536 / 3.22 qwen4-text-ss.SDS_Acetone_DE-EN_Roth_T906.World_Handling_and_Storage
+60/660 USD 0.041137824 / 3.22 qwen4-text-cot.SDS_Acetone_DE-EN_Roth_T906.World_Handling_and_Storage
+61/660 USD 0.042138168 / 3.22 qwen4-images-zs.SDS_Acetone_DE-EN_Roth_T906.World_Personal_Protection_Measures
+62/660 USD 0.042654696 / 3.22 qwen4-text-zs.SDS_Acetone_DE-EN_Roth_T906.World_Personal_Protection_Measures
+63/660 USD 0.043657104 / 3.22 qwen4-images-ss.SDS_Acetone_DE-EN_Roth_T906.World_Personal_Protection_Measures
+64/660 USD 0.044652384 / 3.22 qwen4-images-cot.SDS_Acetone_DE-EN_Roth_T906.World_Personal_Protection_Measures
+65/660 USD 0.045120720 / 3.22 qwen4-text-ss.SDS_Acetone_DE-EN_Roth_T906.World_Personal_Protection_Measures
+Darkbloom HTTP 429 qwen4-text-cot.SDS_Acetone_DE-EN_Roth_T906.World_Personal_Protection_Measures retry 1/6 in 15s, held USD 0.062
+66/660 USD 0.045594456 / 3.22 qwen4-text-cot.SDS_Acetone_DE-EN_Roth_T906.World_Personal_Protection_Measures
+67/660 USD 0.046423704 / 3.22 qwen4-images-zs.SDS_CarbonDioxide_EN_Linde.DE_TRGS_510_Storage_class
+68/660 USD 0.046686000 / 3.22 qwen4-text-zs.SDS_CarbonDioxide_EN_Linde.DE_TRGS_510_Storage_class
+69/660 USD 0.047519208 / 3.22 qwen4-images-ss.SDS_CarbonDioxide_EN_Linde.DE_TRGS_510_Storage_class
+70/660 USD 0.048349440 / 3.22 qwen4-images-cot.SDS_CarbonDioxide_EN_Linde.DE_TRGS_510_Storage_class
+71/660 USD 0.048615696 / 3.22 qwen4-text-ss.SDS_CarbonDioxide_EN_Linde.DE_TRGS_510_Storage_class
+72/660 USD 0.048878976 / 3.22 qwen4-text-cot.SDS_CarbonDioxide_EN_Linde.DE_TRGS_510_Storage_class
+73/660 USD 0.049756896 / 3.22 qwen4-images-zs.SDS_CarbonDioxide_EN_Linde.Identifiers
+74/660 USD 0.050068152 / 3.22 qwen4-text-zs.SDS_CarbonDioxide_EN_Linde.Identifiers
+Traceback (most recent call last):
+  File "paper_experiments/thematic_matrix_r4_20261213/qwen4_run.py", line 219, in <module>
+    start(index)
+    ~~~~~^^^^^^^
+  File "paper_experiments/thematic_matrix_r4_20261213/qwen4_run.py", line 208, in start
+    process(OUT, index["items"], staged(index), post)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "paper_experiments/thematic_matrix_r4_20261213/qwen4_run.py", line 189, in process
+    raise RuntimeError(f"OpenRouter HTTP {record['status']} for {cid}, inspect saved receipt")
+RuntimeError: OpenRouter HTTP 502 for qwen4-images-ss.SDS_CarbonDioxide_EN_Linde.Identifiers, inspect saved receipt
+Resume 74/660 USD 0.050068152, held USD 0.093
+Darkbloom HTTP 502 qwen4-images-ss.SDS_CarbonDioxide_EN_Linde.Identifiers retry 1/6 in 0s, held USD 0.093
+75/660 USD 0.050950320 / 3.22 qwen4-images-ss.SDS_CarbonDioxide_EN_Linde.Identifiers Darkbloom/int4
+76/660 USD 0.051829512 / 3.22 qwen4-images-cot.SDS_CarbonDioxide_EN_Linde.Identifiers Darkbloom/int4
+77/660 USD 0.052139256 / 3.22 qwen4-text-ss.SDS_CarbonDioxide_EN_Linde.Identifiers Darkbloom/int4
+78/660 USD 0.052452648 / 3.22 qwen4-text-cot.SDS_CarbonDioxide_EN_Linde.Identifiers Darkbloom/int4
+Darkbloom HTTP 429 qwen4-images-zs.SDS_CarbonDioxide_EN_Linde.Physical_Chemical_Properties retry 1/6 in 15s, held USD 0.124
+79/660 USD 0.053387832 / 3.22 qwen4-images-zs.SDS_CarbonDioxide_EN_Linde.Physical_Chemical_Properties Darkbloom/int4
+80/660 USD 0.053821152 / 3.22 qwen4-text-zs.SDS_CarbonDioxide_EN_Linde.Physical_Chemical_Properties Darkbloom/int4
+81/660 USD 0.054762432 / 3.22 qwen4-images-ss.SDS_CarbonDioxide_EN_Linde.Physical_Chemical_Properties Darkbloom/int4
+82/660 USD 0.055698600 / 3.22 qwen4-images-cot.SDS_CarbonDioxide_EN_Linde.Physical_Chemical_Properties Darkbloom/int4
+83/660 USD 0.056126784 / 3.22 qwen4-text-ss.SDS_CarbonDioxide_EN_Linde.Physical_Chemical_Properties Darkbloom/int4
+84/660 USD 0.056547840 / 3.22 qwen4-text-cot.SDS_CarbonDioxide_EN_Linde.Physical_Chemical_Properties Darkbloom/int4
+85/660 USD 0.057475920 / 3.22 qwen4-images-zs.SDS_CarbonDioxide_EN_Linde.Safety_Related_Properties Darkbloom/int4
+86/660 USD 0.057841224 / 3.22 qwen4-text-zs.SDS_CarbonDioxide_EN_Linde.Safety_Related_Properties Darkbloom/int4
+87/660 USD 0.058776936 / 3.22 qwen4-images-ss.SDS_CarbonDioxide_EN_Linde.Safety_Related_Properties Darkbloom/int4
+88/660 USD 0.059706000 / 3.22 qwen4-images-cot.SDS_CarbonDioxide_EN_Linde.Safety_Related_Properties Darkbloom/int4
+89/660 USD 0.060070440 / 3.22 qwen4-text-ss.SDS_CarbonDioxide_EN_Linde.Safety_Related_Properties Darkbloom/int4
+90/660 USD 0.060432840 / 3.22 qwen4-text-cot.SDS_CarbonDioxide_EN_Linde.Safety_Related_Properties Darkbloom/int4
+91/660 USD 0.061342224 / 3.22 qwen4-images-zs.SDS_CarbonDioxide_EN_Linde.World_Accidental_Release_Measures Darkbloom/int4
+92/660 USD 0.061679760 / 3.22 qwen4-text-zs.SDS_CarbonDioxide_EN_Linde.World_Accidental_Release_Measures Darkbloom/int4
+93/660 USD 0.062611296 / 3.22 qwen4-images-ss.SDS_CarbonDioxide_EN_Linde.World_Accidental_Release_Measures Darkbloom/int4
+94/660 USD 0.063521664 / 3.22 qwen4-images-cot.SDS_CarbonDioxide_EN_Linde.World_Accidental_Release_Measures Darkbloom/int4
+95/660 USD 0.063885384 / 3.22 qwen4-text-ss.SDS_CarbonDioxide_EN_Linde.World_Accidental_Release_Measures Darkbloom/int4
+96/660 USD 0.064234272 / 3.22 qwen4-text-cot.SDS_CarbonDioxide_EN_Linde.World_Accidental_Release_Measures Darkbloom/int4
+97/660 USD 0.065164560 / 3.22 qwen4-images-zs.SDS_CarbonDioxide_EN_Linde.World_Firefighting_Measures Darkbloom/int4
+98/660 USD 0.065533080 / 3.22 qwen4-text-zs.SDS_CarbonDioxide_EN_Linde.World_Firefighting_Measures Darkbloom/int4
+99/660 USD 0.066482832 / 3.22 qwen4-images-ss.SDS_CarbonDioxide_EN_Linde.World_Firefighting_Measures Darkbloom/int4
+100/660 USD 0.067414104 / 3.22 qwen4-images-cot.SDS_CarbonDioxide_EN_Linde.World_Firefighting_Measures Darkbloom/int4
+101/660 USD 0.067804248 / 3.22 qwen4-text-ss.SDS_CarbonDioxide_EN_Linde.World_Firefighting_Measures Darkbloom/int4
+102/660 USD 0.068173752 / 3.22 qwen4-text-cot.SDS_CarbonDioxide_EN_Linde.World_Firefighting_Measures Darkbloom/int4
+103/660 USD 0.069097416 / 3.22 qwen4-images-zs.SDS_CarbonDioxide_EN_Linde.World_First_Aid_Measures Darkbloom/int4
+104/660 USD 0.069453984 / 3.22 qwen4-text-zs.SDS_CarbonDioxide_EN_Linde.World_First_Aid_Measures Darkbloom/int4
+105/660 USD 0.070395240 / 3.22 qwen4-images-ss.SDS_CarbonDioxide_EN_Linde.World_First_Aid_Measures Darkbloom/int4
+106/660 USD 0.071319888 / 3.22 qwen4-images-cot.SDS_CarbonDioxide_EN_Linde.World_First_Aid_Measures Darkbloom/int4
+107/660 USD 0.071703552 / 3.22 qwen4-text-ss.SDS_CarbonDioxide_EN_Linde.World_First_Aid_Measures Darkbloom/int4
+108/660 USD 0.072059808 / 3.22 qwen4-text-cot.SDS_CarbonDioxide_EN_Linde.World_First_Aid_Measures Darkbloom/int4
+109/660 USD 0.072951456 / 3.22 qwen4-images-zs.SDS_CarbonDioxide_EN_Linde.World_GHS_Classification Darkbloom/int4
+110/660 USD 0.073274280 / 3.22 qwen4-text-zs.SDS_CarbonDioxide_EN_Linde.World_GHS_Classification Darkbloom/int4
+111/660 USD 0.074169888 / 3.22 qwen4-images-ss.SDS_CarbonDioxide_EN_Linde.World_GHS_Classification Darkbloom/int4
+112/660 USD 0.075062520 / 3.22 qwen4-images-cot.SDS_CarbonDioxide_EN_Linde.World_GHS_Classification Darkbloom/int4
+113/660 USD 0.075392616 / 3.22 qwen4-text-ss.SDS_CarbonDioxide_EN_Linde.World_GHS_Classification Darkbloom/int4
+114/660 USD 0.075715560 / 3.22 qwen4-text-cot.SDS_CarbonDioxide_EN_Linde.World_GHS_Classification Darkbloom/int4
+115/660 USD 0.076589256 / 3.22 qwen4-images-zs.SDS_CarbonDioxide_EN_Linde.World_GHS_Labeling Darkbloom/int4
+116/660 USD 0.076898592 / 3.22 qwen4-text-zs.SDS_CarbonDioxide_EN_Linde.World_GHS_Labeling Darkbloom/int4
+117/660 USD 0.077789280 / 3.22 qwen4-images-ss.SDS_CarbonDioxide_EN_Linde.World_GHS_Labeling Darkbloom/int4
+118/660 USD 0.078663960 / 3.22 qwen4-images-cot.SDS_CarbonDioxide_EN_Linde.World_GHS_Labeling Darkbloom/int4
+119/660 USD 0.078987696 / 3.22 qwen4-text-ss.SDS_CarbonDioxide_EN_Linde.World_GHS_Labeling Darkbloom/int4
+120/660 USD 0.079304208 / 3.22 qwen4-text-cot.SDS_CarbonDioxide_EN_Linde.World_GHS_Labeling Darkbloom/int4
+121/660 USD 0.080284224 / 3.22 qwen4-images-zs.SDS_CarbonDioxide_EN_Linde.World_Handling_and_Storage Darkbloom/int4
+122/660 USD 0.080712696 / 3.22 qwen4-text-zs.SDS_CarbonDioxide_EN_Linde.World_Handling_and_Storage Darkbloom/int4
+123/660 USD 0.081708672 / 3.22 qwen4-images-ss.SDS_CarbonDioxide_EN_Linde.World_Handling_and_Storage Darkbloom/int4
+124/660 USD 0.082689672 / 3.22 qwen4-images-cot.SDS_CarbonDioxide_EN_Linde.World_Handling_and_Storage Darkbloom/int4
+125/660 USD 0.083119704 / 3.22 qwen4-text-ss.SDS_CarbonDioxide_EN_Linde.World_Handling_and_Storage Darkbloom/int4
+126/660 USD 0.083549160 / 3.22 qwen4-text-cot.SDS_CarbonDioxide_EN_Linde.World_Handling_and_Storage Darkbloom/int4
+127/660 USD 0.084504240 / 3.22 qwen4-images-zs.SDS_CarbonDioxide_EN_Linde.World_Personal_Protection_Measures Darkbloom/int4
+128/660 USD 0.084907920 / 3.22 qwen4-text-zs.SDS_CarbonDioxide_EN_Linde.World_Personal_Protection_Measures Darkbloom/int4
+129/660 USD 0.085882200 / 3.22 qwen4-images-ss.SDS_CarbonDioxide_EN_Linde.World_Personal_Protection_Measures Darkbloom/int4
+130/660 USD 0.086858136 / 3.22 qwen4-images-cot.SDS_CarbonDioxide_EN_Linde.World_Personal_Protection_Measures Darkbloom/int4
+131/660 USD 0.087262296 / 3.22 qwen4-text-ss.SDS_CarbonDioxide_EN_Linde.World_Personal_Protection_Measures Darkbloom/int4
+132/660 USD 0.087660336 / 3.22 qwen4-text-cot.SDS_CarbonDioxide_EN_Linde.World_Personal_Protection_Measures Darkbloom/int4
+133/660 USD 0.088432560 / 3.22 qwen4-images-zs.SDS_Chlorine_EN_Hach.DE_TRGS_510_Storage_class Darkbloom/int4
+134/660 USD 0.088661064 / 3.22 qwen4-text-zs.SDS_Chlorine_EN_Hach.DE_TRGS_510_Storage_class Darkbloom/int4
+135/660 USD 0.089437248 / 3.22 qwen4-images-ss.SDS_Chlorine_EN_Hach.DE_TRGS_510_Storage_class Darkbloom/int4
+136/660 USD 0.090210456 / 3.22 qwen4-images-cot.SDS_Chlorine_EN_Hach.DE_TRGS_510_Storage_class Darkbloom/int4
+137/660 USD 0.090442920 / 3.22 qwen4-text-ss.SDS_Chlorine_EN_Hach.DE_TRGS_510_Storage_class Darkbloom/int4
+138/660 USD 0.090672408 / 3.22 qwen4-text-cot.SDS_Chlorine_EN_Hach.DE_TRGS_510_Storage_class Darkbloom/int4
+139/660 USD 0.091489992 / 3.22 qwen4-images-zs.SDS_Chlorine_EN_Hach.Identifiers Darkbloom/int4
+140/660 USD 0.091758240 / 3.22 qwen4-text-zs.SDS_Chlorine_EN_Hach.Identifiers Darkbloom/int4
+141/660 USD 0.092585688 / 3.22 qwen4-images-ss.SDS_Chlorine_EN_Hach.Identifiers Darkbloom/int4
+142/660 USD 0.093404256 / 3.22 qwen4-images-cot.SDS_Chlorine_EN_Hach.Identifiers Darkbloom/int4
+143/660 USD 0.093682368 / 3.22 qwen4-text-ss.SDS_Chlorine_EN_Hach.Identifiers Darkbloom/int4
+144/660 USD 0.093951600 / 3.22 qwen4-text-cot.SDS_Chlorine_EN_Hach.Identifiers Darkbloom/int4
+145/660 USD 0.094899744 / 3.22 qwen4-images-zs.SDS_Chlorine_EN_Hach.Physical_Chemical_Properties Darkbloom/int4
+146/660 USD 0.095298552 / 3.22 qwen4-text-zs.SDS_Chlorine_EN_Hach.Physical_Chemical_Properties Darkbloom/int4
+147/660 USD 0.096259128 / 3.22 qwen4-images-ss.SDS_Chlorine_EN_Hach.Physical_Chemical_Properties Darkbloom/int4
+148/660 USD 0.097199904 / 3.22 qwen4-images-cot.SDS_Chlorine_EN_Hach.Physical_Chemical_Properties Darkbloom/int4
+149/660 USD 0.097608696 / 3.22 qwen4-text-ss.SDS_Chlorine_EN_Hach.Physical_Chemical_Properties Darkbloom/int4
+150/660 USD 0.098002296 / 3.22 qwen4-text-cot.SDS_Chlorine_EN_Hach.Physical_Chemical_Properties Darkbloom/int4
+151/660 USD 0.098889336 / 3.22 qwen4-images-zs.SDS_Chlorine_EN_Hach.Safety_Related_Properties Darkbloom/int4
+152/660 USD 0.099242016 / 3.22 qwen4-text-zs.SDS_Chlorine_EN_Hach.Safety_Related_Properties Darkbloom/int4
+Standby waiting for exclusive worker lock. No parallel inference.
+153/660 USD 0.100140576 / 3.22 qwen4-images-ss.SDS_Chlorine_EN_Hach.Safety_Related_Properties Darkbloom/int4
+154/660 USD 0.101028600 / 3.22 qwen4-images-cot.SDS_Chlorine_EN_Hach.Safety_Related_Properties Darkbloom/int4
+155/660 USD 0.101390496 / 3.22 qwen4-text-ss.SDS_Chlorine_EN_Hach.Safety_Related_Properties Darkbloom/int4
+156/660 USD 0.101734512 / 3.22 qwen4-text-cot.SDS_Chlorine_EN_Hach.Safety_Related_Properties Darkbloom/int4
+157/660 USD 0.102604728 / 3.22 qwen4-images-zs.SDS_Chlorine_EN_Hach.World_Accidental_Release_Measures Darkbloom/int4
+158/660 USD 0.102923304 / 3.22 qwen4-text-zs.SDS_Chlorine_EN_Hach.World_Accidental_Release_Measures Darkbloom/int4
+159/660 USD 0.103828776 / 3.22 qwen4-images-ss.SDS_Chlorine_EN_Hach.World_Accidental_Release_Measures Darkbloom/int4
+160/660 USD 0.104699976 / 3.22 qwen4-images-cot.SDS_Chlorine_EN_Hach.World_Accidental_Release_Measures Darkbloom/int4
+161/660 USD 0.105049056 / 3.22 qwen4-text-ss.SDS_Chlorine_EN_Hach.World_Accidental_Release_Measures Darkbloom/int4
+162/660 USD 0.105368616 / 3.22 qwen4-text-cot.SDS_Chlorine_EN_Hach.World_Accidental_Release_Measures Darkbloom/int4
+163/660 USD 0.106223880 / 3.22 qwen4-images-zs.SDS_Chlorine_EN_Hach.World_Firefighting_Measures Darkbloom/int4
+164/660 USD 0.106529664 / 3.22 qwen4-text-zs.SDS_Chlorine_EN_Hach.World_Firefighting_Measures Darkbloom/int4
+165/660 USD 0.107402376 / 3.22 qwen4-images-ss.SDS_Chlorine_EN_Hach.World_Firefighting_Measures Darkbloom/int4
+166/660 USD 0.108258624 / 3.22 qwen4-images-cot.SDS_Chlorine_EN_Hach.World_Firefighting_Measures Darkbloom/int4
+167/660 USD 0.108561840 / 3.22 qwen4-text-ss.SDS_Chlorine_EN_Hach.World_Firefighting_Measures Darkbloom/int4
+168/660 USD 0.108868608 / 3.22 qwen4-text-cot.SDS_Chlorine_EN_Hach.World_Firefighting_Measures Darkbloom/int4
+169/660 USD 0.109754976 / 3.22 qwen4-images-zs.SDS_Chlorine_EN_Hach.World_First_Aid_Measures Darkbloom/int4
+170/660 USD 0.110087544 / 3.22 qwen4-text-zs.SDS_Chlorine_EN_Hach.World_First_Aid_Measures Darkbloom/int4
+171/660 USD 0.110974656 / 3.22 qwen4-images-ss.SDS_Chlorine_EN_Hach.World_First_Aid_Measures Darkbloom/int4
+Darkbloom HTTP 429 qwen4-images-cot.SDS_Chlorine_EN_Hach.World_First_Aid_Measures retry 1/6 in 15s, held USD 0.155
+172/660 USD 0.111862008 / 3.22 qwen4-images-cot.SDS_Chlorine_EN_Hach.World_First_Aid_Measures Darkbloom/int4
+173/660 USD 0.112221960 / 3.22 qwen4-text-ss.SDS_Chlorine_EN_Hach.World_First_Aid_Measures Darkbloom/int4
+174/660 USD 0.112555512 / 3.22 qwen4-text-cot.SDS_Chlorine_EN_Hach.World_First_Aid_Measures Darkbloom/int4
+Darkbloom HTTP 429 qwen4-images-zs.SDS_Chlorine_EN_Hach.World_GHS_Classification retry 1/6 in 15s, held USD 0.186
+175/660 USD 0.113420376 / 3.22 qwen4-images-zs.SDS_Chlorine_EN_Hach.World_GHS_Classification Darkbloom/int4
+176/660 USD 0.113761968 / 3.22 qwen4-text-zs.SDS_Chlorine_EN_Hach.World_GHS_Classification Darkbloom/int4
+177/660 USD 0.114637848 / 3.22 qwen4-images-ss.SDS_Chlorine_EN_Hach.World_GHS_Classification Darkbloom/int4
+Darkbloom HTTP 429 qwen4-images-cot.SDS_Chlorine_EN_Hach.World_GHS_Classification retry 1/6 in 15s, held USD 0.217
+178/660 USD 0.115501680 / 3.22 qwen4-images-cot.SDS_Chlorine_EN_Hach.World_GHS_Classification Darkbloom/int4
+179/660 USD 0.115834560 / 3.22 qwen4-text-ss.SDS_Chlorine_EN_Hach.World_GHS_Classification Darkbloom/int4
+180/660 USD 0.116163744 / 3.22 qwen4-text-cot.SDS_Chlorine_EN_Hach.World_GHS_Classification Darkbloom/int4
+181/660 USD 0.117039600 / 3.22 qwen4-images-zs.SDS_Chlorine_EN_Hach.World_GHS_Labeling Darkbloom/int4
+182/660 USD 0.117426456 / 3.22 qwen4-text-zs.SDS_Chlorine_EN_Hach.World_GHS_Labeling Darkbloom/int4
+183/660 USD 0.118323192 / 3.22 qwen4-images-ss.SDS_Chlorine_EN_Hach.World_GHS_Labeling Darkbloom/int4
+184/660 USD 0.119222208 / 3.22 qwen4-images-cot.SDS_Chlorine_EN_Hach.World_GHS_Labeling Darkbloom/int4
+185/660 USD 0.119573640 / 3.22 qwen4-text-ss.SDS_Chlorine_EN_Hach.World_GHS_Labeling Darkbloom/int4
+186/660 USD 0.119935560 / 3.22 qwen4-text-cot.SDS_Chlorine_EN_Hach.World_GHS_Labeling Darkbloom/int4
+Darkbloom HTTP 429 qwen4-images-zs.SDS_Chlorine_EN_Hach.World_Handling_and_Storage retry 1/6 in 15s, held USD 0.248
+Darkbloom HTTP 429 qwen4-images-zs.SDS_Chlorine_EN_Hach.World_Handling_and_Storage retry 2/6 in 30s, held USD 0.279
+187/660 USD 0.120768984 / 3.22 qwen4-images-zs.SDS_Chlorine_EN_Hach.World_Handling_and_Storage Darkbloom/int4
+Darkbloom HTTP 429 qwen4-text-zs.SDS_Chlorine_EN_Hach.World_Handling_and_Storage retry 1/6 in 15s, held USD 0.310
+188/660 USD 0.121045872 / 3.22 qwen4-text-zs.SDS_Chlorine_EN_Hach.World_Handling_and_Storage Darkbloom/int4
+189/660 USD 0.121884456 / 3.22 qwen4-images-ss.SDS_Chlorine_EN_Hach.World_Handling_and_Storage Darkbloom/int4
+190/660 USD 0.122718864 / 3.22 qwen4-images-cot.SDS_Chlorine_EN_Hach.World_Handling_and_Storage Darkbloom/int4
+Darkbloom HTTP 429 qwen4-text-ss.SDS_Chlorine_EN_Hach.World_Handling_and_Storage retry 1/6 in 15s, held USD 0.341
+191/660 USD 0.123010848 / 3.22 qwen4-text-ss.SDS_Chlorine_EN_Hach.World_Handling_and_Storage Darkbloom/int4
+192/660 USD 0.123291600 / 3.22 qwen4-text-cot.SDS_Chlorine_EN_Hach.World_Handling_and_Storage Darkbloom/int4
+Darkbloom HTTP 429 qwen4-images-zs.SDS_Chlorine_EN_Hach.World_Personal_Protection_Measures retry 1/6 in 15s, held USD 0.372
+Darkbloom HTTP 429 qwen4-images-zs.SDS_Chlorine_EN_Hach.World_Personal_Protection_Measures retry 2/6 in 30s, held USD 0.403
+Darkbloom HTTP 429 qwen4-images-zs.SDS_Chlorine_EN_Hach.World_Personal_Protection_Measures retry 3/6 in 60s, held USD 0.434
+193/660 USD 0.124165608 / 3.22 qwen4-images-zs.SDS_Chlorine_EN_Hach.World_Personal_Protection_Measures Darkbloom/int4
+194/660 USD 0.124487544 / 3.22 qwen4-text-zs.SDS_Chlorine_EN_Hach.World_Personal_Protection_Measures Darkbloom/int4
+195/660 USD 0.125371392 / 3.22 qwen4-images-ss.SDS_Chlorine_EN_Hach.World_Personal_Protection_Measures Darkbloom/int4
+196/660 USD 0.126246384 / 3.22 qwen4-images-cot.SDS_Chlorine_EN_Hach.World_Personal_Protection_Measures Darkbloom/int4
+Darkbloom HTTP 429 qwen4-text-ss.SDS_Chlorine_EN_Hach.World_Personal_Protection_Measures retry 1/6 in 15s, held USD 0.465
+197/660 USD 0.126578160 / 3.22 qwen4-text-ss.SDS_Chlorine_EN_Hach.World_Personal_Protection_Measures Darkbloom/int4
+Darkbloom HTTP 429 qwen4-text-cot.SDS_Chlorine_EN_Hach.World_Personal_Protection_Measures retry 1/6 in 15s, held USD 0.496
+198/660 USD 0.126901080 / 3.22 qwen4-text-cot.SDS_Chlorine_EN_Hach.World_Personal_Protection_Measures Darkbloom/int4
+199/660 USD 0.127748232 / 3.22 qwen4-images-zs.SDS_EthanolBio_EN_Roche.DE_TRGS_510_Storage_class Darkbloom/int4
+200/660 USD 0.128028720 / 3.22 qwen4-text-zs.SDS_EthanolBio_EN_Roche.DE_TRGS_510_Storage_class Darkbloom/int4
+201/660 USD 0.128879832 / 3.22 qwen4-images-ss.SDS_EthanolBio_EN_Roche.DE_TRGS_510_Storage_class Darkbloom/int4
+Darkbloom HTTP 429 qwen4-images-cot.SDS_EthanolBio_EN_Roche.DE_TRGS_510_Storage_class retry 1/6 in 15s, held USD 0.527
+202/660 USD 0.129727968 / 3.22 qwen4-images-cot.SDS_EthanolBio_EN_Roche.DE_TRGS_510_Storage_class Darkbloom/int4
+Darkbloom HTTP 429 qwen4-text-ss.SDS_EthanolBio_EN_Roche.DE_TRGS_510_Storage_class retry 1/6 in 15s, held USD 0.558
+Darkbloom HTTP 429 qwen4-text-ss.SDS_EthanolBio_EN_Roche.DE_TRGS_510_Storage_class retry 2/6 in 30s, held USD 0.589
+203/660 USD 0.130012416 / 3.22 qwen4-text-ss.SDS_EthanolBio_EN_Roche.DE_TRGS_510_Storage_class Darkbloom/int4
+204/660 USD 0.130293888 / 3.22 qwen4-text-cot.SDS_EthanolBio_EN_Roche.DE_TRGS_510_Storage_class Darkbloom/int4
+205/660 USD 0.131174160 / 3.22 qwen4-images-zs.SDS_EthanolBio_EN_Roche.Identifiers Darkbloom/int4
+206/660 USD 0.131487768 / 3.22 qwen4-text-zs.SDS_EthanolBio_EN_Roche.Identifiers Darkbloom/int4
+Darkbloom HTTP 429 qwen4-images-ss.SDS_EthanolBio_EN_Roche.Identifiers retry 1/6 in 15s, held USD 0.620
+207/660 USD 0.132377904 / 3.22 qwen4-images-ss.SDS_EthanolBio_EN_Roche.Identifiers Darkbloom/int4
+208/660 USD 0.133259160 / 3.22 qwen4-images-cot.SDS_EthanolBio_EN_Roche.Identifiers Darkbloom/int4
+Darkbloom HTTP 429 qwen4-text-ss.SDS_EthanolBio_EN_Roche.Identifiers retry 1/6 in 15s, held USD 0.651
+209/660 USD 0.133582632 / 3.22 qwen4-text-ss.SDS_EthanolBio_EN_Roche.Identifiers Darkbloom/int4
+210/660 USD 0.133897224 / 3.22 qwen4-text-cot.SDS_EthanolBio_EN_Roche.Identifiers Darkbloom/int4
+211/660 USD 0.134996760 / 3.22 qwen4-images-zs.SDS_EthanolBio_EN_Roche.Physical_Chemical_Properties Darkbloom/int4
+Darkbloom HTTP 429 qwen4-text-zs.SDS_EthanolBio_EN_Roche.Physical_Chemical_Properties retry 1/6 in 15s, held USD 0.682
+Darkbloom HTTP 429 qwen4-text-zs.SDS_EthanolBio_EN_Roche.Physical_Chemical_Properties retry 2/6 in 30s, held USD 0.713
+212/660 USD 0.135539568 / 3.22 qwen4-text-zs.SDS_EthanolBio_EN_Roche.Physical_Chemical_Properties Darkbloom/int4
+Darkbloom HTTP 429 qwen4-images-ss.SDS_EthanolBio_EN_Roche.Physical_Chemical_Properties retry 1/6 in 15s, held USD 0.744
+Darkbloom HTTP 429 qwen4-images-ss.SDS_EthanolBio_EN_Roche.Physical_Chemical_Properties retry 2/6 in 30s, held USD 0.775
+213/660 USD 0.136649088 / 3.22 qwen4-images-ss.SDS_EthanolBio_EN_Roche.Physical_Chemical_Properties Darkbloom/int4
+Darkbloom HTTP 429 qwen4-images-cot.SDS_EthanolBio_EN_Roche.Physical_Chemical_Properties retry 1/6 in 15s, held USD 0.806
+214/660 USD 0.137750328 / 3.22 qwen4-images-cot.SDS_EthanolBio_EN_Roche.Physical_Chemical_Properties Darkbloom/int4
+215/660 USD 0.138293328 / 3.22 qwen4-text-ss.SDS_EthanolBio_EN_Roche.Physical_Chemical_Properties Darkbloom/int4
+216/660 USD 0.138802272 / 3.22 qwen4-text-cot.SDS_EthanolBio_EN_Roche.Physical_Chemical_Properties Darkbloom/int4
+217/660 USD 0.139823424 / 3.22 qwen4-images-zs.SDS_EthanolBio_EN_Roche.Safety_Related_Properties Darkbloom/int4
+Darkbloom HTTP 429 qwen4-text-zs.SDS_EthanolBio_EN_Roche.Safety_Related_Properties retry 1/6 in 15s, held USD 0.837
+218/660 USD 0.140202888 / 3.22 qwen4-text-zs.SDS_EthanolBio_EN_Roche.Safety_Related_Properties Darkbloom/int4
+219/660 USD 0.141233256 / 3.22 qwen4-images-ss.SDS_EthanolBio_EN_Roche.Safety_Related_Properties Darkbloom/int4
+220/660 USD 0.142255392 / 3.22 qwen4-images-cot.SDS_EthanolBio_EN_Roche.Safety_Related_Properties Darkbloom/int4
+221/660 USD 0.142644216 / 3.22 qwen4-text-ss.SDS_EthanolBio_EN_Roche.Safety_Related_Properties Darkbloom/int4
+222/660 USD 0.143024664 / 3.22 qwen4-text-cot.SDS_EthanolBio_EN_Roche.Safety_Related_Properties Darkbloom/int4
+223/660 USD 0.143898096 / 3.22 qwen4-images-zs.SDS_EthanolBio_EN_Roche.World_Accidental_Release_Measures Darkbloom/int4
+224/660 USD 0.144236400 / 3.22 qwen4-text-zs.SDS_EthanolBio_EN_Roche.World_Accidental_Release_Measures Darkbloom/int4
+225/660 USD 0.145178496 / 3.22 qwen4-images-ss.SDS_EthanolBio_EN_Roche.World_Accidental_Release_Measures Darkbloom/int4
+226/660 USD 0.146052912 / 3.22 qwen4-images-cot.SDS_EthanolBio_EN_Roche.World_Accidental_Release_Measures Darkbloom/int4
+227/660 USD 0.146397384 / 3.22 qwen4-text-ss.SDS_EthanolBio_EN_Roche.World_Accidental_Release_Measures Darkbloom/int4
+228/660 USD 0.146736672 / 3.22 qwen4-text-cot.SDS_EthanolBio_EN_Roche.World_Accidental_Release_Measures Darkbloom/int4
+229/660 USD 0.147649152 / 3.22 qwen4-images-zs.SDS_EthanolBio_EN_Roche.World_Firefighting_Measures Darkbloom/int4
+Darkbloom HTTP 429 qwen4-text-zs.SDS_EthanolBio_EN_Roche.World_Firefighting_Measures retry 1/6 in 15s, held USD 0.868
+230/660 USD 0.148014408 / 3.22 qwen4-text-zs.SDS_EthanolBio_EN_Roche.World_Firefighting_Measures Darkbloom/int4
+231/660 USD 0.148944336 / 3.22 qwen4-images-ss.SDS_EthanolBio_EN_Roche.World_Firefighting_Measures Darkbloom/int4
+Darkbloom HTTP 429 qwen4-images-cot.SDS_EthanolBio_EN_Roche.World_Firefighting_Measures retry 1/6 in 15s, held USD 0.899
+232/660 USD 0.149858088 / 3.22 qwen4-images-cot.SDS_EthanolBio_EN_Roche.World_Firefighting_Measures Darkbloom/int4
+233/660 USD 0.150231432 / 3.22 qwen4-text-ss.SDS_EthanolBio_EN_Roche.World_Firefighting_Measures Darkbloom/int4
+234/660 USD 0.150597960 / 3.22 qwen4-text-cot.SDS_EthanolBio_EN_Roche.World_Firefighting_Measures Darkbloom/int4
+235/660 USD 0.151551336 / 3.22 qwen4-images-zs.SDS_EthanolBio_EN_Roche.World_First_Aid_Measures Darkbloom/int4
+236/660 USD 0.151932000 / 3.22 qwen4-text-zs.SDS_EthanolBio_EN_Roche.World_First_Aid_Measures Darkbloom/int4
+237/660 USD 0.152901384 / 3.22 qwen4-images-ss.SDS_EthanolBio_EN_Roche.World_First_Aid_Measures Darkbloom/int4
+238/660 USD 0.153855744 / 3.22 qwen4-images-cot.SDS_EthanolBio_EN_Roche.World_First_Aid_Measures Darkbloom/int4
+239/660 USD 0.154238016 / 3.22 qwen4-text-ss.SDS_EthanolBio_EN_Roche.World_First_Aid_Measures Darkbloom/int4
+240/660 USD 0.154619664 / 3.22 qwen4-text-cot.SDS_EthanolBio_EN_Roche.World_First_Aid_Measures Darkbloom/int4
+241/660 USD 0.155527056 / 3.22 qwen4-images-zs.SDS_EthanolBio_EN_Roche.World_GHS_Classification Darkbloom/int4
+242/660 USD 0.155867784 / 3.22 qwen4-text-zs.SDS_EthanolBio_EN_Roche.World_GHS_Classification Darkbloom/int4
+243/660 USD 0.156784032 / 3.22 qwen4-images-ss.SDS_EthanolBio_EN_Roche.World_GHS_Classification Darkbloom/int4
+244/660 USD 0.157692408 / 3.22 qwen4-images-cot.SDS_EthanolBio_EN_Roche.World_GHS_Classification Darkbloom/int4
+245/660 USD 0.158041992 / 3.22 qwen4-text-ss.SDS_EthanolBio_EN_Roche.World_GHS_Classification Darkbloom/int4
+246/660 USD 0.158383704 / 3.22 qwen4-text-cot.SDS_EthanolBio_EN_Roche.World_GHS_Classification Darkbloom/int4
+247/660 USD 0.159259320 / 3.22 qwen4-images-zs.SDS_EthanolBio_EN_Roche.World_GHS_Labeling Darkbloom/int4
+248/660 USD 0.159574608 / 3.22 qwen4-text-zs.SDS_EthanolBio_EN_Roche.World_GHS_Labeling Darkbloom/int4
+249/660 USD 0.160476864 / 3.22 qwen4-images-ss.SDS_EthanolBio_EN_Roche.World_GHS_Labeling Darkbloom/int4
+250/660 USD 0.161353320 / 3.22 qwen4-images-cot.SDS_EthanolBio_EN_Roche.World_GHS_Labeling Darkbloom/int4
+251/660 USD 0.161688912 / 3.22 qwen4-text-ss.SDS_EthanolBio_EN_Roche.World_GHS_Labeling Darkbloom/int4
+252/660 USD 0.161997840 / 3.22 qwen4-text-cot.SDS_EthanolBio_EN_Roche.World_GHS_Labeling Darkbloom/int4
+253/660 USD 0.162873360 / 3.22 qwen4-images-zs.SDS_EthanolBio_EN_Roche.World_Handling_and_Storage Darkbloom/int4
+254/660 USD 0.163234344 / 3.22 qwen4-text-zs.SDS_EthanolBio_EN_Roche.World_Handling_and_Storage Darkbloom/int4
+255/660 USD 0.164124960 / 3.22 qwen4-images-ss.SDS_EthanolBio_EN_Roche.World_Handling_and_Storage Darkbloom/int4
+256/660 USD 0.165012696 / 3.22 qwen4-images-cot.SDS_EthanolBio_EN_Roche.World_Handling_and_Storage Darkbloom/int4
+257/660 USD 0.165380136 / 3.22 qwen4-text-ss.SDS_EthanolBio_EN_Roche.World_Handling_and_Storage Darkbloom/int4
+258/660 USD 0.165742104 / 3.22 qwen4-text-cot.SDS_EthanolBio_EN_Roche.World_Handling_and_Storage Darkbloom/int4
+259/660 USD 0.166681824 / 3.22 qwen4-images-zs.SDS_EthanolBio_EN_Roche.World_Personal_Protection_Measures Darkbloom/int4
+260/660 USD 0.167072304 / 3.22 qwen4-text-zs.SDS_EthanolBio_EN_Roche.World_Personal_Protection_Measures Darkbloom/int4
+261/660 USD 0.168046200 / 3.22 qwen4-images-ss.SDS_EthanolBio_EN_Roche.World_Personal_Protection_Measures Darkbloom/int4
+262/660 USD 0.168990216 / 3.22 qwen4-images-cot.SDS_EthanolBio_EN_Roche.World_Personal_Protection_Measures Darkbloom/int4
+263/660 USD 0.169373688 / 3.22 qwen4-text-ss.SDS_EthanolBio_EN_Roche.World_Personal_Protection_Measures Darkbloom/int4
+264/660 USD 0.169767456 / 3.22 qwen4-text-cot.SDS_EthanolBio_EN_Roche.World_Personal_Protection_Measures Darkbloom/int4
+265/660 USD 0.170339808 / 3.22 qwen4-images-zs.SDS_Gasoline_EN_Phillips.DE_TRGS_510_Storage_class Darkbloom/int4
+266/660 USD 0.170688240 / 3.22 qwen4-text-zs.SDS_Gasoline_EN_Phillips.DE_TRGS_510_Storage_class Darkbloom/int4
+267/660 USD 0.171264552 / 3.22 qwen4-images-ss.SDS_Gasoline_EN_Phillips.DE_TRGS_510_Storage_class Darkbloom/int4
+268/660 USD 0.171837888 / 3.22 qwen4-images-cot.SDS_Gasoline_EN_Phillips.DE_TRGS_510_Storage_class Darkbloom/int4
+269/660 USD 0.172190280 / 3.22 qwen4-text-ss.SDS_Gasoline_EN_Phillips.DE_TRGS_510_Storage_class Darkbloom/int4
+270/660 USD 0.172539696 / 3.22 qwen4-text-cot.SDS_Gasoline_EN_Phillips.DE_TRGS_510_Storage_class Darkbloom/int4
+Darkbloom HTTP 429 qwen4-images-zs.SDS_Gasoline_EN_Phillips.Identifiers retry 1/6 in 15s, held USD 0.930
+271/660 USD 0.173182896 / 3.22 qwen4-images-zs.SDS_Gasoline_EN_Phillips.Identifiers Darkbloom/int4
+272/660 USD 0.173596848 / 3.22 qwen4-text-zs.SDS_Gasoline_EN_Phillips.Identifiers Darkbloom/int4
+273/660 USD 0.174249912 / 3.22 qwen4-images-ss.SDS_Gasoline_EN_Phillips.Identifiers Darkbloom/int4
+274/660 USD 0.174894096 / 3.22 qwen4-images-cot.SDS_Gasoline_EN_Phillips.Identifiers Darkbloom/int4
+275/660 USD 0.175317912 / 3.22 qwen4-text-ss.SDS_Gasoline_EN_Phillips.Identifiers Darkbloom/int4
+276/660 USD 0.175732848 / 3.22 qwen4-text-cot.SDS_Gasoline_EN_Phillips.Identifiers Darkbloom/int4
+277/660 USD 0.176464704 / 3.22 qwen4-images-zs.SDS_Gasoline_EN_Phillips.Physical_Chemical_Properties Darkbloom/int4
+278/660 USD 0.176966592 / 3.22 qwen4-text-zs.SDS_Gasoline_EN_Phillips.Physical_Chemical_Properties Darkbloom/int4
+279/660 USD 0.177697920 / 3.22 qwen4-images-ss.SDS_Gasoline_EN_Phillips.Physical_Chemical_Properties Darkbloom/int4
+Darkbloom HTTP 502 qwen4-images-cot.SDS_Gasoline_EN_Phillips.Physical_Chemical_Properties retry 1/6 in 15s, held USD 0.961
+280/660 USD 0.178475256 / 3.22 qwen4-images-cot.SDS_Gasoline_EN_Phillips.Physical_Chemical_Properties Darkbloom/int4
+281/660 USD 0.179012616 / 3.22 qwen4-text-ss.SDS_Gasoline_EN_Phillips.Physical_Chemical_Properties Darkbloom/int4
+282/660 USD 0.179515776 / 3.22 qwen4-text-cot.SDS_Gasoline_EN_Phillips.Physical_Chemical_Properties Darkbloom/int4
+283/660 USD 0.180199488 / 3.22 qwen4-images-zs.SDS_Gasoline_EN_Phillips.Safety_Related_Properties Darkbloom/int4
+284/660 USD 0.180642864 / 3.22 qwen4-text-zs.SDS_Gasoline_EN_Phillips.Safety_Related_Properties Darkbloom/int4
+285/660 USD 0.181322400 / 3.22 qwen4-images-ss.SDS_Gasoline_EN_Phillips.Safety_Related_Properties Darkbloom/int4
+286/660 USD 0.182039208 / 3.22 qwen4-images-cot.SDS_Gasoline_EN_Phillips.Safety_Related_Properties Darkbloom/int4
+287/660 USD 0.182494104 / 3.22 qwen4-text-ss.SDS_Gasoline_EN_Phillips.Safety_Related_Properties Darkbloom/int4
+288/660 USD 0.182955744 / 3.22 qwen4-text-cot.SDS_Gasoline_EN_Phillips.Safety_Related_Properties Darkbloom/int4
+289/660 USD 0.183685992 / 3.22 qwen4-images-zs.SDS_Gasoline_EN_Phillips.World_Accidental_Release_Measures Darkbloom/int4
+290/660 USD 0.184175904 / 3.22 qwen4-text-zs.SDS_Gasoline_EN_Phillips.World_Accidental_Release_Measures Darkbloom/int4
+291/660 USD 0.184909008 / 3.22 qwen4-images-ss.SDS_Gasoline_EN_Phillips.World_Accidental_Release_Measures Darkbloom/int4
+292/660 USD 0.185640240 / 3.22 qwen4-images-cot.SDS_Gasoline_EN_Phillips.World_Accidental_Release_Measures Darkbloom/int4
+293/660 USD 0.186139056 / 3.22 qwen4-text-ss.SDS_Gasoline_EN_Phillips.World_Accidental_Release_Measures Darkbloom/int4
+294/660 USD 0.186619440 / 3.22 qwen4-text-cot.SDS_Gasoline_EN_Phillips.World_Accidental_Release_Measures Darkbloom/int4
+295/660 USD 0.187350720 / 3.22 qwen4-images-zs.SDS_Gasoline_EN_Phillips.World_Firefighting_Measures Darkbloom/int4
+296/660 USD 0.187868016 / 3.22 qwen4-text-zs.SDS_Gasoline_EN_Phillips.World_Firefighting_Measures Darkbloom/int4
+297/660 USD 0.188631720 / 3.22 qwen4-images-ss.SDS_Gasoline_EN_Phillips.World_Firefighting_Measures Darkbloom/int4
+298/660 USD 0.189413232 / 3.22 qwen4-images-cot.SDS_Gasoline_EN_Phillips.World_Firefighting_Measures Darkbloom/int4
+299/660 USD 0.189980088 / 3.22 qwen4-text-ss.SDS_Gasoline_EN_Phillips.World_Firefighting_Measures Darkbloom/int4
+300/660 USD 0.190529328 / 3.22 qwen4-text-cot.SDS_Gasoline_EN_Phillips.World_Firefighting_Measures Darkbloom/int4
+301/660 USD 0.191264640 / 3.22 qwen4-images-zs.SDS_Gasoline_EN_Phillips.World_First_Aid_Measures Darkbloom/int4
+302/660 USD 0.191777184 / 3.22 qwen4-text-zs.SDS_Gasoline_EN_Phillips.World_First_Aid_Measures Darkbloom/int4
+303/660 USD 0.192540312 / 3.22 qwen4-images-ss.SDS_Gasoline_EN_Phillips.World_First_Aid_Measures Darkbloom/int4
+304/660 USD 0.193296480 / 3.22 qwen4-images-cot.SDS_Gasoline_EN_Phillips.World_First_Aid_Measures Darkbloom/int4
+305/660 USD 0.193815096 / 3.22 qwen4-text-ss.SDS_Gasoline_EN_Phillips.World_First_Aid_Measures Darkbloom/int4
+306/660 USD 0.194336544 / 3.22 qwen4-text-cot.SDS_Gasoline_EN_Phillips.World_First_Aid_Measures Darkbloom/int4
+307/660 USD 0.195063888 / 3.22 qwen4-images-zs.SDS_Gasoline_EN_Phillips.World_GHS_Classification Darkbloom/int4
+308/660 USD 0.195600000 / 3.22 qwen4-text-zs.SDS_Gasoline_EN_Phillips.World_GHS_Classification Darkbloom/int4
+309/660 USD 0.196344984 / 3.22 qwen4-images-ss.SDS_Gasoline_EN_Phillips.World_GHS_Classification Darkbloom/int4
+310/660 USD 0.197121840 / 3.22 qwen4-images-cot.SDS_Gasoline_EN_Phillips.World_GHS_Classification Darkbloom/int4
+311/660 USD 0.197642040 / 3.22 qwen4-text-ss.SDS_Gasoline_EN_Phillips.World_GHS_Classification Darkbloom/int4
+312/660 USD 0.198178560 / 3.22 qwen4-text-cot.SDS_Gasoline_EN_Phillips.World_GHS_Classification Darkbloom/int4
+313/660 USD 0.199015824 / 3.22 qwen4-images-zs.SDS_Gasoline_EN_Phillips.World_GHS_Labeling Darkbloom/int4
+314/660 USD 0.199672368 / 3.22 qwen4-text-zs.SDS_Gasoline_EN_Phillips.World_GHS_Labeling Darkbloom/int4
+315/660 USD 0.200468304 / 3.22 qwen4-images-ss.SDS_Gasoline_EN_Phillips.World_GHS_Labeling Darkbloom/int4
+316/660 USD 0.201307704 / 3.22 qwen4-images-cot.SDS_Gasoline_EN_Phillips.World_GHS_Labeling Darkbloom/int4
+317/660 USD 0.201883608 / 3.22 qwen4-text-ss.SDS_Gasoline_EN_Phillips.World_GHS_Labeling Darkbloom/int4
+318/660 USD 0.202541136 / 3.22 qwen4-text-cot.SDS_Gasoline_EN_Phillips.World_GHS_Labeling Darkbloom/int4
+319/660 USD 0.203355120 / 3.22 qwen4-images-zs.SDS_Gasoline_EN_Phillips.World_Handling_and_Storage Darkbloom/int4
+320/660 USD 0.204014448 / 3.22 qwen4-text-zs.SDS_Gasoline_EN_Phillips.World_Handling_and_Storage Darkbloom/int4
+321/660 USD 0.204815448 / 3.22 qwen4-images-ss.SDS_Gasoline_EN_Phillips.World_Handling_and_Storage Darkbloom/int4
+Darkbloom HTTP 502 qwen4-images-cot.SDS_Gasoline_EN_Phillips.World_Handling_and_Storage retry 1/6 in 15s, held USD 0.992
+322/660 USD 0.205771968 / 3.22 qwen4-images-cot.SDS_Gasoline_EN_Phillips.World_Handling_and_Storage Darkbloom/int4
+323/660 USD 0.206469144 / 3.22 qwen4-text-ss.SDS_Gasoline_EN_Phillips.World_Handling_and_Storage Darkbloom/int4
+324/660 USD 0.207179424 / 3.22 qwen4-text-cot.SDS_Gasoline_EN_Phillips.World_Handling_and_Storage Darkbloom/int4
+325/660 USD 0.207886824 / 3.22 qwen4-images-zs.SDS_Gasoline_EN_Phillips.World_Personal_Protection_Measures Darkbloom/int4
+326/660 USD 0.208356480 / 3.22 qwen4-text-zs.SDS_Gasoline_EN_Phillips.World_Personal_Protection_Measures Darkbloom/int4
+327/660 USD 0.209060472 / 3.22 qwen4-images-ss.SDS_Gasoline_EN_Phillips.World_Personal_Protection_Measures Darkbloom/int4
+328/660 USD 0.209790744 / 3.22 qwen4-images-cot.SDS_Gasoline_EN_Phillips.World_Personal_Protection_Measures Darkbloom/int4
+329/660 USD 0.210276288 / 3.22 qwen4-text-ss.SDS_Gasoline_EN_Phillips.World_Personal_Protection_Measures Darkbloom/int4
+330/660 USD 0.210746928 / 3.22 qwen4-text-cot.SDS_Gasoline_EN_Phillips.World_Personal_Protection_Measures Darkbloom/int4
+331/660 USD 0.211445976 / 3.22 qwen4-images-zs.SDS_Loctite406_DE_Henkel.DE_TRGS_510_Storage_class Darkbloom/int4
+332/660 USD 0.211677528 / 3.22 qwen4-text-zs.SDS_Loctite406_DE_Henkel.DE_TRGS_510_Storage_class Darkbloom/int4
+333/660 USD 0.212378088 / 3.22 qwen4-images-ss.SDS_Loctite406_DE_Henkel.DE_TRGS_510_Storage_class Darkbloom/int4
+334/660 USD 0.213075672 / 3.22 qwen4-images-cot.SDS_Loctite406_DE_Henkel.DE_TRGS_510_Storage_class Darkbloom/int4
+335/660 USD 0.213311184 / 3.22 qwen4-text-ss.SDS_Loctite406_DE_Henkel.DE_TRGS_510_Storage_class Darkbloom/int4
+336/660 USD 0.213543720 / 3.22 qwen4-text-cot.SDS_Loctite406_DE_Henkel.DE_TRGS_510_Storage_class Darkbloom/int4
+337/660 USD 0.214277904 / 3.22 qwen4-images-zs.SDS_Loctite406_DE_Henkel.Identifiers Darkbloom/int4
+338/660 USD 0.214545312 / 3.22 qwen4-text-zs.SDS_Loctite406_DE_Henkel.Identifiers Darkbloom/int4
+339/660 USD 0.215283888 / 3.22 qwen4-images-ss.SDS_Loctite406_DE_Henkel.Identifiers Darkbloom/int4
+340/660 USD 0.216019344 / 3.22 qwen4-images-cot.SDS_Loctite406_DE_Henkel.Identifiers Darkbloom/int4
+341/660 USD 0.216292872 / 3.22 qwen4-text-ss.SDS_Loctite406_DE_Henkel.Identifiers Darkbloom/int4
+342/660 USD 0.216561264 / 3.22 qwen4-text-cot.SDS_Loctite406_DE_Henkel.Identifiers Darkbloom/int4
+343/660 USD 0.217445592 / 3.22 qwen4-images-zs.SDS_Loctite406_DE_Henkel.Physical_Chemical_Properties Darkbloom/int4
+344/660 USD 0.217872936 / 3.22 qwen4-text-zs.SDS_Loctite406_DE_Henkel.Physical_Chemical_Properties Darkbloom/int4
+345/660 USD 0.218771136 / 3.22 qwen4-images-ss.SDS_Loctite406_DE_Henkel.Physical_Chemical_Properties Darkbloom/int4
+346/660 USD 0.219661488 / 3.22 qwen4-images-cot.SDS_Loctite406_DE_Henkel.Physical_Chemical_Properties Darkbloom/int4
+347/660 USD 0.220099824 / 3.22 qwen4-text-ss.SDS_Loctite406_DE_Henkel.Physical_Chemical_Properties Darkbloom/int4
+348/660 USD 0.220530312 / 3.22 qwen4-text-cot.SDS_Loctite406_DE_Henkel.Physical_Chemical_Properties Darkbloom/int4
+349/660 USD 0.221310480 / 3.22 qwen4-images-zs.SDS_Loctite406_DE_Henkel.Safety_Related_Properties Darkbloom/int4
+350/660 USD 0.221643456 / 3.22 qwen4-text-zs.SDS_Loctite406_DE_Henkel.Safety_Related_Properties Darkbloom/int4
+351/660 USD 0.222439752 / 3.22 qwen4-images-ss.SDS_Loctite406_DE_Henkel.Safety_Related_Properties Darkbloom/int4
+352/660 USD 0.223227816 / 3.22 qwen4-images-cot.SDS_Loctite406_DE_Henkel.Safety_Related_Properties Darkbloom/int4
+353/660 USD 0.223559208 / 3.22 qwen4-text-ss.SDS_Loctite406_DE_Henkel.Safety_Related_Properties Darkbloom/int4
+354/660 USD 0.223892304 / 3.22 qwen4-text-cot.SDS_Loctite406_DE_Henkel.Safety_Related_Properties Darkbloom/int4
+355/660 USD 0.224674512 / 3.22 qwen4-images-zs.SDS_Loctite406_DE_Henkel.World_Accidental_Release_Measures Darkbloom/int4
+356/660 USD 0.224987064 / 3.22 qwen4-text-zs.SDS_Loctite406_DE_Henkel.World_Accidental_Release_Measures Darkbloom/int4
+357/660 USD 0.225787104 / 3.22 qwen4-images-ss.SDS_Loctite406_DE_Henkel.World_Accidental_Release_Measures Darkbloom/int4
+358/660 USD 0.226570296 / 3.22 qwen4-images-cot.SDS_Loctite406_DE_Henkel.World_Accidental_Release_Measures Darkbloom/int4
+359/660 USD 0.226891752 / 3.22 qwen4-text-ss.SDS_Loctite406_DE_Henkel.World_Accidental_Release_Measures Darkbloom/int4
+360/660 USD 0.227199528 / 3.22 qwen4-text-cot.SDS_Loctite406_DE_Henkel.World_Accidental_Release_Measures Darkbloom/int4
+361/660 USD 0.228002352 / 3.22 qwen4-images-zs.SDS_Loctite406_DE_Henkel.World_Firefighting_Measures Darkbloom/int4
+362/660 USD 0.228330048 / 3.22 qwen4-text-zs.SDS_Loctite406_DE_Henkel.World_Firefighting_Measures Darkbloom/int4
+363/660 USD 0.229137072 / 3.22 qwen4-images-ss.SDS_Loctite406_DE_Henkel.World_Firefighting_Measures Darkbloom/int4
+364/660 USD 0.229940880 / 3.22 qwen4-images-cot.SDS_Loctite406_DE_Henkel.World_Firefighting_Measures Darkbloom/int4
+365/660 USD 0.230276520 / 3.22 qwen4-text-ss.SDS_Loctite406_DE_Henkel.World_Firefighting_Measures Darkbloom/int4
+366/660 USD 0.230594544 / 3.22 qwen4-text-cot.SDS_Loctite406_DE_Henkel.World_Firefighting_Measures Darkbloom/int4
+367/660 USD 0.231463176 / 3.22 qwen4-images-zs.SDS_Loctite406_DE_Henkel.World_First_Aid_Measures Darkbloom/int4
+368/660 USD 0.231858552 / 3.22 qwen4-text-zs.SDS_Loctite406_DE_Henkel.World_First_Aid_Measures Darkbloom/int4
+369/660 USD 0.232727640 / 3.22 qwen4-images-ss.SDS_Loctite406_DE_Henkel.World_First_Aid_Measures Darkbloom/int4
+370/660 USD 0.233575224 / 3.22 qwen4-images-cot.SDS_Loctite406_DE_Henkel.World_First_Aid_Measures Darkbloom/int4
+371/660 USD 0.233976384 / 3.22 qwen4-text-ss.SDS_Loctite406_DE_Henkel.World_First_Aid_Measures Darkbloom/int4
+372/660 USD 0.234372744 / 3.22 qwen4-text-cot.SDS_Loctite406_DE_Henkel.World_First_Aid_Measures Darkbloom/int4
+373/660 USD 0.235152192 / 3.22 qwen4-images-zs.SDS_Loctite406_DE_Henkel.World_GHS_Classification Darkbloom/int4
+374/660 USD 0.235467456 / 3.22 qwen4-text-zs.SDS_Loctite406_DE_Henkel.World_GHS_Classification Darkbloom/int4
+375/660 USD 0.236251728 / 3.22 qwen4-images-ss.SDS_Loctite406_DE_Henkel.World_GHS_Classification Darkbloom/int4
+376/660 USD 0.237030864 / 3.22 qwen4-images-cot.SDS_Loctite406_DE_Henkel.World_GHS_Classification Darkbloom/int4
+377/660 USD 0.237349512 / 3.22 qwen4-text-ss.SDS_Loctite406_DE_Henkel.World_GHS_Classification Darkbloom/int4
+378/660 USD 0.237679296 / 3.22 qwen4-text-cot.SDS_Loctite406_DE_Henkel.World_GHS_Classification Darkbloom/int4
+379/660 USD 0.238481832 / 3.22 qwen4-images-zs.SDS_Loctite406_DE_Henkel.World_GHS_Labeling Darkbloom/int4
+380/660 USD 0.238821480 / 3.22 qwen4-text-zs.SDS_Loctite406_DE_Henkel.World_GHS_Labeling Darkbloom/int4
+381/660 USD 0.239629776 / 3.22 qwen4-images-ss.SDS_Loctite406_DE_Henkel.World_GHS_Labeling Darkbloom/int4
+382/660 USD 0.240435888 / 3.22 qwen4-images-cot.SDS_Loctite406_DE_Henkel.World_GHS_Labeling Darkbloom/int4
+383/660 USD 0.240776256 / 3.22 qwen4-text-ss.SDS_Loctite406_DE_Henkel.World_GHS_Labeling Darkbloom/int4
+384/660 USD 0.241096584 / 3.22 qwen4-text-cot.SDS_Loctite406_DE_Henkel.World_GHS_Labeling Darkbloom/int4
+385/660 USD 0.241898016 / 3.22 qwen4-images-zs.SDS_Loctite406_DE_Henkel.World_Handling_and_Storage Darkbloom/int4
+386/660 USD 0.242228496 / 3.22 qwen4-text-zs.SDS_Loctite406_DE_Henkel.World_Handling_and_Storage Darkbloom/int4
+387/660 USD 0.243046752 / 3.22 qwen4-images-ss.SDS_Loctite406_DE_Henkel.World_Handling_and_Storage Darkbloom/int4
+388/660 USD 0.243849168 / 3.22 qwen4-images-cot.SDS_Loctite406_DE_Henkel.World_Handling_and_Storage Darkbloom/int4
+389/660 USD 0.244196472 / 3.22 qwen4-text-ss.SDS_Loctite406_DE_Henkel.World_Handling_and_Storage Darkbloom/int4
+390/660 USD 0.244527936 / 3.22 qwen4-text-cot.SDS_Loctite406_DE_Henkel.World_Handling_and_Storage Darkbloom/int4
+391/660 USD 0.245407392 / 3.22 qwen4-images-zs.SDS_Loctite406_DE_Henkel.World_Personal_Protection_Measures Darkbloom/int4
+392/660 USD 0.245859384 / 3.22 qwen4-text-zs.SDS_Loctite406_DE_Henkel.World_Personal_Protection_Measures Darkbloom/int4
+393/660 USD 0.246736584 / 3.22 qwen4-images-ss.SDS_Loctite406_DE_Henkel.World_Personal_Protection_Measures Darkbloom/int4
+394/660 USD 0.247681968 / 3.22 qwen4-images-cot.SDS_Loctite406_DE_Henkel.World_Personal_Protection_Measures Darkbloom/int4
+395/660 USD 0.248158920 / 3.22 qwen4-text-ss.SDS_Loctite406_DE_Henkel.World_Personal_Protection_Measures Darkbloom/int4
+396/660 USD 0.248634504 / 3.22 qwen4-text-cot.SDS_Loctite406_DE_Henkel.World_Personal_Protection_Measures Darkbloom/int4
+397/660 USD 0.249456696 / 3.22 qwen4-images-zs.SDS_Piryt_EN_AkzoNobel.DE_TRGS_510_Storage_class Darkbloom/int4
+398/660 USD 0.249738744 / 3.22 qwen4-text-zs.SDS_Piryt_EN_AkzoNobel.DE_TRGS_510_Storage_class Darkbloom/int4
+Darkbloom HTTP 429 qwen4-images-ss.SDS_Piryt_EN_AkzoNobel.DE_TRGS_510_Storage_class retry 1/6 in 15s, held USD 1.023
+399/660 USD 0.250564896 / 3.22 qwen4-images-ss.SDS_Piryt_EN_AkzoNobel.DE_TRGS_510_Storage_class Darkbloom/int4
+400/660 USD 0.251388072 / 3.22 qwen4-images-cot.SDS_Piryt_EN_AkzoNobel.DE_TRGS_510_Storage_class Darkbloom/int4
+401/660 USD 0.251674080 / 3.22 qwen4-text-ss.SDS_Piryt_EN_AkzoNobel.DE_TRGS_510_Storage_class Darkbloom/int4
+402/660 USD 0.251957112 / 3.22 qwen4-text-cot.SDS_Piryt_EN_AkzoNobel.DE_TRGS_510_Storage_class Darkbloom/int4
+403/660 USD 0.252816024 / 3.22 qwen4-images-zs.SDS_Piryt_EN_AkzoNobel.Identifiers Darkbloom/int4
+404/660 USD 0.253132920 / 3.22 qwen4-text-zs.SDS_Piryt_EN_AkzoNobel.Identifiers Darkbloom/int4
+405/660 USD 0.254001696 / 3.22 qwen4-images-ss.SDS_Piryt_EN_AkzoNobel.Identifiers Darkbloom/int4
+406/660 USD 0.254866920 / 3.22 qwen4-images-cot.SDS_Piryt_EN_AkzoNobel.Identifiers Darkbloom/int4
+407/660 USD 0.255193680 / 3.22 qwen4-text-ss.SDS_Piryt_EN_AkzoNobel.Identifiers Darkbloom/int4
+408/660 USD 0.255511560 / 3.22 qwen4-text-cot.SDS_Piryt_EN_AkzoNobel.Identifiers Darkbloom/int4
+409/660 USD 0.256483032 / 3.22 qwen4-images-zs.SDS_Piryt_EN_AkzoNobel.Physical_Chemical_Properties Darkbloom/int4
+410/660 USD 0.256914792 / 3.22 qwen4-text-zs.SDS_Piryt_EN_AkzoNobel.Physical_Chemical_Properties Darkbloom/int4
+411/660 USD 0.257896248 / 3.22 qwen4-images-ss.SDS_Piryt_EN_AkzoNobel.Physical_Chemical_Properties Darkbloom/int4
+412/660 USD 0.258869712 / 3.22 qwen4-images-cot.SDS_Piryt_EN_AkzoNobel.Physical_Chemical_Properties Darkbloom/int4
+413/660 USD 0.259309296 / 3.22 qwen4-text-ss.SDS_Piryt_EN_AkzoNobel.Physical_Chemical_Properties Darkbloom/int4
+414/660 USD 0.2596782096 / 3.22 qwen4-text-cot.SDS_Piryt_EN_AkzoNobel.Physical_Chemical_Properties Darkbloom/int4
+415/660 USD 0.2605913136 / 3.22 qwen4-images-zs.SDS_Piryt_EN_AkzoNobel.Safety_Related_Properties Darkbloom/int4
+416/660 USD 0.2609667216 / 3.22 qwen4-text-zs.SDS_Piryt_EN_AkzoNobel.Safety_Related_Properties Darkbloom/int4
+417/660 USD 0.2618973936 / 3.22 qwen4-images-ss.SDS_Piryt_EN_AkzoNobel.Safety_Related_Properties Darkbloom/int4
+418/660 USD 0.2628062976 / 3.22 qwen4-images-cot.SDS_Piryt_EN_AkzoNobel.Safety_Related_Properties Darkbloom/int4
+419/660 USD 0.2631884736 / 3.22 qwen4-text-ss.SDS_Piryt_EN_AkzoNobel.Safety_Related_Properties Darkbloom/int4
+420/660 USD 0.2635624176 / 3.22 qwen4-text-cot.SDS_Piryt_EN_AkzoNobel.Safety_Related_Properties Darkbloom/int4
+421/660 USD 0.2645641056 / 3.22 qwen4-images-zs.SDS_Piryt_EN_AkzoNobel.World_Accidental_Release_Measures Darkbloom/int4
+422/660 USD 0.2650345776 / 3.22 qwen4-text-zs.SDS_Piryt_EN_AkzoNobel.World_Accidental_Release_Measures Darkbloom/int4
+423/660 USD 0.2660404176 / 3.22 qwen4-images-ss.SDS_Piryt_EN_AkzoNobel.World_Accidental_Release_Measures Darkbloom/int4
+424/660 USD 0.2670453936 / 3.22 qwen4-images-cot.SDS_Piryt_EN_AkzoNobel.World_Accidental_Release_Measures Darkbloom/int4
+425/660 USD 0.2675344176 / 3.22 qwen4-text-ss.SDS_Piryt_EN_AkzoNobel.World_Accidental_Release_Measures Darkbloom/int4
+426/660 USD 0.2680199856 / 3.22 qwen4-text-cot.SDS_Piryt_EN_AkzoNobel.World_Accidental_Release_Measures Darkbloom/int4
+427/660 USD 0.2689509936 / 3.22 qwen4-images-zs.SDS_Piryt_EN_AkzoNobel.World_Firefighting_Measures Darkbloom/int4
+428/660 USD 0.2693548176 / 3.22 qwen4-text-zs.SDS_Piryt_EN_AkzoNobel.World_Firefighting_Measures Darkbloom/int4
+429/660 USD 0.2703042816 / 3.22 qwen4-images-ss.SDS_Piryt_EN_AkzoNobel.World_Firefighting_Measures Darkbloom/int4
+Darkbloom HTTP 502 qwen4-images-cot.SDS_Piryt_EN_AkzoNobel.World_Firefighting_Measures retry 1/6 in 15s, held USD 1.054
+430/660 USD 0.2712354096 / 3.22 qwen4-images-cot.SDS_Piryt_EN_AkzoNobel.World_Firefighting_Measures Darkbloom/int4
+431/660 USD 0.2716378176 / 3.22 qwen4-text-ss.SDS_Piryt_EN_AkzoNobel.World_Firefighting_Measures Darkbloom/int4
+432/660 USD 0.2720436336 / 3.22 qwen4-text-cot.SDS_Piryt_EN_AkzoNobel.World_Firefighting_Measures Darkbloom/int4
+433/660 USD 0.2731654416 / 3.22 qwen4-images-zs.SDS_Piryt_EN_AkzoNobel.World_First_Aid_Measures Darkbloom/int4
+434/660 USD 0.2737106736 / 3.22 qwen4-text-zs.SDS_Piryt_EN_AkzoNobel.World_First_Aid_Measures Darkbloom/int4
+435/660 USD 0.2748116256 / 3.22 qwen4-images-ss.SDS_Piryt_EN_AkzoNobel.World_First_Aid_Measures Darkbloom/int4
+436/660 USD 0.2759254896 / 3.22 qwen4-images-cot.SDS_Piryt_EN_AkzoNobel.World_First_Aid_Measures Darkbloom/int4
+437/660 USD 0.2764798176 / 3.22 qwen4-text-ss.SDS_Piryt_EN_AkzoNobel.World_First_Aid_Measures Darkbloom/int4
+438/660 USD 0.2770227216 / 3.22 qwen4-text-cot.SDS_Piryt_EN_AkzoNobel.World_First_Aid_Measures Darkbloom/int4
+439/660 USD 0.2779555536 / 3.22 qwen4-images-zs.SDS_Piryt_EN_AkzoNobel.World_GHS_Classification Darkbloom/int4
+440/660 USD 0.2783607696 / 3.22 qwen4-text-zs.SDS_Piryt_EN_AkzoNobel.World_GHS_Classification Darkbloom/int4
+441/660 USD 0.2793024576 / 3.22 qwen4-images-ss.SDS_Piryt_EN_AkzoNobel.World_GHS_Classification Darkbloom/int4
+442/660 USD 0.2802372816 / 3.22 qwen4-images-cot.SDS_Piryt_EN_AkzoNobel.World_GHS_Classification Darkbloom/int4
+443/660 USD 0.2806532256 / 3.22 qwen4-text-ss.SDS_Piryt_EN_AkzoNobel.World_GHS_Classification Darkbloom/int4
+444/660 USD 0.2810623056 / 3.22 qwen4-text-cot.SDS_Piryt_EN_AkzoNobel.World_GHS_Classification Darkbloom/int4
+445/660 USD 0.2819861136 / 3.22 qwen4-images-zs.SDS_Piryt_EN_AkzoNobel.World_GHS_Labeling Darkbloom/int4
+446/660 USD 0.2825100336 / 3.22 qwen4-text-zs.SDS_Piryt_EN_AkzoNobel.World_GHS_Labeling Darkbloom/int4
+447/660 USD 0.2834534256 / 3.22 qwen4-images-ss.SDS_Piryt_EN_AkzoNobel.World_GHS_Labeling Darkbloom/int4
+448/660 USD 0.2843782176 / 3.22 qwen4-images-cot.SDS_Piryt_EN_AkzoNobel.World_GHS_Labeling Darkbloom/int4
+449/660 USD 0.2847817536 / 3.22 qwen4-text-ss.SDS_Piryt_EN_AkzoNobel.World_GHS_Labeling Darkbloom/int4
+450/660 USD 0.2852440176 / 3.22 qwen4-text-cot.SDS_Piryt_EN_AkzoNobel.World_GHS_Labeling Darkbloom/int4
+451/660 USD 0.2861713296 / 3.22 qwen4-images-zs.SDS_Piryt_EN_AkzoNobel.World_Handling_and_Storage Darkbloom/int4
+452/660 USD 0.2865865776 / 3.22 qwen4-text-zs.SDS_Piryt_EN_AkzoNobel.World_Handling_and_Storage Darkbloom/int4
+453/660 USD 0.2875572096 / 3.22 qwen4-images-ss.SDS_Piryt_EN_AkzoNobel.World_Handling_and_Storage Darkbloom/int4
+454/660 USD 0.2885001936 / 3.22 qwen4-images-cot.SDS_Piryt_EN_AkzoNobel.World_Handling_and_Storage Darkbloom/int4
+455/660 USD 0.2889469536 / 3.22 qwen4-text-ss.SDS_Piryt_EN_AkzoNobel.World_Handling_and_Storage Darkbloom/int4
+456/660 USD 0.2893640496 / 3.22 qwen4-text-cot.SDS_Piryt_EN_AkzoNobel.World_Handling_and_Storage Darkbloom/int4
+457/660 USD 0.2903269056 / 3.22 qwen4-images-zs.SDS_Piryt_EN_AkzoNobel.World_Personal_Protection_Measures Darkbloom/int4
+458/660 USD 0.2907414096 / 3.22 qwen4-text-zs.SDS_Piryt_EN_AkzoNobel.World_Personal_Protection_Measures Darkbloom/int4
+459/660 USD 0.2917028736 / 3.22 qwen4-images-ss.SDS_Piryt_EN_AkzoNobel.World_Personal_Protection_Measures Darkbloom/int4
+460/660 USD 0.2926667136 / 3.22 qwen4-images-cot.SDS_Piryt_EN_AkzoNobel.World_Personal_Protection_Measures Darkbloom/int4
+461/660 USD 0.2930953776 / 3.22 qwen4-text-ss.SDS_Piryt_EN_AkzoNobel.World_Personal_Protection_Measures Darkbloom/int4
+462/660 USD 0.2935108656 / 3.22 qwen4-text-cot.SDS_Piryt_EN_AkzoNobel.World_Personal_Protection_Measures Darkbloom/int4
+463/660 USD 0.2941003776 / 3.22 qwen4-images-zs.SDS_SULFURIC_EN_Univar.DE_TRGS_510_Storage_class Darkbloom/int4
+464/660 USD 0.2942589936 / 3.22 qwen4-text-zs.SDS_SULFURIC_EN_Univar.DE_TRGS_510_Storage_class Darkbloom/int4
+465/660 USD 0.2948524656 / 3.22 qwen4-images-ss.SDS_SULFURIC_EN_Univar.DE_TRGS_510_Storage_class Darkbloom/int4
+466/660 USD 0.2954429616 / 3.22 qwen4-images-cot.SDS_SULFURIC_EN_Univar.DE_TRGS_510_Storage_class Darkbloom/int4
+467/660 USD 0.2956055376 / 3.22 qwen4-text-ss.SDS_SULFURIC_EN_Univar.DE_TRGS_510_Storage_class Darkbloom/int4
+468/660 USD 0.2957651376 / 3.22 qwen4-text-cot.SDS_SULFURIC_EN_Univar.DE_TRGS_510_Storage_class Darkbloom/int4
+469/660 USD 0.2964897216 / 3.22 qwen4-images-zs.SDS_SULFURIC_EN_Univar.Identifiers Darkbloom/int4
+470/660 USD 0.2967809616 / 3.22 qwen4-text-zs.SDS_SULFURIC_EN_Univar.Identifiers Darkbloom/int4
+471/660 USD 0.2974866096 / 3.22 qwen4-images-ss.SDS_SULFURIC_EN_Univar.Identifiers Darkbloom/int4
+472/660 USD 0.2982121776 / 3.22 qwen4-images-cot.SDS_SULFURIC_EN_Univar.Identifiers Darkbloom/int4
+473/660 USD 0.2982121776 / 3.22 qwen4-text-ss.SDS_SULFURIC_EN_Univar.Identifiers Darkbloom/int4
+474/660 USD 0.2985044016 / 3.22 qwen4-text-cot.SDS_SULFURIC_EN_Univar.Identifiers Darkbloom/int4
+475/660 USD 0.2992220256 / 3.22 qwen4-images-zs.SDS_SULFURIC_EN_Univar.Physical_Chemical_Properties Darkbloom/int4
+476/660 USD 0.2995015536 / 3.22 qwen4-text-zs.SDS_SULFURIC_EN_Univar.Physical_Chemical_Properties Darkbloom/int4
+Darkbloom HTTP 429 qwen4-images-ss.SDS_SULFURIC_EN_Univar.Physical_Chemical_Properties retry 1/6 in 15s, held USD 1.085
+477/660 USD 0.3002307456 / 3.22 qwen4-images-ss.SDS_SULFURIC_EN_Univar.Physical_Chemical_Properties Darkbloom/int4
+478/660 USD 0.3009493536 / 3.22 qwen4-images-cot.SDS_SULFURIC_EN_Univar.Physical_Chemical_Properties Darkbloom/int4
+479/660 USD 0.3012381456 / 3.22 qwen4-text-ss.SDS_SULFURIC_EN_Univar.Physical_Chemical_Properties Darkbloom/int4
+480/660 USD 0.3015218256 / 3.22 qwen4-text-cot.SDS_SULFURIC_EN_Univar.Physical_Chemical_Properties Darkbloom/int4
+481/660 USD 0.3021936096 / 3.22 qwen4-images-zs.SDS_SULFURIC_EN_Univar.Safety_Related_Properties Darkbloom/int4
+482/660 USD 0.3024406896 / 3.22 qwen4-text-zs.SDS_SULFURIC_EN_Univar.Safety_Related_Properties Darkbloom/int4
+483/660 USD 0.3031278816 / 3.22 qwen4-images-ss.SDS_SULFURIC_EN_Univar.Safety_Related_Properties Darkbloom/int4
+484/660 USD 0.3038127456 / 3.22 qwen4-images-cot.SDS_SULFURIC_EN_Univar.Safety_Related_Properties Darkbloom/int4
+485/660 USD 0.3040690416 / 3.22 qwen4-text-ss.SDS_SULFURIC_EN_Univar.Safety_Related_Properties Darkbloom/int4
+486/660 USD 0.3043171056 / 3.22 qwen4-text-cot.SDS_SULFURIC_EN_Univar.Safety_Related_Properties Darkbloom/int4
+487/660 USD 0.3049688976 / 3.22 qwen4-images-zs.SDS_SULFURIC_EN_Univar.World_Accidental_Release_Measures Darkbloom/int4
+488/660 USD 0.3051923856 / 3.22 qwen4-text-zs.SDS_SULFURIC_EN_Univar.World_Accidental_Release_Measures Darkbloom/int4
+489/660 USD 0.3058611456 / 3.22 qwen4-images-ss.SDS_SULFURIC_EN_Univar.World_Accidental_Release_Measures Darkbloom/int4
+490/660 USD 0.3065139216 / 3.22 qwen4-images-cot.SDS_SULFURIC_EN_Univar.World_Accidental_Release_Measures Darkbloom/int4
+491/660 USD 0.3067517856 / 3.22 qwen4-text-ss.SDS_SULFURIC_EN_Univar.World_Accidental_Release_Measures Darkbloom/int4
+492/660 USD 0.3069854736 / 3.22 qwen4-text-cot.SDS_SULFURIC_EN_Univar.World_Accidental_Release_Measures Darkbloom/int4
+493/660 USD 0.3076754496 / 3.22 qwen4-images-zs.SDS_SULFURIC_EN_Univar.World_Firefighting_Measures Darkbloom/int4
+494/660 USD 0.3079264656 / 3.22 qwen4-text-zs.SDS_SULFURIC_EN_Univar.World_Firefighting_Measures Darkbloom/int4
+495/660 USD 0.3086338896 / 3.22 qwen4-images-ss.SDS_SULFURIC_EN_Univar.World_Firefighting_Measures Darkbloom/int4
+496/660 USD 0.3093248496 / 3.22 qwen4-images-cot.SDS_SULFURIC_EN_Univar.World_Firefighting_Measures Darkbloom/int4
+497/660 USD 0.3095708496 / 3.22 qwen4-text-ss.SDS_SULFURIC_EN_Univar.World_Firefighting_Measures Darkbloom/int4
+498/660 USD 0.3098202576 / 3.22 qwen4-text-cot.SDS_SULFURIC_EN_Univar.World_Firefighting_Measures Darkbloom/int4
+499/660 USD 0.3105175776 / 3.22 qwen4-images-zs.SDS_SULFURIC_EN_Univar.World_First_Aid_Measures Darkbloom/int4
+500/660 USD 0.3107796816 / 3.22 qwen4-text-zs.SDS_SULFURIC_EN_Univar.World_First_Aid_Measures Darkbloom/int4
+501/660 USD 0.3114898416 / 3.22 qwen4-images-ss.SDS_SULFURIC_EN_Univar.World_First_Aid_Measures Darkbloom/int4
+502/660 USD 0.3121881456 / 3.22 qwen4-images-cot.SDS_SULFURIC_EN_Univar.World_First_Aid_Measures Darkbloom/int4
+503/660 USD 0.3124688496 / 3.22 qwen4-text-ss.SDS_SULFURIC_EN_Univar.World_First_Aid_Measures Darkbloom/int4
+504/660 USD 0.3127319376 / 3.22 qwen4-text-cot.SDS_SULFURIC_EN_Univar.World_First_Aid_Measures Darkbloom/int4
+505/660 USD 0.3133861536 / 3.22 qwen4-images-zs.SDS_SULFURIC_EN_Univar.World_GHS_Classification Darkbloom/int4
+506/660 USD 0.3136247376 / 3.22 qwen4-text-zs.SDS_SULFURIC_EN_Univar.World_GHS_Classification Darkbloom/int4
+507/660 USD 0.3142929936 / 3.22 qwen4-images-ss.SDS_SULFURIC_EN_Univar.World_GHS_Classification Darkbloom/int4
+508/660 USD 0.3149481936 / 3.22 qwen4-images-cot.SDS_SULFURIC_EN_Univar.World_GHS_Classification Darkbloom/int4
+509/660 USD 0.3151908816 / 3.22 qwen4-text-ss.SDS_SULFURIC_EN_Univar.World_GHS_Classification Darkbloom/int4
+510/660 USD 0.3154212336 / 3.22 qwen4-text-cot.SDS_SULFURIC_EN_Univar.World_GHS_Classification Darkbloom/int4
+511/660 USD 0.3161110656 / 3.22 qwen4-images-zs.SDS_SULFURIC_EN_Univar.World_GHS_Labeling Darkbloom/int4
+512/660 USD 0.3164362416 / 3.22 qwen4-text-zs.SDS_SULFURIC_EN_Univar.World_GHS_Labeling Darkbloom/int4
+513/660 USD 0.3171470976 / 3.22 qwen4-images-ss.SDS_SULFURIC_EN_Univar.World_GHS_Labeling Darkbloom/int4
+514/660 USD 0.3178564896 / 3.22 qwen4-images-cot.SDS_SULFURIC_EN_Univar.World_GHS_Labeling Darkbloom/int4
+515/660 USD 0.3181337136 / 3.22 qwen4-text-ss.SDS_SULFURIC_EN_Univar.World_GHS_Labeling Darkbloom/int4
+516/660 USD 0.3184266096 / 3.22 qwen4-text-cot.SDS_SULFURIC_EN_Univar.World_GHS_Labeling Darkbloom/int4
+517/660 USD 0.3190982016 / 3.22 qwen4-images-zs.SDS_SULFURIC_EN_Univar.World_Handling_and_Storage Darkbloom/int4
+518/660 USD 0.3193341456 / 3.22 qwen4-text-zs.SDS_SULFURIC_EN_Univar.World_Handling_and_Storage Darkbloom/int4
+519/660 USD 0.3200208336 / 3.22 qwen4-images-ss.SDS_SULFURIC_EN_Univar.World_Handling_and_Storage Darkbloom/int4
+520/660 USD 0.3206934096 / 3.22 qwen4-images-cot.SDS_SULFURIC_EN_Univar.World_Handling_and_Storage Darkbloom/int4
+521/660 USD 0.3209444496 / 3.22 qwen4-text-ss.SDS_SULFURIC_EN_Univar.World_Handling_and_Storage Darkbloom/int4
+522/660 USD 0.3211813776 / 3.22 qwen4-text-cot.SDS_SULFURIC_EN_Univar.World_Handling_and_Storage Darkbloom/int4
+523/660 USD 0.3218744016 / 3.22 qwen4-images-zs.SDS_SULFURIC_EN_Univar.World_Personal_Protection_Measures Darkbloom/int4
+524/660 USD 0.3221427216 / 3.22 qwen4-text-zs.SDS_SULFURIC_EN_Univar.World_Personal_Protection_Measures Darkbloom/int4
+525/660 USD 0.3228477456 / 3.22 qwen4-images-ss.SDS_SULFURIC_EN_Univar.World_Personal_Protection_Measures Darkbloom/int4
+526/660 USD 0.3235417536 / 3.22 qwen4-images-cot.SDS_SULFURIC_EN_Univar.World_Personal_Protection_Measures Darkbloom/int4
+527/660 USD 0.3238096896 / 3.22 qwen4-text-ss.SDS_SULFURIC_EN_Univar.World_Personal_Protection_Measures Darkbloom/int4
+528/660 USD 0.3240789936 / 3.22 qwen4-text-cot.SDS_SULFURIC_EN_Univar.World_Personal_Protection_Measures Darkbloom/int4
+529/660 USD 0.3245514096 / 3.22 qwen4-images-zs.SDS_Sodium_EN_Ricca.DE_TRGS_510_Storage_class Darkbloom/int4
+530/660 USD 0.3246462816 / 3.22 qwen4-text-zs.SDS_Sodium_EN_Ricca.DE_TRGS_510_Storage_class Darkbloom/int4
+531/660 USD 0.3251226576 / 3.22 qwen4-images-ss.SDS_Sodium_EN_Ricca.DE_TRGS_510_Storage_class Darkbloom/int4
+532/660 USD 0.3255960576 / 3.22 qwen4-images-cot.SDS_Sodium_EN_Ricca.DE_TRGS_510_Storage_class Darkbloom/int4
+533/660 USD 0.3256948896 / 3.22 qwen4-text-ss.SDS_Sodium_EN_Ricca.DE_TRGS_510_Storage_class Darkbloom/int4
+534/660 USD 0.3257907456 / 3.22 qwen4-text-cot.SDS_Sodium_EN_Ricca.DE_TRGS_510_Storage_class Darkbloom/int4
+535/660 USD 0.3262998816 / 3.22 qwen4-images-zs.SDS_Sodium_EN_Ricca.Identifiers Darkbloom/int4
+536/660 USD 0.3264415536 / 3.22 qwen4-text-zs.SDS_Sodium_EN_Ricca.Identifiers Darkbloom/int4
+537/660 USD 0.3269605536 / 3.22 qwen4-images-ss.SDS_Sodium_EN_Ricca.Identifiers Darkbloom/int4
+538/660 USD 0.3274706736 / 3.22 qwen4-images-cot.SDS_Sodium_EN_Ricca.Identifiers Darkbloom/int4
+539/660 USD 0.3276226416 / 3.22 qwen4-text-ss.SDS_Sodium_EN_Ricca.Identifiers Darkbloom/int4
+540/660 USD 0.3277552176 / 3.22 qwen4-text-cot.SDS_Sodium_EN_Ricca.Identifiers Darkbloom/int4
+541/660 USD 0.3283471056 / 3.22 qwen4-images-zs.SDS_Sodium_EN_Ricca.Physical_Chemical_Properties Darkbloom/int4
+542/660 USD 0.3285746976 / 3.22 qwen4-text-zs.SDS_Sodium_EN_Ricca.Physical_Chemical_Properties Darkbloom/int4
+543/660 USD 0.3291853536 / 3.22 qwen4-images-ss.SDS_Sodium_EN_Ricca.Physical_Chemical_Properties Darkbloom/int4
+544/660 USD 0.3297854256 / 3.22 qwen4-images-cot.SDS_Sodium_EN_Ricca.Physical_Chemical_Properties Darkbloom/int4
+545/660 USD 0.3300191136 / 3.22 qwen4-text-ss.SDS_Sodium_EN_Ricca.Physical_Chemical_Properties Darkbloom/int4
+546/660 USD 0.3302438016 / 3.22 qwen4-text-cot.SDS_Sodium_EN_Ricca.Physical_Chemical_Properties Darkbloom/int4
+547/660 USD 0.3308051136 / 3.22 qwen4-images-zs.SDS_Sodium_EN_Ricca.Safety_Related_Properties Darkbloom/int4
+548/660 USD 0.3309888816 / 3.22 qwen4-text-zs.SDS_Sodium_EN_Ricca.Safety_Related_Properties Darkbloom/int4
+549/660 USD 0.3315650256 / 3.22 qwen4-images-ss.SDS_Sodium_EN_Ricca.Safety_Related_Properties Darkbloom/int4
+550/660 USD 0.3321273216 / 3.22 qwen4-images-cot.SDS_Sodium_EN_Ricca.Safety_Related_Properties Darkbloom/int4
+551/660 USD 0.3323259216 / 3.22 qwen4-text-ss.SDS_Sodium_EN_Ricca.Safety_Related_Properties Darkbloom/int4
+552/660 USD 0.3325106736 / 3.22 qwen4-text-cot.SDS_Sodium_EN_Ricca.Safety_Related_Properties Darkbloom/int4
+553/660 USD 0.3330355776 / 3.22 qwen4-images-zs.SDS_Sodium_EN_Ricca.World_Accidental_Release_Measures Darkbloom/int4
+554/660 USD 0.3331839456 / 3.22 qwen4-text-zs.SDS_Sodium_EN_Ricca.World_Accidental_Release_Measures Darkbloom/int4
+555/660 USD 0.3337266816 / 3.22 qwen4-images-ss.SDS_Sodium_EN_Ricca.World_Accidental_Release_Measures Darkbloom/int4
+556/660 USD 0.3342560256 / 3.22 qwen4-images-cot.SDS_Sodium_EN_Ricca.World_Accidental_Release_Measures Darkbloom/int4
+557/660 USD 0.3344200656 / 3.22 qwen4-text-ss.SDS_Sodium_EN_Ricca.World_Accidental_Release_Measures Darkbloom/int4
+558/660 USD 0.3345669696 / 3.22 qwen4-text-cot.SDS_Sodium_EN_Ricca.World_Accidental_Release_Measures Darkbloom/int4
+559/660 USD 0.3351021216 / 3.22 qwen4-images-zs.SDS_Sodium_EN_Ricca.World_Firefighting_Measures Darkbloom/int4
+560/660 USD 0.3352519536 / 3.22 qwen4-text-zs.SDS_Sodium_EN_Ricca.World_Firefighting_Measures Darkbloom/int4
+561/660 USD 0.3357993696 / 3.22 qwen4-images-ss.SDS_Sodium_EN_Ricca.World_Firefighting_Measures Darkbloom/int4
+562/660 USD 0.3363303216 / 3.22 qwen4-images-cot.SDS_Sodium_EN_Ricca.World_Firefighting_Measures Darkbloom/int4
+563/660 USD 0.3364973136 / 3.22 qwen4-text-ss.SDS_Sodium_EN_Ricca.World_Firefighting_Measures Darkbloom/int4
+564/660 USD 0.3366481296 / 3.22 qwen4-text-cot.SDS_Sodium_EN_Ricca.World_Firefighting_Measures Darkbloom/int4
+565/660 USD 0.3372149616 / 3.22 qwen4-images-zs.SDS_Sodium_EN_Ricca.World_First_Aid_Measures Darkbloom/int4
+566/660 USD 0.3373992096 / 3.22 qwen4-text-zs.SDS_Sodium_EN_Ricca.World_First_Aid_Measures Darkbloom/int4
+567/660 USD 0.3379895376 / 3.22 qwen4-images-ss.SDS_Sodium_EN_Ricca.World_First_Aid_Measures Darkbloom/int4
+568/660 USD 0.3385573536 / 3.22 qwen4-images-cot.SDS_Sodium_EN_Ricca.World_First_Aid_Measures Darkbloom/int4
+569/660 USD 0.3387733056 / 3.22 qwen4-text-ss.SDS_Sodium_EN_Ricca.World_First_Aid_Measures Darkbloom/int4
+570/660 USD 0.3389592576 / 3.22 qwen4-text-cot.SDS_Sodium_EN_Ricca.World_First_Aid_Measures Darkbloom/int4
+571/660 USD 0.3394913376 / 3.22 qwen4-images-zs.SDS_Sodium_EN_Ricca.World_GHS_Classification Darkbloom/int4
+572/660 USD 0.3396458736 / 3.22 qwen4-text-zs.SDS_Sodium_EN_Ricca.World_GHS_Classification Darkbloom/int4
+573/660 USD 0.3401863776 / 3.22 qwen4-images-ss.SDS_Sodium_EN_Ricca.World_GHS_Classification Darkbloom/int4
+574/660 USD 0.3407194416 / 3.22 qwen4-images-cot.SDS_Sodium_EN_Ricca.World_GHS_Classification Darkbloom/int4
+575/660 USD 0.3408824016 / 3.22 qwen4-text-ss.SDS_Sodium_EN_Ricca.World_GHS_Classification Darkbloom/int4
+576/660 USD 0.3410379216 / 3.22 qwen4-text-cot.SDS_Sodium_EN_Ricca.World_GHS_Classification Darkbloom/int4
+577/660 USD 0.3415481616 / 3.22 qwen4-images-zs.SDS_Sodium_EN_Ricca.World_GHS_Labeling Darkbloom/int4
+578/660 USD 0.3416782656 / 3.22 qwen4-text-zs.SDS_Sodium_EN_Ricca.World_GHS_Labeling Darkbloom/int4
+579/660 USD 0.3422054976 / 3.22 qwen4-images-ss.SDS_Sodium_EN_Ricca.World_GHS_Labeling Darkbloom/int4
+580/660 USD 0.3427167216 / 3.22 qwen4-images-cot.SDS_Sodium_EN_Ricca.World_GHS_Labeling Darkbloom/int4
+581/660 USD 0.3428690016 / 3.22 qwen4-text-ss.SDS_Sodium_EN_Ricca.World_GHS_Labeling Darkbloom/int4
+582/660 USD 0.3429995136 / 3.22 qwen4-text-cot.SDS_Sodium_EN_Ricca.World_GHS_Labeling Darkbloom/int4
+583/660 USD 0.3435144096 / 3.22 qwen4-images-zs.SDS_Sodium_EN_Ricca.World_Handling_and_Storage Darkbloom/int4
+584/660 USD 0.3436794096 / 3.22 qwen4-text-zs.SDS_Sodium_EN_Ricca.World_Handling_and_Storage Darkbloom/int4
+585/660 USD 0.3442094016 / 3.22 qwen4-images-ss.SDS_Sodium_EN_Ricca.World_Handling_and_Storage Darkbloom/int4
+586/660 USD 0.3447252816 / 3.22 qwen4-images-cot.SDS_Sodium_EN_Ricca.World_Handling_and_Storage Darkbloom/int4
+587/660 USD 0.3448787376 / 3.22 qwen4-text-ss.SDS_Sodium_EN_Ricca.World_Handling_and_Storage Darkbloom/int4
+588/660 USD 0.3450447216 / 3.22 qwen4-text-cot.SDS_Sodium_EN_Ricca.World_Handling_and_Storage Darkbloom/int4
+589/660 USD 0.3455836416 / 3.22 qwen4-images-zs.SDS_Sodium_EN_Ricca.World_Personal_Protection_Measures Darkbloom/int4
+590/660 USD 0.3457434336 / 3.22 qwen4-text-zs.SDS_Sodium_EN_Ricca.World_Personal_Protection_Measures Darkbloom/int4
+591/660 USD 0.3462806736 / 3.22 qwen4-images-ss.SDS_Sodium_EN_Ricca.World_Personal_Protection_Measures Darkbloom/int4
+592/660 USD 0.3468205776 / 3.22 qwen4-images-cot.SDS_Sodium_EN_Ricca.World_Personal_Protection_Measures Darkbloom/int4
+593/660 USD 0.3469907856 / 3.22 qwen4-text-ss.SDS_Sodium_EN_Ricca.World_Personal_Protection_Measures Darkbloom/int4
+594/660 USD 0.3471515616 / 3.22 qwen4-text-cot.SDS_Sodium_EN_Ricca.World_Personal_Protection_Measures Darkbloom/int4
+595/660 USD 0.3479530896 / 3.22 qwen4-images-zs.SDS_ecovio_PS1606_DE_BASF.DE_TRGS_510_Storage_class Darkbloom/int4
+596/660 USD 0.3482071536 / 3.22 qwen4-text-zs.SDS_ecovio_PS1606_DE_BASF.DE_TRGS_510_Storage_class Darkbloom/int4
+597/660 USD 0.3490126416 / 3.22 qwen4-images-ss.SDS_ecovio_PS1606_DE_BASF.DE_TRGS_510_Storage_class Darkbloom/int4
+598/660 USD 0.3498144336 / 3.22 qwen4-images-cot.SDS_ecovio_PS1606_DE_BASF.DE_TRGS_510_Storage_class Darkbloom/int4
+599/660 USD 0.3500724576 / 3.22 qwen4-text-ss.SDS_ecovio_PS1606_DE_BASF.DE_TRGS_510_Storage_class Darkbloom/int4
+600/660 USD 0.3503275056 / 3.22 qwen4-text-cot.SDS_ecovio_PS1606_DE_BASF.DE_TRGS_510_Storage_class Darkbloom/int4
+601/660 USD 0.3511576896 / 3.22 qwen4-images-zs.SDS_ecovio_PS1606_DE_BASF.Identifiers Darkbloom/int4
+602/660 USD 0.3514516416 / 3.22 qwen4-text-zs.SDS_ecovio_PS1606_DE_BASF.Identifiers Darkbloom/int4
+603/660 USD 0.3522915456 / 3.22 qwen4-images-ss.SDS_ecovio_PS1606_DE_BASF.Identifiers Darkbloom/int4
+604/660 USD 0.3531227136 / 3.22 qwen4-images-cot.SDS_ecovio_PS1606_DE_BASF.Identifiers Darkbloom/int4
+605/660 USD 0.3534115536 / 3.22 qwen4-text-ss.SDS_ecovio_PS1606_DE_BASF.Identifiers Darkbloom/int4
+606/660 USD 0.3537030336 / 3.22 qwen4-text-cot.SDS_ecovio_PS1606_DE_BASF.Identifiers Darkbloom/int4
+607/660 USD 0.3546781776 / 3.22 qwen4-images-zs.SDS_ecovio_PS1606_DE_BASF.Physical_Chemical_Properties Darkbloom/int4
+608/660 USD 0.3551054256 / 3.22 qwen4-text-zs.SDS_ecovio_PS1606_DE_BASF.Physical_Chemical_Properties Darkbloom/int4
+609/660 USD 0.3560942976 / 3.22 qwen4-images-ss.SDS_ecovio_PS1606_DE_BASF.Physical_Chemical_Properties Darkbloom/int4
+610/660 USD 0.3570715776 / 3.22 qwen4-images-cot.SDS_ecovio_PS1606_DE_BASF.Physical_Chemical_Properties Darkbloom/int4
+611/660 USD 0.3575181696 / 3.22 qwen4-text-ss.SDS_ecovio_PS1606_DE_BASF.Physical_Chemical_Properties Darkbloom/int4
+612/660 USD 0.3579464016 / 3.22 qwen4-text-cot.SDS_ecovio_PS1606_DE_BASF.Physical_Chemical_Properties Darkbloom/int4
+613/660 USD 0.3588715296 / 3.22 qwen4-images-zs.SDS_ecovio_PS1606_DE_BASF.Safety_Related_Properties Darkbloom/int4
+614/660 USD 0.3592582656 / 3.22 qwen4-text-zs.SDS_ecovio_PS1606_DE_BASF.Safety_Related_Properties Darkbloom/int4
+615/660 USD 0.3602012496 / 3.22 qwen4-images-ss.SDS_ecovio_PS1606_DE_BASF.Safety_Related_Properties Darkbloom/int4
+616/660 USD 0.3611319696 / 3.22 qwen4-images-cot.SDS_ecovio_PS1606_DE_BASF.Safety_Related_Properties Darkbloom/int4
+617/660 USD 0.3615264816 / 3.22 qwen4-text-ss.SDS_ecovio_PS1606_DE_BASF.Safety_Related_Properties Darkbloom/int4
+618/660 USD 0.3619142016 / 3.22 qwen4-text-cot.SDS_ecovio_PS1606_DE_BASF.Safety_Related_Properties Darkbloom/int4
+619/660 USD 0.3627883776 / 3.22 qwen4-images-zs.SDS_ecovio_PS1606_DE_BASF.World_Accidental_Release_Measures Darkbloom/int4
+620/660 USD 0.3631257456 / 3.22 qwen4-text-zs.SDS_ecovio_PS1606_DE_BASF.World_Accidental_Release_Measures Darkbloom/int4
+621/660 USD 0.3640360416 / 3.22 qwen4-images-ss.SDS_ecovio_PS1606_DE_BASF.World_Accidental_Release_Measures Darkbloom/int4
+622/660 USD 0.3649273296 / 3.22 qwen4-images-cot.SDS_ecovio_PS1606_DE_BASF.World_Accidental_Release_Measures Darkbloom/int4
+623/660 USD 0.3652720176 / 3.22 qwen4-text-ss.SDS_ecovio_PS1606_DE_BASF.World_Accidental_Release_Measures Darkbloom/int4
+624/660 USD 0.3656227536 / 3.22 qwen4-text-cot.SDS_ecovio_PS1606_DE_BASF.World_Accidental_Release_Measures Darkbloom/int4
+625/660 USD 0.3665172576 / 3.22 qwen4-images-zs.SDS_ecovio_PS1606_DE_BASF.World_Firefighting_Measures Darkbloom/int4
+626/660 USD 0.3668719296 / 3.22 qwen4-text-zs.SDS_ecovio_PS1606_DE_BASF.World_Firefighting_Measures Darkbloom/int4
+627/660 USD 0.3677977056 / 3.22 qwen4-images-ss.SDS_ecovio_PS1606_DE_BASF.World_Firefighting_Measures Darkbloom/int4
+628/660 USD 0.3686975136 / 3.22 qwen4-images-cot.SDS_ecovio_PS1606_DE_BASF.World_Firefighting_Measures Darkbloom/int4
+629/660 USD 0.3690572496 / 3.22 qwen4-text-ss.SDS_ecovio_PS1606_DE_BASF.World_Firefighting_Measures Darkbloom/int4
+630/660 USD 0.3694129056 / 3.22 qwen4-text-cot.SDS_ecovio_PS1606_DE_BASF.World_Firefighting_Measures Darkbloom/int4
+631/660 USD 0.3703278576 / 3.22 qwen4-images-zs.SDS_ecovio_PS1606_DE_BASF.World_First_Aid_Measures Darkbloom/int4
+632/660 USD 0.3707120496 / 3.22 qwen4-text-zs.SDS_ecovio_PS1606_DE_BASF.World_First_Aid_Measures Darkbloom/int4
+633/660 USD 0.3716723856 / 3.22 qwen4-images-ss.SDS_ecovio_PS1606_DE_BASF.World_First_Aid_Measures Darkbloom/int4
+634/660 USD 0.3725932176 / 3.22 qwen4-images-cot.SDS_ecovio_PS1606_DE_BASF.World_First_Aid_Measures Darkbloom/int4
+635/660 USD 0.3729601536 / 3.22 qwen4-text-ss.SDS_ecovio_PS1606_DE_BASF.World_First_Aid_Measures Darkbloom/int4
+636/660 USD 0.3733453296 / 3.22 qwen4-text-cot.SDS_ecovio_PS1606_DE_BASF.World_First_Aid_Measures Darkbloom/int4
+637/660 USD 0.3742030656 / 3.22 qwen4-images-zs.SDS_ecovio_PS1606_DE_BASF.World_GHS_Classification Darkbloom/int4
+638/660 USD 0.3745175136 / 3.22 qwen4-text-zs.SDS_ecovio_PS1606_DE_BASF.World_GHS_Classification Darkbloom/int4
+639/660 USD 0.3753830976 / 3.22 qwen4-images-ss.SDS_ecovio_PS1606_DE_BASF.World_GHS_Classification Darkbloom/int4
+640/660 USD 0.3762410976 / 3.22 qwen4-images-cot.SDS_ecovio_PS1606_DE_BASF.World_GHS_Classification Darkbloom/int4
+641/660 USD 0.3765592176 / 3.22 qwen4-text-ss.SDS_ecovio_PS1606_DE_BASF.World_GHS_Classification Darkbloom/int4
+642/660 USD 0.3768746496 / 3.22 qwen4-text-cot.SDS_ecovio_PS1606_DE_BASF.World_GHS_Classification Darkbloom/int4
+643/660 USD 0.3776994576 / 3.22 qwen4-images-zs.SDS_ecovio_PS1606_DE_BASF.World_GHS_Labeling Darkbloom/int4
+644/660 USD 0.3779768016 / 3.22 qwen4-text-zs.SDS_ecovio_PS1606_DE_BASF.World_GHS_Labeling Darkbloom/int4
+645/660 USD 0.3788224896 / 3.22 qwen4-images-ss.SDS_ecovio_PS1606_DE_BASF.World_GHS_Labeling Darkbloom/int4
+646/660 USD 0.3796481376 / 3.22 qwen4-images-cot.SDS_ecovio_PS1606_DE_BASF.World_GHS_Labeling Darkbloom/int4
+647/660 USD 0.3799463616 / 3.22 qwen4-text-ss.SDS_ecovio_PS1606_DE_BASF.World_GHS_Labeling Darkbloom/int4
+648/660 USD 0.3802242576 / 3.22 qwen4-text-cot.SDS_ecovio_PS1606_DE_BASF.World_GHS_Labeling Darkbloom/int4
+649/660 USD 0.3811586976 / 3.22 qwen4-images-zs.SDS_ecovio_PS1606_DE_BASF.World_Handling_and_Storage Darkbloom/int4
+650/660 USD 0.3815717376 / 3.22 qwen4-text-zs.SDS_ecovio_PS1606_DE_BASF.World_Handling_and_Storage Darkbloom/int4
+651/660 USD 0.3825293376 / 3.22 qwen4-images-ss.SDS_ecovio_PS1606_DE_BASF.World_Handling_and_Storage Darkbloom/int4
+652/660 USD 0.3834592896 / 3.22 qwen4-images-cot.SDS_ecovio_PS1606_DE_BASF.World_Handling_and_Storage Darkbloom/int4
+653/660 USD 0.3838617936 / 3.22 qwen4-text-ss.SDS_ecovio_PS1606_DE_BASF.World_Handling_and_Storage Darkbloom/int4
+654/660 USD 0.3842972736 / 3.22 qwen4-text-cot.SDS_ecovio_PS1606_DE_BASF.World_Handling_and_Storage Darkbloom/int4
+655/660 USD 0.3852138336 / 3.22 qwen4-images-zs.SDS_ecovio_PS1606_DE_BASF.World_Personal_Protection_Measures Darkbloom/int4
+656/660 USD 0.3856131696 / 3.22 qwen4-text-zs.SDS_ecovio_PS1606_DE_BASF.World_Personal_Protection_Measures Darkbloom/int4
+657/660 USD 0.3865280496 / 3.22 qwen4-images-ss.SDS_ecovio_PS1606_DE_BASF.World_Personal_Protection_Measures Darkbloom/int4
+658/660 USD 0.3874664736 / 3.22 qwen4-images-cot.SDS_ecovio_PS1606_DE_BASF.World_Personal_Protection_Measures Darkbloom/int4
+659/660 USD 0.3878618256 / 3.22 qwen4-text-ss.SDS_ecovio_PS1606_DE_BASF.World_Personal_Protection_Measures Darkbloom/int4
+660/660 USD 0.3882621456 / 3.22 qwen4-text-cot.SDS_ecovio_PS1606_DE_BASF.World_Personal_Protection_Measures Darkbloom/int4
+No exhausted Darkbloom case. Standby exiting.

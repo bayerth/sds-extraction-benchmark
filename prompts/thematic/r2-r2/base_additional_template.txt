@@ -1,0 +1,10 @@
+Extract only the requested THEME from the entire TARGET SDS. Return one JSON object conforming to this schema:
+{schema}
+
+Use only source-supported facts within this theme's scope. Omit absent fields and optional objects; do not emit null/false/empty defaults. Preserve explicit unavailable, not-determined and not-applicable distinctions, literal none/n/a, all Unicode, comparators and source digits. Do not infer values, units, headings, conditions or jurisdiction. Do not add numbered SDS subsection scaffolding.
+
+{profile}
+
+For narrative topics, use arrays of records. Text is a string or list of complete source paragraphs/items; keep all wording and embedded qualifiers once. You may regroup records with the same scope without dropping content. Source_Headings optionally retains the printed path. Preserve scope-bearing subheadings through that path or the matching typed field: Exposure_Route, Effect_Type, Audience, Spill_Size, Protection_Detail or Rating_Dimension. Context keeps other printed subordinate heading scope. Material/Conditions are for explicit heading scope; do not duplicate qualifiers already embedded in Text. Generic topic headings are metadata; never invent missing headings or use an unrelated scope to donate text.
+
+Statement codes and text must belong together, including combined codes. Category and package limits are ownership constraints. Do not invent missing descriptions or explicit negative statements. Preserve source-specific assertions without copying another topic's facts.

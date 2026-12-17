@@ -1,0 +1,55 @@
+{
+  "World_Handling_and_Storage": {
+    "Safe_Handling": [
+      {
+        "Source_Headings": [
+          "Schutzmaßnahmen zur sicheren Handhabung"
+        ],
+        "Text": [
+          "Belüftung (mäßige) ist empfohlen, wenn große Mengen verwendet werden, oder dort, wo der Geruch vernehmbar wird (Geruchsschwelle ist ungefähr 1-2ppm)",
+          "Der Einsatz von automatischen Dosiergeräten ist empfohlen, um die Gefahr eines Kontaktes mit der Haut oder den Augen zu minimieren",
+          "Augenkontakt und Hautkontakt vermeiden.",
+          "Hinweise in Abschnitt 8 beachten"
+        ],
+        "Context": [
+          "Schutzmaßnahmen zur sicheren Handhabung"
+        ]
+      }
+    ],
+    "Hygiene_Measures": [
+      {
+        "Source_Headings": [
+          "Schutzmaßnahmen zur sicheren Handhabung",
+          "Hygienemaßnahmen"
+        ],
+        "Text": [
+          "Vor den Pausen und nach Arbeitsende Hände waschen. Bei der Arbeit nicht essen, trinken oder rauchen. Gute industrielle Hygienebedingungen sind einzuhalten"
+        ],
+        "Context": [
+          "Schutzmaßnahmen zur sicheren Handhabung",
+          "Hygienemaßnahmen"
+        ]
+      }
+    ],
+    "Storage_Conditions": [
+      {
+        "Source_Headings": [
+          "Bedingungen zur sicheren Lagerung unter Berücksichtigung von Unverträglichkeiten"
+        ],
+        "Text": [
+          "Für gute Be- und Entlüftung sorgen. entsprechend dem techn. Datenblatt. Nicht zusammen mit Nahrungs- und Genussmitteln lagern."
+        ]
+      }
+    ],
+    "Specific_End_Uses": [
+      {
+        "Source_Headings": [
+          "Spezifische Endanwendungen"
+        ],
+        "Text": [
+          "Klebstoff"
+        ]
+      }
+    ]
+  }
+}

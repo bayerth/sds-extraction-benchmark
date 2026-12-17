@@ -1,0 +1,34 @@
+{
+  "World_Firefighting_Measures": {
+    "Extinguishing_Media": [
+      {
+        "Source_Headings": [
+          "Extinguishing Media"
+        ],
+        "Text": [
+          "Use any means suitable for extinguishing surrounding fire."
+        ]
+      }
+    ],
+    "Specific_Hazards": [
+      {
+        "Source_Headings": [
+          "Specific Hazards Arising from the Substance or Mixture"
+        ],
+        "Text": [
+          "Not considered to be a fire or explosion hazard."
+        ]
+      }
+    ],
+    "Protective_Equipment": [
+      {
+        "Source_Headings": [
+          "Special Protective Equipment for Firefighters"
+        ],
+        "Text": [
+          "Use protective clothing and breathing equipment appropriate for the surrounding fire."
+        ]
+      }
+    ]
+  }
+}

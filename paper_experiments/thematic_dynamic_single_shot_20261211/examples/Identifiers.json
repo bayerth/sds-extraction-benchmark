@@ -1,0 +1,49 @@
+{
+  "theme": "Identifiers",
+  "document": "SDS_AceticAcid_EN_PanReac.pdf",
+  "source_section": "01_IDENTIFICATION",
+  "source_pages": [
+    1,
+    2
+  ],
+  "source_pdf": "prompts/v3-r4/all-sections/few-shot/sds/SDS_AceticAcid_EN_PanReac.pdf",
+  "source_pdf_sha256": "c062cd22531cb9a6004a77c0e56c2326cee56e61c2064de1308b733219fb3571",
+  "source_excerpt_path": "prompts/v3-r4/all-sections/few-shot/sections/AceticAcid_EN_PanReac/01_IDENTIFICATION.txt",
+  "source_excerpt_sha256": "731ceb64f8500c3f53cd49ada4bfec30a5ad7ed040f736eac62db70c43203b16",
+  "reference_basis": "Manual transcription of this source excerpt",
+  "target_schema": "schemas_thematic_r2-r2/Identifiers.json",
+  "target_schema_sha256": "105c93b80a26463e0aab7d11d57a809763cb6179b7add81361ea99a1fe493964",
+  "source": "1.1 Product identifier\n· Trade name: Acetic acid\n· Article number: 1008\n· CAS Number:\n64-19-7\n· EC number:\n200-580-7\n· Index number:\n607-002-00-6\n· Registration number 01-2119475328-30-XXXX",
+  "output": {
+    "Identifiers": {
+      "Names": [
+        {
+          "Type": "Product_Name",
+          "Name": "Acetic acid"
+        }
+      ],
+      "Numbers": [
+        {
+          "Type": "Article_Number",
+          "Number": "1008"
+        },
+        {
+          "Type": "CAS_Number",
+          "Number": "64-19-7"
+        },
+        {
+          "Type": "EC_Number",
+          "Number": "200-580-7"
+        },
+        {
+          "Type": "CLP_Index_Number",
+          "Number": "607-002-00-6"
+        },
+        {
+          "Type": "REACH_Registration_Number",
+          "Number": "01-2119475328-30-XXXX"
+        }
+      ]
+    }
+  }
+}

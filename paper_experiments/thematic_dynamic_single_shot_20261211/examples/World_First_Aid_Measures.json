@@ -1,0 +1,83 @@
+{
+  "theme": "World_First_Aid_Measures",
+  "document": "SDS_desderman_DE_Schuelke.pdf",
+  "source_section": "04_FIRST_AID_MEASURES",
+  "source_pages": [
+    3
+  ],
+  "source_pdf": "prompts/v3-r4/all-sections/few-shot/sds/SDS_desderman_DE_Schuelke.pdf",
+  "source_pdf_sha256": "a5c155ecbaba77f754af772cab7be6a805c7324370843d2b56a37a77f4f480e5",
+  "source_excerpt_path": "prompts/v3-r4/all-sections/few-shot/sections/desderman_DE_Schuelke/04_FIRST_AID_MEASURES.txt",
+  "source_excerpt_sha256": "56a92b1d1355641170bac02b2d3faa19b2e49ba02a052729b572b57b7304e6a0",
+  "reference_basis": "configs/real-v3-r4-s01/few-shot/ground_truth/desderman_DE_Schuelke/04_FIRST_AID_MEASURES.json",
+  "target_schema": "schemas_thematic_r2-r2/World_First_Aid_Measures.json",
+  "target_schema_sha256": "20e1a4c0f46290b7f81f9e1a4d28b6a3ceacba6290374c08da1893c5a2ad2efe",
+  "source": "ABSCHNITT 4: Erste-Hilfe-Maßnahmen \n4.1 Beschreibung der Erste-Hilfe-Maßnahmen \nAllgemeine Hinweise \n \n:  Beschmutzte, getränkte Kleidung sofort ausziehen. \n \nNach Einatmen \n \n:  An die frische Luft bringen. \nBei anhaltenden Beschwerden einen Arzt aufsuchen. \n \nNach Augenkontakt \n \n:  Sorgfältig mit viel Wasser ausspülen, auch unter den \nAugenlidern. \nBei anhaltender Augenreizung einen Facharzt aufsuchen. \n \nNach Verschlucken \n \n:  KEIN Erbrechen herbeiführen. \nMund mit Wasser ausspülen und reichlich Wasser \nnachtrinken. \nBei Verschlucken sofort ärztlichen Rat einholen und \nVerpackung oder Etikett vorzeigen. \n \n4.2 Wichtigste akute und verzögert auftretende Symptome und Wirkungen \nSymptome \n: \nSymptomatische Behandlung. \n \nRisiken \n: \nVerursacht schwere Augenreizung. \n \n4.3 Hinweise auf ärztliche Soforthilfe oder Spezialbehandlung \nBehandlung \n \n: \nFür Ratschläge eines Spezialisten soll sich der Arzt an die \nGiftzentrale wenden.",
+  "output": {
+    "World_First_Aid_Measures": {
+      "General_Information": [
+        {
+          "Text": [
+            "Beschmutzte, getränkte Kleidung sofort ausziehen."
+          ]
+        }
+      ],
+      "Following_Inhalation": [
+        {
+          "Text": [
+            "An die frische Luft bringen.",
+            "Bei anhaltenden Beschwerden einen Arzt aufsuchen."
+          ]
+        }
+      ],
+      "Following_Eye_Contact": [
+        {
+          "Text": [
+            "Sorgfältig mit viel Wasser ausspülen, auch unter den Augenlidern.",
+            "Bei anhaltender Augenreizung einen Facharzt aufsuchen."
+          ]
+        }
+      ],
+      "Following_Ingestion": [
+        {
+          "Text": [
+            "KEIN Erbrechen herbeiführen.",
+            "Mund mit Wasser ausspülen und reichlich Wasser nachtrinken.",
+            "Bei Verschlucken sofort ärztlichen Rat einholen und Verpackung oder Etikett vorzeigen."
+          ]
+        }
+      ],
+      "Symptoms": [
+        {
+          "Source_Headings": [
+            "Wichtigste akute und verzögert auftretende Symptome und Wirkungen",
+            "Symptome"
+          ],
+          "Text": [
+            "Symptomatische Behandlung."
+          ]
+        },
+        {
+          "Source_Headings": [
+            "Wichtigste akute und verzögert auftretende Symptome und Wirkungen",
+            "Risiken"
+          ],
+          "Text": [
+            "Verursacht schwere Augenreizung."
+          ]
+        }
+      ],
+      "Treatment": [
+        {
+          "Source_Headings": [
+            "Hinweise auf ärztliche Soforthilfe oder Spezialbehandlung",
+            "Behandlung"
+          ],
+          "Text": [
+            "Für Ratschläge eines Spezialisten soll sich der Arzt an die Giftzentrale wenden."
+          ]
+        }
+      ]
+    }
+  }
+}

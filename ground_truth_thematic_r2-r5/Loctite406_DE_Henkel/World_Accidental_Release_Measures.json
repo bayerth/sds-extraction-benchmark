@@ -1,0 +1,50 @@
+{
+  "World_Accidental_Release_Measures": {
+    "Personal_Precautions": [
+      {
+        "Source_Headings": [
+          "Personenbezogene Vorsichtsmaßnahmen, Schutzausrüstungen und in Notfällen anzuwendende Verfahren"
+        ],
+        "Text": [
+          "Für ausreichende Be- und Entlüftung sorgen. Berührung mit den Augen und der Haut vermeiden. Schutzausrüstung tragen."
+        ],
+        "Context": [
+          "Personenbezogene Vorsichtsmaßnahmen, Schutzausrüstungen und in Notfällen anzuwendende Verfahren"
+        ]
+      }
+    ],
+    "Environmental_Precautions": [
+      {
+        "Source_Headings": [
+          "Umweltschutzmaßnahmen"
+        ],
+        "Text": [
+          "Nicht in die Kanalisation / Oberflächenwasser / Grundwasser gelangen lassen."
+        ],
+        "Context": [
+          "Umweltschutzmaßnahmen"
+        ]
+      }
+    ],
+    "Cleaning_Up": [
+      {
+        "Source_Headings": [
+          "Methoden und Material für Rückhaltung und Reinigung"
+        ],
+        "Text": [
+          "Zum Aufwischen keine Tücher verwenden. Mit Wasser fluten, um die Polymerisation zu vollenden, und vom Boden abkratzen. Ausgehärtetes Material kann als ungefährlicher Abfall entsorgt werden. Kontaminiertes Material als Abfall nach Absch. 13 entsorgen."
+        ]
+      }
+    ],
+    "References_to_Other_Sections": [
+      {
+        "Source_Headings": [
+          "Verweis auf andere Abschnitte"
+        ],
+        "Text": [
+          "Hinweise in Abschnitt 8 beachten"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "type": "object",
+  "properties": {
+    "Physical_Chemical_Properties": {
+      "type": "object",
+      "properties": {
+        "General": {
+          "type": "object",
+          "properties": {
+            "Physical_State": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "Form": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "Color": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "Odor": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "Odor_Threshold": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "Molar_Mass": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "Particles": {
+          "type": "object",
+          "properties": {
+            "Particle_Size": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "Particle_Size_Distribution": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "Density": {
+          "type": "object",
+          "properties": {
+            "Density": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "Relative_Density": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "Bulk_Density": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "Relative_Vapor_Density": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "Viscosity": {
+          "type": "object",
+          "properties": {
+            "Flow_Time": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "Dynamic_Viscosity": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "Kinematic_Viscosity": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "Solutions": {
+          "type": "object",
+          "properties": {
+            "Solubility_in_Water": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "pH": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "Phase_Transitions": {
+          "type": "object",
+          "properties": {
+            "Melting_Point": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "Boiling_Point": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "Vapor_Pressure": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "Evaporation_Rate": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            },
+            "Partition_Coefficient_n-Octanol/Water": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Measurement"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "Attachments": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "Physical_Chemical_Properties"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "Measurement": {
+      "type": "object",
+      "properties": {
+        "Value": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          ],
+          "description": "Printed numeric/comparator result without a separable unit. Physical_State, Color, Odor and Form also retain their literal descriptive values here."
+        },
+        "Unit": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          ]
+        },
+        "Method": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          ],
+          "description": "Explicit measurement or calculation method, including printed cup type; do not infer a method."
+        },
+        "Conditions": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          ],
+          "description": "Explicit temperature, pressure, concentration or reference basis belonging to this result."
+        },
+        "Assessment": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          ],
+          "description": "Qualitative source assertion or residual explanation; use Value for a numeric result."
+        },
+        "Other_Information": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          ]
+        },
+        "Material": {
+          "type": "string",
+          "minLength": 1
+        },
+        "Status": {
+          "type": "string",
+          "enum": [
+            "no_data",
+            "not_applicable",
+            "not_determined"
+          ]
+        },
+        "Status_Text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "Source": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            }
+          ],
+          "description": "Explicit bibliographic/database citation attached to this result; not a test method or assessment."
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "minProperties": 1,
+      "anyOf": [
+        {
+          "required": [
+            "Value"
+          ]
+        },
+        {
+          "required": [
+            "Assessment"
+          ]
+        },
+        {
+          "required": [
+            "Status"
+          ]
+        },
+        {
+          "required": [
+            "Other_Information"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": "1.0.1",
+  "schema_family": "thematic",
+  "schema_revision": "thematic-r2-r1-20261211",
+  "description": "Extract source-supported facts for this theme only. Omit absent fields and defaults. Preserve Unicode, source digits, explicit availability and material/result ownership. Follow the coordinated thematic R2-r1 prompt."
+}

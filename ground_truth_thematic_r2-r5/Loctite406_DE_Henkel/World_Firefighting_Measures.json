@@ -1,0 +1,60 @@
+{
+  "World_Firefighting_Measures": {
+    "Suitable_Media": [
+      {
+        "Source_Headings": [
+          "Löschmittel",
+          "Geeignete Löschmittel"
+        ],
+        "Text": [
+          "Schaum, Löschpulver, Kohlendioxid. Wassernebel"
+        ]
+      }
+    ],
+    "Unsuitable_Media": [
+      {
+        "Source_Headings": [
+          "Löschmittel",
+          "Aus Sicherheitsgründen ungeeignete Löschmittel"
+        ],
+        "Text": [
+          "Keine bekannt"
+        ]
+      }
+    ],
+    "Specific_Hazards": [
+      {
+        "Source_Headings": [
+          "Besondere vom Stoff oder Gemisch ausgehende Gefahren"
+        ],
+        "Text": [
+          "Im Brandfall können Kohlenmonoxid (CO), Kohlendioxid (CO2) und Stickoxide (NOx) freigesetzt werden."
+        ]
+      }
+    ],
+    "Firefighting_Procedures": [
+      {
+        "Source_Headings": [
+          "Hinweise für die Brandbekämpfung"
+        ],
+        "Text": [
+          "Umgebungsluftunabhängiges Atemschutzgerät und Vollschutzanzug tragen."
+        ]
+      }
+    ],
+    "Other_Information": [
+      {
+        "Source_Headings": [
+          "Hinweise für die Brandbekämpfung",
+          "Zusätzliche Hinweise"
+        ],
+        "Text": [
+          "Im Brandfall gefährdete Behälter mit Spritzwasser kühlen."
+        ],
+        "Context": [
+          "Zusätzliche Hinweise"
+        ]
+      }
+    ]
+  }
+}

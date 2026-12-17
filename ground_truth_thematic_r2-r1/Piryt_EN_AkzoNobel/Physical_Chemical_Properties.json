@@ -1,0 +1,104 @@
+{
+  "Physical_Chemical_Properties": {
+    "General": {
+      "Physical_State": [
+        {
+          "Value": "Liquid."
+        }
+      ],
+      "Color": [
+        {
+          "Status_Text": "Not available.",
+          "Status": "no_data"
+        }
+      ],
+      "Odor": [
+        {
+          "Status_Text": "Not available.",
+          "Status": "no_data"
+        }
+      ],
+      "Odor_Threshold": [
+        {
+          "Status": "no_data"
+        }
+      ]
+    },
+    "Phase_Transitions": {
+      "Melting_Point": [
+        {
+          "Status": "no_data",
+          "Status_Text": "Not available."
+        }
+      ],
+      "Boiling_Point": [
+        {
+          "Unit": "°C",
+          "Value": "45",
+          "Other_Information": "(113°F); boiling range: Not available."
+        }
+      ],
+      "Vapor_Pressure": [
+        {
+          "Status": "no_data",
+          "Status_Text": "Not available."
+        }
+      ],
+      "Partition_Coefficient_n-Octanol/Water": [
+        {
+          "Status": "no_data",
+          "Status_Text": "Not available."
+        }
+      ],
+      "Evaporation_Rate": [
+        {
+          "Status": "no_data",
+          "Status_Text": "Not available."
+        }
+      ]
+    },
+    "Solutions": {
+      "Solubility_in_Water": [
+        {
+          "Status_Text": "Not available.",
+          "Status": "no_data"
+        }
+      ],
+      "pH": [
+        {
+          "Status_Text": "Not available.",
+          "Status": "no_data"
+        }
+      ]
+    },
+    "Density": {
+      "Density": [
+        {
+          "Unit": "lbs/gal",
+          "Value": "7.90",
+          "Other_Information": "0.947 g/cm³"
+        }
+      ],
+      "Relative_Density": [
+        {
+          "Value": "0.947"
+        }
+      ],
+      "Relative_Vapor_Density": [
+        {
+          "Status_Text": "Not available.",
+          "Status": "no_data"
+        }
+      ]
+    },
+    "Viscosity": {
+      "Kinematic_Viscosity": [
+        {
+          "Unit": "cm2/s",
+          "Value": "7.39",
+          "Other_Information": "(739 cSt) (room temperature)"
+        }
+      ]
+    }
+  }
+}

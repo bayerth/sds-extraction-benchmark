@@ -1,0 +1,25 @@
+{
+  "World_GHS_Classification": {
+    "Regulatory_Framework": [
+      "Einstufung (CLP):"
+    ],
+    "Classification": [
+      {
+        "Hazard_Class": "Reizwirkung auf die Haut",
+        "Hazard_Category": "2",
+        "Hazard_Statements": "H315 Verursacht Hautreizungen."
+      },
+      {
+        "Hazard_Class": "Schwere Augenreizung.",
+        "Hazard_Category": "2",
+        "Hazard_Statements": "H319 Verursacht schwere Augenreizung."
+      },
+      {
+        "Hazard_Class": "Spezifische Organ-Toxizität - bei einmaliger Exposition",
+        "Hazard_Category": "3",
+        "Target_Organs": "Reizung der Atemwege.",
+        "Hazard_Statements": "H335 Kann die Atemwege reizen."
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+# R2-r5/v8 numerical scope regression check
+
+17 December 2026. The [pre-change snapshot](before.zip) contains the original scorer, tests, verifier, frozen manifest, CSV files, proof archive and both checksum lists. The [current scorer](../thematic_r2_r5_scorer_v8_20261217/scorer.py) uses a positive test for headings following a single decimal instead of a list of measurement units. It keeps unrecognized qualifiers intact. It uses no model identifiers or case lookups.
+
+The first candidate allowed only exact heading titles. [Two rows](first-pass-deltas.csv) revealed combined headings. The final rule also accepts a known multi-word title followed by additional words. It strips only the outline number. This was refined on existing data, so it cannot establish performance on unseen documents.
+
+Nine tests passed. Rerunning the [offline commands](../thematic_r2_r5_scorer_v8_20261217/README.md#offline-reproduction) on the frozen manifest produced [identical SHA-256 values](comparison.csv) for all nine CSV files. The [case ledger](../thematic_r2_r5_scorer_v8_20261217/cases.csv) covers 5,841 archived records, including 19 empty responses, two API errors and seven parsing failures. The 5,060 study records match the [paper ledger](../../paper/r4-25/evidence/scorer-pairs.csv). The [document summaries](../thematic_r2_r5_scorer_v8_20261217/doc.csv) are unchanged. No inference, reference edits or new sampling. The verifier now checks the archived v7 proof and the current v8 proof separately.

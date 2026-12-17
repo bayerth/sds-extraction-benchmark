@@ -1,0 +1,101 @@
+{
+  "World_First_Aid_Measures": {
+    "General_Information": [
+      {
+        "Source_Headings": [
+          "Beschreibung der Erste-Hilfe-Maßnahmen"
+        ],
+        "Text": [
+          "Berührung mit der Haut, Augen, Kleidung vermeiden. Verunreinigte Kleidung entfernen."
+        ],
+        "Context": [
+          "Beschreibung der Erste-Hilfe-Maßnahmen"
+        ]
+      }
+    ],
+    "Following_Inhalation": [
+      {
+        "Source_Headings": [
+          "Beschreibung der Erste-Hilfe-Maßnahmen",
+          "Nach Einatmen"
+        ],
+        "Text": [
+          "Bei Beschwerden nach Einatmen von Staub: Frischluft, Arzthilfe."
+        ],
+        "Context": [
+          "Beschreibung der Erste-Hilfe-Maßnahmen"
+        ]
+      }
+    ],
+    "Following_Skin_Contact": [
+      {
+        "Source_Headings": [
+          "Beschreibung der Erste-Hilfe-Maßnahmen",
+          "Nach Hautkontakt"
+        ],
+        "Text": [
+          "Verbrennungen durch geschmolzenes Material müssen klinisch behandelt werden."
+        ],
+        "Context": [
+          "Beschreibung der Erste-Hilfe-Maßnahmen"
+        ]
+      }
+    ],
+    "Following_Eye_Contact": [
+      {
+        "Source_Headings": [
+          "Beschreibung der Erste-Hilfe-Maßnahmen",
+          "Nach Augenkontakt"
+        ],
+        "Text": [
+          "Bei Berührung mit den Augen sofort mit viel Wasser 15 Minuten lang spülen. Wenn Reizwirkungen auftreten, Arzt aufsuchen."
+        ],
+        "Context": [
+          "Beschreibung der Erste-Hilfe-Maßnahmen"
+        ]
+      }
+    ],
+    "Following_Ingestion": [
+      {
+        "Source_Headings": [
+          "Beschreibung der Erste-Hilfe-Maßnahmen",
+          "Nach Verschlucken"
+        ],
+        "Text": [
+          "Sofort Mund ausspülen und 200 - 300 ml Wasser nachtrinken, Erbrechen vermeiden, Arzthilfe."
+        ],
+        "Context": [
+          "Beschreibung der Erste-Hilfe-Maßnahmen"
+        ]
+      }
+    ],
+    "Symptoms": [
+      {
+        "Source_Headings": [
+          "Wichtigste akute und verzögerte Symptome und Auswirkungen"
+        ],
+        "Text": [
+          "Symptome: (Weitere) Symptome und/oder Wirkungen sind bisher nicht bekannt"
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Wichtigste akute und verzögerte Symptome und Auswirkungen"
+        ],
+        "Text": [
+          "Gefahren: Keine Gefährdungen zu erwarten."
+        ]
+      }
+    ],
+    "Treatment": [
+      {
+        "Source_Headings": [
+          "Hinweise auf ärztliche Soforthilfe oder Spezialbehandlung"
+        ],
+        "Text": [
+          "Behandlung: Symptomatische Behandlung (Dekontamination, Vitalfunktionen), kein spezifisches Antidot bekannt."
+        ]
+      }
+    ]
+  }
+}

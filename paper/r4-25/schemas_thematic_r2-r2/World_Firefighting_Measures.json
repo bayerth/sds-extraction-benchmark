@@ -1,0 +1,225 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:sds-extraction:thematic-r2-r2-20261211:World_Firefighting_Measures",
+  "title": "World_Firefighting_Measures",
+  "schema_revision": "thematic-r2-r2-20261211",
+  "description": "Extract firefighting measures from section 5. Group source text by topic. Keep printed heading paths, qualifiers and explicit negatives. Omit absent fields. Sparse R2 contract: preserve explicit unavailable/negative statements and Unicode; keep source ownership, omit unsupported defaults.",
+  "type": "object",
+  "properties": {
+    "World_Firefighting_Measures": {
+      "type": "object",
+      "properties": {
+        "Extinguishing_Media": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Passage"
+          },
+          "minItems": 1
+        },
+        "Fire_Ratings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Passage"
+          },
+          "minItems": 1
+        },
+        "Firefighting_Procedures": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Passage"
+          },
+          "minItems": 1
+        },
+        "Hazardous_Combustion_Products": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Passage"
+          },
+          "minItems": 1
+        },
+        "Other_Information": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Passage"
+          },
+          "minItems": 1
+        },
+        "Protective_Equipment": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Passage"
+          },
+          "minItems": 1
+        },
+        "Specific_Hazards": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Passage"
+          },
+          "minItems": 1
+        },
+        "Suitable_Media": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Passage"
+          },
+          "minItems": 1
+        },
+        "Unsuitable_Media": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Passage"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "World_Firefighting_Measures"
+  ],
+  "$defs": {
+    "Passage": {
+      "type": "object",
+      "properties": {
+        "Source_Headings": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "description": "Optional verbatim heading path; scoped subheadings preserve ownership, not extra text facts."
+        },
+        "Text": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            }
+          ],
+          "description": "Complete literal source paragraphs/items, including embedded qualifiers; no summary or inferred defaults."
+        },
+        "Exposure_Route": {
+          "type": "string",
+          "enum": [
+            "inhalation",
+            "skin_contact",
+            "eye_contact",
+            "ingestion"
+          ],
+          "description": "Only an explicitly printed heading scope; may also be retained through Source_Headings."
+        },
+        "Effect_Type": {
+          "type": "string",
+          "enum": [
+            "acute_effects",
+            "overexposure_signs"
+          ],
+          "description": "Only an explicitly printed heading scope; may also be retained through Source_Headings."
+        },
+        "Audience": {
+          "type": "string",
+          "enum": [
+            "non_emergency_personnel",
+            "emergency_responders"
+          ],
+          "description": "Only an explicitly printed heading scope; may also be retained through Source_Headings."
+        },
+        "Spill_Size": {
+          "type": "string",
+          "enum": [
+            "small",
+            "large"
+          ],
+          "description": "Only an explicitly printed heading scope; may also be retained through Source_Headings."
+        },
+        "Protection_Detail": {
+          "type": "string",
+          "enum": [
+            "material",
+            "thickness",
+            "breakthrough_time"
+          ],
+          "description": "Only an explicitly printed heading scope; may also be retained through Source_Headings."
+        },
+        "Rating_Dimension": {
+          "type": "string",
+          "enum": [
+            "health",
+            "flammability",
+            "instability"
+          ],
+          "description": "Only an explicitly printed heading scope; may also be retained through Source_Headings."
+        },
+        "Context": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            }
+          ],
+          "description": "Only explicit subordinate heading scope; retain qualifiers embedded in a paragraph within Text."
+        },
+        "Material": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            }
+          ],
+          "description": "Only explicit subordinate heading scope; retain qualifiers embedded in a paragraph within Text."
+        },
+        "Conditions": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            }
+          ],
+          "description": "Only explicit subordinate heading scope; retain qualifiers embedded in a paragraph within Text."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "Text"
+      ]
+    }
+  },
+  "schema_version": "1.0.1",
+  "schema_family": "thematic"
+}

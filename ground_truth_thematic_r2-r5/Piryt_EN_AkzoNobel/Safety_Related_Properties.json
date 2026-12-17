@@ -1,0 +1,65 @@
+{
+  "Safety_Related_Properties": {
+    "Flammability": {
+      "Flammability_of_Gases_Solids": [
+        {
+          "Status": "no_data"
+        }
+      ],
+      "Flash_Point": [
+        {
+          "Method": [
+            "closed cup",
+            "Closed cup"
+          ],
+          "Unit": "°C",
+          "Value": "7"
+        },
+        {
+          "Method": [
+            "closed cup",
+            "Closed cup"
+          ],
+          "Unit": "°F",
+          "Value": "44.6"
+        }
+      ],
+      "Lower_Explosion_Limit": [
+        {
+          "Status_Text": "Not determined.",
+          "Status": "not_determined"
+        }
+      ],
+      "Auto_Ignition_Temperature": [
+        {
+          "Status": "no_data"
+        }
+      ],
+      "Flammability_of_Liquids": [
+        {
+          "Assessment": "Highly flammable liquid and vapor."
+        }
+      ],
+      "Upper_Explosion_Limit": [
+        {
+          "Status": "not_determined",
+          "Status_Text": "Not determined."
+        }
+      ]
+    },
+    "Reaction_and_Stability": {
+      "Thermal_Decomposition_Temperature": [
+        {
+          "Status": "no_data"
+        }
+      ]
+    },
+    "Explosiveness": {
+      "Explosiveness": [
+        {
+          "Assessment": "Vapor from product residues may create a highly flammable or explosive atmosphere inside the container."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "theme": "World_Personal_Protection_Measures",
+  "document": "SDS_desderman_DE_Schuelke.pdf",
+  "source_section": "08_EXPOSURE_CONTROLS_PERSONAL_PROTECTION",
+  "source_pages": [
+    5,
+    6
+  ],
+  "source_pdf": "prompts/v3-r4/all-sections/few-shot/sds/SDS_desderman_DE_Schuelke.pdf",
+  "source_pdf_sha256": "a5c155ecbaba77f754af772cab7be6a805c7324370843d2b56a37a77f4f480e5",
+  "source_excerpt_path": "prompts/v3-r4/all-sections/few-shot/sections/desderman_DE_Schuelke/08_EXPOSURE_CONTROLS_PERSONAL_PROTECTION.txt",
+  "source_excerpt_sha256": "0c5ebb36f93d56614f6e3fdae567fcc11884bfc14117f211ac9e1cfa758b44c3",
+  "reference_basis": "prompts/v3-r4/all-sections/few-shot/ground_truth/desderman_DE_Schuelke/08_EXPOSURE_CONTROLS_PERSONAL_PROTECTION.json",
+  "target_schema": "schemas_thematic_r2-r2/World_Personal_Protection_Measures.json",
+  "target_schema_sha256": "914f0d135980c6b544fe921c0614d873f02e2e7f3ce2e6f64eaf3d9920391069",
+  "source": "8.2 Begrenzung und Überwachung der Exposition \nPersönliche Schutzausrüstung \nAugen-/Gesichtsschutz \n:  Falls Spritzer möglich sind, Folgendes tragen: \nSchutzbrille mit Seitenschutz gemäß EN 166 \nHandschutz \n \nAnmerkungen \n: \nNicht anwendbar  \nAtemschutz \n: \nNormalerweise kein persönlicher Atemschutz notwendig. \nSchutzmaßnahmen \n:  Berührung mit den Augen vermeiden.",
+  "output": {
+    "World_Personal_Protection_Measures": {
+      "Eye_and_Face_Protection": [
+        {
+          "Text": [
+            "Falls Spritzer möglich sind, Folgendes tragen:",
+            "Schutzbrille mit Seitenschutz gemäß EN 166"
+          ]
+        }
+      ],
+      "Hand_Protection": [
+        {
+          "Text": [
+            "Nicht anwendbar"
+          ]
+        }
+      ],
+      "Respiratory_Protection": [
+        {
+          "Text": [
+            "Normalerweise kein persönlicher Atemschutz notwendig."
+          ]
+        }
+      ],
+      "General_Protective_and_Hygiene_Measures": [
+        {
+          "Text": [
+            "Berührung mit den Augen vermeiden."
+          ]
+        }
+      ]
+    }
+  }
+}

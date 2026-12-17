@@ -1,0 +1,29 @@
+{
+  "World_GHS_Labeling": {
+    "Pictograms": [
+      "GHS04"
+    ],
+    "Signal_Words": [
+      "Warning"
+    ],
+    "Supplementary_Hazard_Statements": [
+      "Asphyxiant in high concentrations."
+    ],
+    "Hazard_Statements": [
+      {
+        "Code": "H280",
+        "Text": "Contains gas under pressure; may explode if heated."
+      }
+    ],
+    "Precautionary_Statements": [
+      {
+        "Category": "storage",
+        "Code": "P403",
+        "Text": "Store in a well-ventilated place."
+      }
+    ],
+    "Regulatory_Framework": [
+      "Labelling according to Regulation (EC) No. 1272/2008 [CLP]"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "Safety_Related_Properties": {
+    "Flammability": {
+      "Flammability_of_Gases_Solids": [
+        {
+          "Assessment": "nicht leicht entzündlich"
+        }
+      ],
+      "Flash_Point": [
+        {
+          "Status": "not_applicable",
+          "Assessment": "das Produkt ist ein Feststoff"
+        }
+      ],
+      "Auto_Ignition_Temperature": [
+        {
+          "Unit": "°C",
+          "Method": "ASTM D1929",
+          "Value": "> 400"
+        }
+      ],
+      "Lower_Explosion_Limit": [
+        {
+          "Assessment": "Für Feststoffe nicht einstufungs- und kennzeichnungsrelevant., Aufgrund der Zusammensetzung des Produkts und der bisherigen Erfahrung mit diesem Produkt ist eine Gefährdung bei sachgemäßem Umgang und bestimmungsgemäßer Verwendung nicht zu erwarten."
+        }
+      ],
+      "Self_Heating": [
+        {
+          "Assessment": "Es ist kein selbsterhitzungsfähiger Stoff im Sinne der UN-Transporteinstufung Klasse 4.2."
+        }
+      ],
+      "Upper_Explosion_Limit": [
+        {
+          "Assessment": "Für Feststoffe nicht einstufungs- und kennzeichnungsrelevant., Aufgrund der Zusammensetzung des Produkts und der bisherigen Erfahrung mit diesem Produkt ist eine Gefährdung bei sachgemäßem Umgang und bestimmungsgemäßer Verwendung nicht zu erwarten."
+        }
+      ]
+    },
+    "Reaction_and_Stability": {
+      "Thermal_Decomposition_Temperature": [
+        {
+          "Unit": "°C",
+          "Value": "> 280",
+          "Other_Information": "Zur Vermeidung thermischer Zersetzung nicht überhitzen."
+        }
+      ],
+      "Oxidizing": [
+        {
+          "Assessment": "nicht brandfördernd"
+        }
+      ],
+      "Corrosion_of_Metals": [
+        {
+          "Assessment": "Wirkt nicht korrosiv auf Metall."
+        }
+      ]
+    },
+    "Explosiveness": {
+      "Explosiveness": [
+        {
+          "Assessment": "nicht explosionsgefährlich"
+        }
+      ]
+    }
+  }
+}

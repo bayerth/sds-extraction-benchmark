@@ -1,0 +1,63 @@
+{
+  "World_GHS_Labeling": {
+    "Signal_Words": [
+      "Danger"
+    ],
+    "Hazard_Statements": [
+      {
+        "Code": "H314",
+        "Text": "Causes severe skin burns and eye damage."
+      }
+    ],
+    "Precautionary_Statements": [
+      {
+        "Category": "prevention",
+        "Code": "P264",
+        "Text": "Wash skin thoroughly after handling."
+      },
+      {
+        "Category": "prevention",
+        "Code": "P280",
+        "Text": "Wear protective gloves/ protective clothing/ eye protection/ face protection."
+      },
+      {
+        "Category": "response",
+        "Code": "P301+P330+P331",
+        "Text": "IF SWALLOWED: Rinse mouth. Do NOT induce vomiting."
+      },
+      {
+        "Category": "response",
+        "Code": "P303+P361+P353",
+        "Text": "IF ON SKIN (or hair): Take off immediately all contaminated clothing. Rinse skin with water/ shower."
+      },
+      {
+        "Category": "response",
+        "Code": "P304+P340+P310",
+        "Text": "IF INHALED: Remove person to fresh air and keep comfortable for breathing. Immediately call a POISON CENTER/ doctor."
+      },
+      {
+        "Category": "response",
+        "Code": "P305+P351+P338+P310",
+        "Text": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing. Immediately call a POISON CENTER/ doctor."
+      },
+      {
+        "Category": "response",
+        "Code": "P363",
+        "Text": "Wash contaminated clothing before reuse."
+      },
+      {
+        "Category": "storage",
+        "Code": "P405",
+        "Text": "Store locked up."
+      },
+      {
+        "Category": "disposal",
+        "Code": "P501",
+        "Text": "Dispose of contents/ container to an approved waste disposal plant."
+      }
+    ],
+    "Pictograms": [
+      "GHS05"
+    ]
+  }
+}

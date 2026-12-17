@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:sds-extraction:thematic-r2-r2-20261211:World_GHS_Labeling",
+  "title": "World_GHS_Labeling",
+  "schema_revision": "thematic-r2-r2-20261211",
+  "description": "Extract product label elements in section 2. Keep printed codes and text together. Preserve package-specific labeling. Sparse R2 contract: preserve explicit unavailable/negative statements and Unicode; keep source ownership, omit unsupported defaults.",
+  "type": "object",
+  "properties": {
+    "World_GHS_Labeling": {
+      "type": "object",
+      "properties": {
+        "Signal_Words": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "Pictograms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "description": "Use GHS codes for identifiable symbols. Preserve an explicit negative as printed."
+        },
+        "Supplementary_Hazard_Statements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "Hazard_Inducing_Components": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "Special_Labeling": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "Labeling_Verdict": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "Regulatory_Framework": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "Hazard_Statements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "Code": {
+                "type": "string",
+                "minLength": 1
+              },
+              "Text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "Source_Label": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false,
+            "minProperties": 1
+          },
+          "minItems": 1
+        },
+        "Precautionary_Statements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "Category": {
+                "type": "string",
+                "minLength": 1
+              },
+              "Code": {
+                "type": "string",
+                "minLength": 1
+              },
+              "Text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "Source_Label": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false,
+            "anyOf": [
+              {
+                "required": [
+                  "Code"
+                ]
+              },
+              {
+                "required": [
+                  "Text"
+                ]
+              }
+            ]
+          },
+          "minItems": 1
+        },
+        "Package_Labeling": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "Package": {
+                "type": "string",
+                "minLength": 1
+              },
+              "Statements": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "minItems": 1
+                  }
+                ]
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "Package",
+              "Statements"
+            ]
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "World_GHS_Labeling"
+  ],
+  "schema_version": "1.0.1",
+  "schema_family": "thematic"
+}

@@ -1,0 +1,69 @@
+{
+  "World_GHS_Labeling": {
+    "Pictograms": [
+      "GHS02",
+      "GHS07"
+    ],
+    "Signal_Words": [
+      "Danger"
+    ],
+    "Supplementary_Hazard_Statements": [
+      "EUH066 Repeated exposure may cause skin dryness or cracking."
+    ],
+    "Hazard_Statements": [
+      {
+        "Code": "H225",
+        "Text": "Highly flammable liquid and vapour"
+      },
+      {
+        "Code": "H319",
+        "Text": "Causes serious eye irritation"
+      },
+      {
+        "Code": "H336",
+        "Text": "May cause drowsiness or dizziness"
+      }
+    ],
+    "Precautionary_Statements": [
+      {
+        "Category": "prevention",
+        "Code": "P210",
+        "Text": "Keep away from heat, sparks, open flames, hot surfaces. No smoking"
+      },
+      {
+        "Category": "response",
+        "Code": "P305+P351+P338",
+        "Text": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing"
+      },
+      {
+        "Category": "storage",
+        "Code": "P403+P233",
+        "Text": "Store in a well-ventilated place. Keep container tightly closed"
+      }
+    ],
+    "Regulatory_Framework": [
+      "Labelling according to Regulation (EC) No 1272/2008 (CLP)"
+    ],
+    "Package_Labeling": [
+      {
+        "Package": "Labelling of packages where the contents do not exceed 125 ml",
+        "Statements": [
+          "Signal word: Danger",
+          "Hazard pictogram(s): GHS02, GHS07",
+          "H336 May cause drowsiness or dizziness.",
+          "P403+P233 Store in a well-ventilated place. Keep container tightly closed.",
+          "EUH066 Repeated exposure may cause skin dryness or cracking."
+        ]
+      },
+      {
+        "Package": "Labelling of packages where the contents do not exceed 10 ml",
+        "Statements": [
+          "Signal word: Not required",
+          "Hazard pictogram(s): Not required",
+          "Hazard statements: Not required",
+          "Precautionary statements: Not required"
+        ]
+      }
+    ]
+  }
+}

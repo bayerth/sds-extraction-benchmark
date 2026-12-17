@@ -1,0 +1,39 @@
+{
+  "World_Personal_Protection_Measures": {
+    "Eye_and_Face_Protection": [
+      {
+        "Text": [
+          "Schutzbrille mit Seitenschutz (Gestellbrille) (z.B. EN 166)"
+        ]
+      }
+    ],
+    "Hand_Protection": [
+      {
+        "Text": [
+          "Bei Handhabung heißer Schmelzen zusätzlich Hitzeschutzhandschuhe benutzen (EN 407), z.B. aus Stoff oder Leder"
+        ]
+      }
+    ],
+    "Skin_and_Body_Protection": [
+      {
+        "Text": [
+          "Körperschutzmittel in Abhängigkeit von Tätigkeit und möglicher Einwirkung auswählen, z.B. Schürze, Schutzstiefel, Chemikalienschutzanzug (nach EN 14605 bei Spritzern oder EN ISO 13982 bei Staub)"
+        ]
+      }
+    ],
+    "Respiratory_Protection": [
+      {
+        "Text": [
+          "Atemschutz bei Staubentwicklung. Partikelfilter mit niedrigem Rückhaltevermögen für feste Partikel (z.B. EN 143 oder 149, Typ P1 oder FFP1)"
+        ]
+      }
+    ],
+    "General_Protective_and_Hygiene_Measures": [
+      {
+        "Text": [
+          "Berührung der Schmelze mit der Haut vermeiden. Einatmen von Stäuben/Nebeln/Dämpfen vermeiden. Augenduschen und Notbrausen müssen leicht erreichbar sein. Die beim Umgang mit Chemikalien üblichen Vorsichtsmaßnahmen sind zu beachten. Das Tragen geschlossener Arbeitskleidung wird empfohlen. Bei der Verwendung nicht essen, trinken oder rauchen. Vor Pausen und Arbeitsende Hände und/oder Gesicht waschen. Nach der Arbeit für Hautreinigung und Hautpflege sorgen."
+        ]
+      }
+    ]
+  }
+}

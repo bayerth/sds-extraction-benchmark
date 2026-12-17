@@ -1,0 +1,53 @@
+{
+  "Identifiers": {
+    "Names": [
+      {
+        "Type": "Product_Name",
+        "Name": "Acetone ROTISOLV® ≥99,8 %, UV/IR-Grade",
+        "Language": "en",
+        "Sequence": 1
+      },
+      {
+        "Type": "Alternative_Name",
+        "Name": "2-Propanone",
+        "Language": "en",
+        "Sequence": 2
+      }
+    ],
+    "Numbers": [
+      {
+        "Type": "Article_Number",
+        "Number": "T906",
+        "Sequence": 1
+      },
+      {
+        "Type": "Version",
+        "Number": "1.0 en",
+        "Sequence": 2
+      },
+      {
+        "Type": "REACH_Registration_Number",
+        "Number": "01-2119471330-49-xxxx",
+        "Sequence": 3,
+        "Legal_Area": "EU"
+      },
+      {
+        "Type": "CLP_Index_Number",
+        "Number": "606-001-00-8",
+        "Sequence": 4,
+        "Legal_Area": "EU"
+      },
+      {
+        "Type": "EC_Number",
+        "Number": "200-662-2",
+        "Sequence": 5,
+        "Legal_Area": "EU"
+      },
+      {
+        "Type": "CAS_Number",
+        "Number": "67-64-1",
+        "Sequence": 6
+      }
+    ]
+  }
+}

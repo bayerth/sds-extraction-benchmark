@@ -1,0 +1,58 @@
+{
+  "path": "tmp/v3/qwen--qwen3.8-27b/cot/pymupdf_16_OTHER_INFORMATION_qwen--qwen3.8-27b_cot_SDS_Abamectin_EN_Merck_v3-3ab9af3e_document-prefix-v1.json",
+  "sha256": "15cff115b2e4ec216861ea6d4223874c0e7d7607326fa015529a00b5f6e7c2ee",
+  "timestamp": "2026-11-17",
+  "section": "16_OTHER_INFORMATION",
+  "strategy": "cot",
+  "mode": "pymupdf",
+  "doc_id": "SDS_Abamectin_EN_Merck",
+  "parse_status": "repaired",
+  "schema_errors": 11,
+  "prompt_variant": "v3-3ab9af3e",
+  "prompt_layout": "document-prefix-v1",
+  "prompt_tokens": 15417,
+  "completion_tokens": 6525,
+  "reasoning_tokens": 6524,
+  "latency_s": 256.4521861076355,
+  "explicit_effort_fields": [],
+  "raw_chars": 26047,
+  "nontrailing_chars": 14088,
+  "trailing_whitespace_chars": 11959,
+  "trailing_whitespace_characters": {
+    "' '": 5979,
+    "'\\n'": 5980
+  },
+  "raw_starts": "We need answer user's request: extract SDS section 16 into JSON matching schema. Need produce final JSON only. Need analyze carefully.\n\nWe have SDS do",
+  "substantive_tail": "mability=1, Instability=0, Special hazard blank. But then later HMIS: FLAMMABILITY PHYSICAL HAZARD * 2 1 0 Health. HMIS IV has Health, Flammability, Physical Hazard, maybe values 2,1,0 and special *? The text: \"FLAMMABILITY PHYSICAL HAZARD * 2 1 0 Health\" maybe Health=2, Flammability=1, Physical Hazard=0, Special=*? Or Health=0? Need infer from product: Abamectin liquid formulation. GHS: acute inhalation cat4, eye irritation 2A, skin sens cat1, repro cat2, STOT rep cat2. NFPA likely Health 2, Flammability 1, Instability 0. HMIS likely Health 2, Flammability 1, Physical Hazard 0, Special *? The text has * before 2 1 0? \"PHYSICAL HAZARD * 2 1 0 Health\" maybe special hazard *? HMIS special hazard can be * for chronic. The note says \"*\" represents a chronic hazard, while \"/\" represents absence. So HMIS may have * in special hazard. Values maybe Health 2, Flammability 1, Physical Hazard 0. The line \"FLAMMABILITY PHYSICAL HAZARD * 2 1 0 Health\" could be labels and values interleaved: FLAMMABILITY, PHYSICAL HAZARD, *, 2, 1, 0, Health. Hard.\n\nNeed not infer absent facts. But if values are printed, we can include. However if ambiguous, maybe include only what is clearly supported? Schema Other_Ratings requires System, Category, Value, Notes. We can include records for NFPA and HMIS with values if supported. Need avoid mixing neighboring cells. The source text is ambiguous due to OCR. We need be accurate.\n\nLet's examine section 16 as provided:\n\"Further information \nNFPA 704: \nHMIS® IV:",
+  "stored_data": {
+    "16_OTHER_INFORMATION": {
+      "Abbreviations": "array of {Abbreviation, Meaning}\nStatement_Texts: array of {Code, Text}\nClassification_Procedures: array of {Classification, Procedure, Notes}\nOther_Ratings: array of {System, Category, Value, Notes}"
+    }
+  },
+  "schema_error_messages": [
+    "16_OTHER_INFORMATION/Abbreviations: 'array of {Abbreviation, Meaning}\\nStatement_Texts: array of {Code, Text}\\nClassification_Procedures: array of {Classification, Procedure, Notes}\\nOther_Ratings: array of {System, Category, Value, Notes}' is not of type 'array'",
+    "16_OTHER_INFORMATION: 'Revision_History' is a required property",
+    "16_OTHER_INFORMATION: 'Statement_Texts' is a required property",
+    "16_OTHER_INFORMATION: 'Classification_Procedures' is a required property",
+    "16_OTHER_INFORMATION: 'Other_Ratings' is a required property",
+    "16_OTHER_INFORMATION: 'Changes_from_Previous_Version' is a required property",
+    "16_OTHER_INFORMATION: 'References_and_Data_Sources' is a required property",
+    "16_OTHER_INFORMATION: 'Training_Advice' is a required property",
+    "16_OTHER_INFORMATION: 'Recommended_Restrictions' is a required property",
+    "16_OTHER_INFORMATION: 'Disclaimers' is a required property",
+    "16_OTHER_INFORMATION: 'Other_Information' is a required property"
+  ],
+  "raw_file_sha256": "a746264a9de7b425b88968207497fb073939c6cfea02bf12c97cf296616f5f60",
+  "source_lines": {
+    "raw_response": 14,
+    "schema_errors": 16,
+    "prompt_tokens": 29,
+    "completion_tokens": 30,
+    "reasoning_tokens": 31,
+    "latency_s": 32,
+    "timestamp": 35
+  },
+  "finish_reason": null,
+  "raw_api_response_present": false,
+  "note": "Reasoning-like text + degenerate whitespace and no usable schema-valid extraction; not a captured endless trace or independently tagged xhigh run."
+}

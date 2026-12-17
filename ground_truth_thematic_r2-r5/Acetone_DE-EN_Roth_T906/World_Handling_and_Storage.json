@@ -1,0 +1,115 @@
+{
+  "World_Handling_and_Storage": {
+    "Safe_Handling": [
+      {
+        "Source_Headings": [
+          "Precautions for safe handling"
+        ],
+        "Text": [
+          "Provision of sufficient ventilation. When not in use, keep containers tightly closed."
+        ]
+      }
+    ],
+    "Fire_and_Explosion_Prevention": [
+      {
+        "Source_Headings": [
+          "Precautions for safe handling",
+          "Measures to prevent fire as well as aerosol and dust generation"
+        ],
+        "Text": [
+          "Keep away from sources of ignition - No smoking.",
+          "Take precautionary measures against static discharge. Due to danger of explosion, prevent leakage of vapours into cellars, flues and ditches."
+        ],
+        "Context": [
+          "Measures to prevent fire as well as aerosol and dust generation"
+        ]
+      }
+    ],
+    "Hygiene_Measures": [
+      {
+        "Source_Headings": [
+          "Precautions for safe handling",
+          "Advice on general occupational hygiene"
+        ],
+        "Text": [
+          "Wash hands before breaks and after work. Keep away from food, drink and animal feedingstuffs. When using do not smoke."
+        ],
+        "Context": [
+          "Advice on general occupational hygiene"
+        ]
+      }
+    ],
+    "Storage_Conditions": [
+      {
+        "Source_Headings": [
+          "Conditions for safe storage, including any incompatibilities"
+        ],
+        "Text": [
+          "Store in a well-ventilated place. Keep container tightly closed."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Conditions for safe storage, including any incompatibilities",
+          "Ventilation requirements"
+        ],
+        "Text": [
+          "Use local and general ventilation."
+        ],
+        "Context": [
+          "Ventilation requirements"
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Conditions for safe storage, including any incompatibilities",
+          "Specific designs for storage rooms or vessels"
+        ],
+        "Text": [
+          "Recommended storage temperature: 15 – 25 °C"
+        ],
+        "Context": [
+          "Specific designs for storage rooms or vessels"
+        ]
+      }
+    ],
+    "Storage_Incompatibilities": [
+      {
+        "Source_Headings": [
+          "Conditions for safe storage, including any incompatibilities",
+          "Incompatible substances or mixtures"
+        ],
+        "Text": [
+          "Observe hints for combined storage. See also TRGS 510 (Germany). Incompatible materials: see section 10. Keep/store away from oxidizing substances."
+        ],
+        "Context": [
+          "Incompatible substances or mixtures"
+        ]
+      }
+    ],
+    "Specific_End_Uses": [
+      {
+        "Source_Headings": [
+          "Specific end use(s)"
+        ],
+        "Text": [
+          "No information available."
+        ]
+      }
+    ],
+    "Other_Information": [
+      {
+        "Source_Headings": [
+          "Conditions for safe storage, including any incompatibilities",
+          "Consideration of other advice"
+        ],
+        "Text": [
+          "Ground/bond container and receiving equipment."
+        ],
+        "Context": [
+          "Consideration of other advice"
+        ]
+      }
+    ]
+  }
+}

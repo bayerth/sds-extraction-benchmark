@@ -1,0 +1,10 @@
+{
+  "DE_TRGS_510_Storage_class": {
+    "Storage_Class": [
+      {
+        "Code": "3",
+        "Description": "flammable or desensitizing explosive liquids"
+      }
+    ]
+  }
+}

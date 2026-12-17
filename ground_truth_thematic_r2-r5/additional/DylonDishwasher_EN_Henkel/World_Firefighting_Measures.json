@@ -1,0 +1,35 @@
+{
+  "World_Firefighting_Measures": {
+    "Suitable_Media": [
+      {
+        "Text": [
+          "Water spray jet (if possible, avoid full jet).",
+          "Adapt the fire-fighting measures to the environmental conditions.",
+          "Commercially available extinguishers are suitable for fighting incipient fires.",
+          "The product itself does not burn."
+        ]
+      }
+    ],
+    "Unsuitable_Media": [
+      {
+        "Text": [
+          "None"
+        ]
+      }
+    ],
+    "Specific_Hazards": [
+      {
+        "Text": [
+          "Hazardous combustion products can be formed by pyrolysis and/or carbon monoxide."
+        ]
+      }
+    ],
+    "Protective_Equipment": [
+      {
+        "Text": [
+          "Use personal protective equipment and self-contained breathing apparatus."
+        ]
+      }
+    ]
+  }
+}

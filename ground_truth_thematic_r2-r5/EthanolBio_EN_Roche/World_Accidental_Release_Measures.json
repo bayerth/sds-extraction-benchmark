@@ -1,0 +1,25 @@
+{
+  "World_Accidental_Release_Measures": {
+    "Personal_Precautions": [
+      {
+        "Source_Headings": [
+          "Personal precautions, protective equipment and emergency procedures"
+        ],
+        "Text": [
+          "Refer to protective measures listed in sections 7 and 8."
+        ]
+      }
+    ],
+    "Cleaning_Up": [
+      {
+        "Source_Headings": [
+          "Methods and materials for containment and cleaning up"
+        ],
+        "Text": [
+          "Wipe up with absorbent material (e.g. cloth, fleece).",
+          "Keep in suitable, closed containers for disposal."
+        ]
+      }
+    ]
+  }
+}

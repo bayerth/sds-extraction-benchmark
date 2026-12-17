@@ -1,0 +1,285 @@
+{
+  "09_PHYSICAL_AND_CHEMICAL_PROPERTIES": {
+    "9.1": {
+      "Source_Groups": [
+        {
+          "Label": "Information on basic physical and chemical properties",
+          "Groups": [
+            {
+              "Label": "Physical state",
+              "Fields": {
+                "Physical_State": [
+                  {
+                    "Value": "Aerosol. Active substance: liquid."
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Colour",
+              "Fields": {
+                "Color": [
+                  {
+                    "Value": "Light brown"
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Odour",
+              "Fields": {
+                "Odor": [
+                  {
+                    "Value": "Characteristic"
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Melting point/freezing point",
+              "Fields": {
+                "Melting_or_Freezing_Point": [
+                  {
+                    "Value": "<-66 °C",
+                    "Conditions": "Active substance",
+                    "Method": "ASTM D 97"
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Boiling point or initial boiling point and boiling range",
+              "Fields": {
+                "Boiling_Point_or_Range": [
+                  {
+                    "Value": "176 °C",
+                    "Conditions": "Active substance"
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Flammability",
+              "Fields": {
+                "Flammability": [
+                  {
+                    "Value": "Does not apply to aerosols."
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Lower explosion limit",
+              "Fields": {
+                "Lower_Explosion_Limit": [
+                  {
+                    "Value": "0,6 Vol-%",
+                    "Notes": "Particulars of main substances contained"
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Upper explosion limit",
+              "Fields": {
+                "Upper_Explosion_Limit": [
+                  {
+                    "Value": "8,0 Vol-%",
+                    "Notes": "Particulars of main substances contained"
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Flash point",
+              "Fields": {
+                "Flash_Point": [
+                  {
+                    "Value": "47 °C",
+                    "Notes": "Liquid concentrate"
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Auto-ignition temperature",
+              "Fields": {
+                "Auto_Ignition_Temperature": [
+                  {
+                    "Value": "Does not apply to aerosols."
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Decomposition temperature",
+              "Fields": {
+                "Decomposition_Temperature": [
+                  {
+                    "Value": "There is no information available on this parameter."
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "pH",
+              "Fields": {
+                "pH": [
+                  {
+                    "Value": "Mixture is non-soluble (in water)."
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Kinematic viscosity",
+              "Fields": {
+                "Kinematic_Viscosity": [
+                  {
+                    "Value": "<=20,5 mm2/s",
+                    "Conditions": "40°C"
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Solubility",
+              "Fields": {
+                "Water_Solubility": [
+                  {
+                    "Value": "Insoluble"
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Partition coefficient n-octanol/water (log value)",
+              "Fields": {
+                "Partition_Coefficient_n_Octanol_Water": [
+                  {
+                    "Value": "Does not apply to mixtures."
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Vapour pressure",
+              "Fields": {
+                "Vapor_Pressure": [
+                  {
+                    "Value": "9,4 bar",
+                    "Conditions": "50°C"
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Vapour pressure",
+              "Fields": {
+                "Vapor_Pressure": [
+                  {
+                    "Value": "7,2 bar",
+                    "Conditions": "20°C"
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Density and/or relative density",
+              "Fields": {
+                "Density": [
+                  {
+                    "Value": "0,817 g/ml",
+                    "Conditions": "Active substance"
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Relative vapour density",
+              "Fields": {
+                "Relative_Vapor_Density": [
+                  {
+                    "Value": "Does not apply to aerosols."
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Particle characteristics",
+              "Fields": {
+                "Particle_Characteristics": [
+                  {
+                    "Value": "Does not apply to aerosols."
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "9.2": {
+      "Source_Groups": [
+        {
+          "Label": "Other information",
+          "Groups": [
+            {
+              "Label": "Explosives",
+              "Fields": {
+                "Explosive_Properties": [
+                  {
+                    "Value": "There is no information available on this parameter."
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Aerosols",
+              "Fields": {
+                "Additional_Properties": [
+                  {
+                    "Value": "<= 300 g/m3 (deflagration density)",
+                    "Method": "Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5)"
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Aerosols",
+              "Fields": {
+                "Additional_Properties": [
+                  {
+                    "Value": "<= 300 s/m3 (time equivalent)",
+                    "Method": "Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5)"
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Aerosols",
+              "Fields": {
+                "Additional_Properties": [
+                  {
+                    "Value": ">= 75 cm",
+                    "Method": "Ignition distance test (UN RTDG, Manual of Tests and Criteria, Part III, 31.4)"
+                  }
+                ]
+              }
+            },
+            {
+              "Label": "Oxidising liquids",
+              "Fields": {
+                "Oxidizing_Properties": [
+                  {
+                    "Value": "No"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

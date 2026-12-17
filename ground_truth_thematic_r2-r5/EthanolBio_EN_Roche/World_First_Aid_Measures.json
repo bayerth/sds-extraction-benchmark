@@ -1,0 +1,74 @@
+{
+  "World_First_Aid_Measures": {
+    "General_Information": [
+      {
+        "Source_Headings": [
+          "General advice"
+        ],
+        "Text": [
+          "Do not leave the victim unattended."
+        ]
+      }
+    ],
+    "Following_Inhalation": [
+      {
+        "Source_Headings": [
+          "If inhaled"
+        ],
+        "Text": [
+          "Move to fresh air. If unconscious, place in recovery position and seek medical advice. If symptoms persist, call a physician."
+        ]
+      }
+    ],
+    "Following_Skin_Contact": [
+      {
+        "Source_Headings": [
+          "In case of skin contact"
+        ],
+        "Text": [
+          "If on skin, rinse well with water."
+        ]
+      }
+    ],
+    "Following_Eye_Contact": [
+      {
+        "Source_Headings": [
+          "In case of eye contact"
+        ],
+        "Text": [
+          "Immediately flush eye(s) with plenty of water. Remove contact lenses. Protect unharmed eye. If eye irritation persists, consult a specialist."
+        ]
+      }
+    ],
+    "Following_Ingestion": [
+      {
+        "Source_Headings": [
+          "If swallowed"
+        ],
+        "Text": [
+          "Keep respiratory tract clear. Do not give milk or alcoholic beverages. Never give anything by mouth to an unconscious person. If symptoms persist, call a physician. Rinse mouth with water."
+        ]
+      }
+    ],
+    "Symptoms": [
+      {
+        "Source_Headings": [
+          "Most important symptoms and effects, both acute and delayed"
+        ],
+        "Text": [
+          "No information available."
+        ]
+      }
+    ],
+    "Treatment": [
+      {
+        "Source_Headings": [
+          "Notes to physician"
+        ],
+        "Text": [
+          "The first aid procedure should be established in consultation with the doctor responsible for industrial medicine."
+        ]
+      }
+    ]
+  }
+}

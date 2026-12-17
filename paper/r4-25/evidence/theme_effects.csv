@@ -1,0 +1,1156 @@
+scope,kind,fixed,left,right,metric,theme,n,delta
+11,Prompt,Carbon / Text,SS,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Carbon / Text,SS,ZS,fact,Identifiers,10,3.2142857142857144
+11,Prompt,Carbon / Text,SS,ZS,fact,Physical_Chemical_Properties,10,-0.09949409445926989
+11,Prompt,Carbon / Text,SS,ZS,fact,Safety_Related_Properties,10,-0.06699311085275994
+11,Prompt,Carbon / Text,SS,ZS,fact,World_Accidental_Release_Measures,10,0.0
+11,Prompt,Carbon / Text,SS,ZS,fact,World_Firefighting_Measures,10,-3.9194139194139197
+11,Prompt,Carbon / Text,SS,ZS,fact,World_First_Aid_Measures,10,0.0
+11,Prompt,Carbon / Text,SS,ZS,fact,World_GHS_Classification,10,-8.941369193741108
+11,Prompt,Carbon / Text,SS,ZS,fact,World_GHS_Labeling,10,3.333333333333333
+11,Prompt,Carbon / Text,SS,ZS,fact,World_Handling_and_Storage,10,-26.62952887952888
+11,Prompt,Carbon / Text,SS,ZS,fact,World_Personal_Protection_Measures,10,-4.999999999999999
+11,Prompt,Carbon / Text,CoT,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Carbon / Text,CoT,ZS,fact,Identifiers,10,2.5
+11,Prompt,Carbon / Text,CoT,ZS,fact,Physical_Chemical_Properties,10,-0.5106427194891439
+11,Prompt,Carbon / Text,CoT,ZS,fact,Safety_Related_Properties,10,0.6351498403206193
+11,Prompt,Carbon / Text,CoT,ZS,fact,World_Accidental_Release_Measures,10,0.0
+11,Prompt,Carbon / Text,CoT,ZS,fact,World_Firefighting_Measures,10,3.333333333333333
+11,Prompt,Carbon / Text,CoT,ZS,fact,World_First_Aid_Measures,10,0.0
+11,Prompt,Carbon / Text,CoT,ZS,fact,World_GHS_Classification,10,1.3435383585862397
+11,Prompt,Carbon / Text,CoT,ZS,fact,World_GHS_Labeling,10,0.0
+11,Prompt,Carbon / Text,CoT,ZS,fact,World_Handling_and_Storage,10,0.0
+11,Prompt,Carbon / Text,CoT,ZS,fact,World_Personal_Protection_Measures,10,0.0
+11,Prompt,Carbon / Text,CoT,SS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Carbon / Text,CoT,SS,fact,Identifiers,10,-0.7142857142857146
+11,Prompt,Carbon / Text,CoT,SS,fact,Physical_Chemical_Properties,10,-0.4111486250298739
+11,Prompt,Carbon / Text,CoT,SS,fact,Safety_Related_Properties,10,0.7021429511733792
+11,Prompt,Carbon / Text,CoT,SS,fact,World_Accidental_Release_Measures,10,0.0
+11,Prompt,Carbon / Text,CoT,SS,fact,World_Firefighting_Measures,10,7.252747252747253
+11,Prompt,Carbon / Text,CoT,SS,fact,World_First_Aid_Measures,10,0.0
+11,Prompt,Carbon / Text,CoT,SS,fact,World_GHS_Classification,10,10.284907552327349
+11,Prompt,Carbon / Text,CoT,SS,fact,World_GHS_Labeling,10,-3.333333333333333
+11,Prompt,Carbon / Text,CoT,SS,fact,World_Handling_and_Storage,10,26.62952887952888
+11,Prompt,Carbon / Text,CoT,SS,fact,World_Personal_Protection_Measures,10,4.999999999999999
+11,Prompt,Carbon / Images,SS,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Carbon / Images,SS,ZS,fact,Identifiers,10,2.5
+11,Prompt,Carbon / Images,SS,ZS,fact,Physical_Chemical_Properties,10,-0.7863390748577117
+11,Prompt,Carbon / Images,SS,ZS,fact,Safety_Related_Properties,10,6.3506598388585145
+11,Prompt,Carbon / Images,SS,ZS,fact,World_Accidental_Release_Measures,10,1.0
+11,Prompt,Carbon / Images,SS,ZS,fact,World_Firefighting_Measures,10,-7.252747252747253
+11,Prompt,Carbon / Images,SS,ZS,fact,World_First_Aid_Measures,10,0.0
+11,Prompt,Carbon / Images,SS,ZS,fact,World_GHS_Classification,10,-2.858253480557633
+11,Prompt,Carbon / Images,SS,ZS,fact,World_GHS_Labeling,10,0.0
+11,Prompt,Carbon / Images,SS,ZS,fact,World_Handling_and_Storage,10,-17.341562341562344
+11,Prompt,Carbon / Images,SS,ZS,fact,World_Personal_Protection_Measures,10,-6.249999999999998
+11,Prompt,Carbon / Images,CoT,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Carbon / Images,CoT,ZS,fact,Identifiers,10,1.0714285714285707
+11,Prompt,Carbon / Images,CoT,ZS,fact,Physical_Chemical_Properties,10,-0.7208289446237984
+11,Prompt,Carbon / Images,CoT,ZS,fact,Safety_Related_Properties,10,-0.23543900318748215
+11,Prompt,Carbon / Images,CoT,ZS,fact,World_Accidental_Release_Measures,10,0.0
+11,Prompt,Carbon / Images,CoT,ZS,fact,World_Firefighting_Measures,10,0.0
+11,Prompt,Carbon / Images,CoT,ZS,fact,World_First_Aid_Measures,10,0.0
+11,Prompt,Carbon / Images,CoT,ZS,fact,World_GHS_Classification,10,-2.085609846694132
+11,Prompt,Carbon / Images,CoT,ZS,fact,World_GHS_Labeling,10,-3.333333333333333
+11,Prompt,Carbon / Images,CoT,ZS,fact,World_Handling_and_Storage,10,0.47619047619047594
+11,Prompt,Carbon / Images,CoT,ZS,fact,World_Personal_Protection_Measures,10,-2.5
+11,Prompt,Carbon / Images,CoT,SS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Carbon / Images,CoT,SS,fact,Identifiers,10,-1.4285714285714293
+11,Prompt,Carbon / Images,CoT,SS,fact,Physical_Chemical_Properties,10,0.06551013023391335
+11,Prompt,Carbon / Images,CoT,SS,fact,Safety_Related_Properties,10,-6.586098842045996
+11,Prompt,Carbon / Images,CoT,SS,fact,World_Accidental_Release_Measures,10,-1.0
+11,Prompt,Carbon / Images,CoT,SS,fact,World_Firefighting_Measures,10,7.252747252747253
+11,Prompt,Carbon / Images,CoT,SS,fact,World_First_Aid_Measures,10,0.0
+11,Prompt,Carbon / Images,CoT,SS,fact,World_GHS_Classification,10,0.7726436338635011
+11,Prompt,Carbon / Images,CoT,SS,fact,World_GHS_Labeling,10,-3.333333333333333
+11,Prompt,Carbon / Images,CoT,SS,fact,World_Handling_and_Storage,10,17.81775281775282
+11,Prompt,Carbon / Images,CoT,SS,fact,World_Personal_Protection_Measures,10,3.749999999999999
+11,Input,Carbon / ZS,Images,Text,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Input,Carbon / ZS,Images,Text,fact,Identifiers,10,1.6666666666666672
+11,Input,Carbon / ZS,Images,Text,fact,Physical_Chemical_Properties,10,-0.022906366448108884
+11,Input,Carbon / ZS,Images,Text,fact,Safety_Related_Properties,10,1.0920528587561449
+11,Input,Carbon / ZS,Images,Text,fact,World_Accidental_Release_Measures,10,0.0
+11,Input,Carbon / ZS,Images,Text,fact,World_Firefighting_Measures,10,3.333333333333333
+11,Input,Carbon / ZS,Images,Text,fact,World_First_Aid_Measures,10,0.0
+11,Input,Carbon / ZS,Images,Text,fact,World_GHS_Classification,10,1.213286092017436
+11,Input,Carbon / ZS,Images,Text,fact,World_GHS_Labeling,10,5.281586338190112
+11,Input,Carbon / ZS,Images,Text,fact,World_Handling_and_Storage,10,0.8310810810810807
+11,Input,Carbon / ZS,Images,Text,fact,World_Personal_Protection_Measures,10,1.25
+11,Input,Carbon / SS,Images,Text,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Input,Carbon / SS,Images,Text,fact,Identifiers,10,0.9523809523809526
+11,Input,Carbon / SS,Images,Text,fact,Physical_Chemical_Properties,10,-0.7097513468465507
+11,Input,Carbon / SS,Images,Text,fact,Safety_Related_Properties,10,7.509705808467419
+11,Input,Carbon / SS,Images,Text,fact,World_Accidental_Release_Measures,10,1.0
+11,Input,Carbon / SS,Images,Text,fact,World_Firefighting_Measures,10,0.0
+11,Input,Carbon / SS,Images,Text,fact,World_First_Aid_Measures,10,0.0
+11,Input,Carbon / SS,Images,Text,fact,World_GHS_Classification,10,7.2964018052009125
+11,Input,Carbon / SS,Images,Text,fact,World_GHS_Labeling,10,1.9482530048567797
+11,Input,Carbon / SS,Images,Text,fact,World_Handling_and_Storage,10,10.119047619047619
+11,Input,Carbon / SS,Images,Text,fact,World_Personal_Protection_Measures,10,0.0
+11,Input,Carbon / CoT,Images,Text,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Input,Carbon / CoT,Images,Text,fact,Identifiers,10,0.23809523809523797
+11,Input,Carbon / CoT,Images,Text,fact,Physical_Chemical_Properties,10,-0.23309259158276346
+11,Input,Carbon / CoT,Images,Text,fact,Safety_Related_Properties,10,0.22146401524804346
+11,Input,Carbon / CoT,Images,Text,fact,World_Accidental_Release_Measures,10,0.0
+11,Input,Carbon / CoT,Images,Text,fact,World_Firefighting_Measures,10,0.0
+11,Input,Carbon / CoT,Images,Text,fact,World_First_Aid_Measures,10,0.0
+11,Input,Carbon / CoT,Images,Text,fact,World_GHS_Classification,10,-2.2158621132629355
+11,Input,Carbon / CoT,Images,Text,fact,World_GHS_Labeling,10,1.9482530048567797
+11,Input,Carbon / CoT,Images,Text,fact,World_Handling_and_Storage,10,1.3072715572715565
+11,Input,Carbon / CoT,Images,Text,fact,World_Personal_Protection_Measures,10,-1.25
+11,Prompt,Sol / Text,SS,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Sol / Text,SS,ZS,fact,Identifiers,10,0.7692307692307694
+11,Prompt,Sol / Text,SS,ZS,fact,Physical_Chemical_Properties,10,2.2414498449855382
+11,Prompt,Sol / Text,SS,ZS,fact,Safety_Related_Properties,10,2.115678987521231
+11,Prompt,Sol / Text,SS,ZS,fact,World_Accidental_Release_Measures,10,1.7391304347826093
+11,Prompt,Sol / Text,SS,ZS,fact,World_Firefighting_Measures,10,-7.475961538461538
+11,Prompt,Sol / Text,SS,ZS,fact,World_First_Aid_Measures,10,1.0
+11,Prompt,Sol / Text,SS,ZS,fact,World_GHS_Classification,10,0.7821293694492264
+11,Prompt,Sol / Text,SS,ZS,fact,World_GHS_Labeling,10,1.011150437310775
+11,Prompt,Sol / Text,SS,ZS,fact,World_Handling_and_Storage,10,0.0
+11,Prompt,Sol / Text,SS,ZS,fact,World_Personal_Protection_Measures,10,-2.6666666666666656
+11,Prompt,Sol / Text,CoT,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Sol / Text,CoT,ZS,fact,Identifiers,10,1.4285714285714293
+11,Prompt,Sol / Text,CoT,ZS,fact,Physical_Chemical_Properties,10,3.098275495536626
+11,Prompt,Sol / Text,CoT,ZS,fact,Safety_Related_Properties,10,3.382868920357171
+11,Prompt,Sol / Text,CoT,ZS,fact,World_Accidental_Release_Measures,10,0.8695652173913047
+11,Prompt,Sol / Text,CoT,ZS,fact,World_Firefighting_Measures,10,-2.0
+11,Prompt,Sol / Text,CoT,ZS,fact,World_First_Aid_Measures,10,0.5454545454545453
+11,Prompt,Sol / Text,CoT,ZS,fact,World_GHS_Classification,10,10.173637115434586
+11,Prompt,Sol / Text,CoT,ZS,fact,World_GHS_Labeling,10,-0.020966844806507366
+11,Prompt,Sol / Text,CoT,ZS,fact,World_Handling_and_Storage,10,-0.8611111111111114
+11,Prompt,Sol / Text,CoT,ZS,fact,World_Personal_Protection_Measures,10,0.6666666666666672
+11,Prompt,Sol / Text,CoT,SS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Sol / Text,CoT,SS,fact,Identifiers,10,0.6593406593406599
+11,Prompt,Sol / Text,CoT,SS,fact,Physical_Chemical_Properties,10,0.8568256505510877
+11,Prompt,Sol / Text,CoT,SS,fact,Safety_Related_Properties,10,1.2671899328359402
+11,Prompt,Sol / Text,CoT,SS,fact,World_Accidental_Release_Measures,10,-0.8695652173913047
+11,Prompt,Sol / Text,CoT,SS,fact,World_Firefighting_Measures,10,5.475961538461538
+11,Prompt,Sol / Text,CoT,SS,fact,World_First_Aid_Measures,10,-0.4545454545454547
+11,Prompt,Sol / Text,CoT,SS,fact,World_GHS_Classification,10,9.39150774598536
+11,Prompt,Sol / Text,CoT,SS,fact,World_GHS_Labeling,10,-1.0321172821172824
+11,Prompt,Sol / Text,CoT,SS,fact,World_Handling_and_Storage,10,-0.8611111111111114
+11,Prompt,Sol / Text,CoT,SS,fact,World_Personal_Protection_Measures,10,3.333333333333333
+11,Prompt,Sol / Images,SS,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Sol / Images,SS,ZS,fact,Identifiers,10,-0.5714285714285708
+11,Prompt,Sol / Images,SS,ZS,fact,Physical_Chemical_Properties,10,1.4418617590538556
+11,Prompt,Sol / Images,SS,ZS,fact,Safety_Related_Properties,10,3.0185400569376997
+11,Prompt,Sol / Images,SS,ZS,fact,World_Accidental_Release_Measures,10,2.5
+11,Prompt,Sol / Images,SS,ZS,fact,World_Firefighting_Measures,10,-8.91941391941392
+11,Prompt,Sol / Images,SS,ZS,fact,World_First_Aid_Measures,10,1.4545454545454546
+11,Prompt,Sol / Images,SS,ZS,fact,World_GHS_Classification,10,0.4636799199219472
+11,Prompt,Sol / Images,SS,ZS,fact,World_GHS_Labeling,10,2.24390243902439
+11,Prompt,Sol / Images,SS,ZS,fact,World_Handling_and_Storage,10,0.020270270270270885
+11,Prompt,Sol / Images,SS,ZS,fact,World_Personal_Protection_Measures,10,-10.0
+11,Prompt,Sol / Images,CoT,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Sol / Images,CoT,ZS,fact,Identifiers,10,-0.7692307692307694
+11,Prompt,Sol / Images,CoT,ZS,fact,Physical_Chemical_Properties,10,1.0006706013837543
+11,Prompt,Sol / Images,CoT,ZS,fact,Safety_Related_Properties,10,-1.0650309717382889
+11,Prompt,Sol / Images,CoT,ZS,fact,World_Accidental_Release_Measures,10,-1.2028985507246375
+11,Prompt,Sol / Images,CoT,ZS,fact,World_Firefighting_Measures,10,0.8241758241758241
+11,Prompt,Sol / Images,CoT,ZS,fact,World_First_Aid_Measures,10,2.193633952254642
+11,Prompt,Sol / Images,CoT,ZS,fact,World_GHS_Classification,10,-0.009484596720830485
+11,Prompt,Sol / Images,CoT,ZS,fact,World_GHS_Labeling,10,-0.11754334410813953
+11,Prompt,Sol / Images,CoT,ZS,fact,World_Handling_and_Storage,10,1.2318087318087323
+11,Prompt,Sol / Images,CoT,ZS,fact,World_Personal_Protection_Measures,10,-9.75886524822695
+11,Prompt,Sol / Images,CoT,SS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Sol / Images,CoT,SS,fact,Identifiers,10,-0.19780219780219851
+11,Prompt,Sol / Images,CoT,SS,fact,Physical_Chemical_Properties,10,-0.4411911576701012
+11,Prompt,Sol / Images,CoT,SS,fact,Safety_Related_Properties,10,-4.083571028675989
+11,Prompt,Sol / Images,CoT,SS,fact,World_Accidental_Release_Measures,10,-3.7028985507246377
+11,Prompt,Sol / Images,CoT,SS,fact,World_Firefighting_Measures,10,9.743589743589743
+11,Prompt,Sol / Images,CoT,SS,fact,World_First_Aid_Measures,10,0.7390884977091872
+11,Prompt,Sol / Images,CoT,SS,fact,World_GHS_Classification,10,-0.4731645166427777
+11,Prompt,Sol / Images,CoT,SS,fact,World_GHS_Labeling,10,-2.3614457831325297
+11,Prompt,Sol / Images,CoT,SS,fact,World_Handling_and_Storage,10,1.2115384615384612
+11,Prompt,Sol / Images,CoT,SS,fact,World_Personal_Protection_Measures,10,0.2411347517730505
+11,Input,Sol / ZS,Images,Text,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Input,Sol / ZS,Images,Text,fact,Identifiers,10,0.7692307692307694
+11,Input,Sol / ZS,Images,Text,fact,Physical_Chemical_Properties,10,0.12076511890062136
+11,Input,Sol / ZS,Images,Text,fact,Safety_Related_Properties,10,6.061898181674923
+11,Input,Sol / ZS,Images,Text,fact,World_Accidental_Release_Measures,10,1.2028985507246375
+11,Input,Sol / ZS,Images,Text,fact,World_Firefighting_Measures,10,2.380952380952381
+11,Input,Sol / ZS,Images,Text,fact,World_First_Aid_Measures,10,-0.6666666666666672
+11,Input,Sol / ZS,Images,Text,fact,World_GHS_Classification,10,3.482433070547267
+11,Input,Sol / ZS,Images,Text,fact,World_GHS_Labeling,10,1.4235064479907151
+11,Input,Sol / ZS,Images,Text,fact,World_Handling_and_Storage,10,-1.1548856548856548
+11,Input,Sol / ZS,Images,Text,fact,World_Personal_Protection_Measures,10,0.0
+11,Input,Sol / SS,Images,Text,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Input,Sol / SS,Images,Text,fact,Identifiers,10,-0.5714285714285708
+11,Input,Sol / SS,Images,Text,fact,Physical_Chemical_Properties,10,-0.6788229670310614
+11,Input,Sol / SS,Images,Text,fact,Safety_Related_Properties,10,6.964759251091391
+11,Input,Sol / SS,Images,Text,fact,World_Accidental_Release_Measures,10,1.9637681159420282
+11,Input,Sol / SS,Images,Text,fact,World_Firefighting_Measures,10,0.9375
+11,Input,Sol / SS,Images,Text,fact,World_First_Aid_Measures,10,-0.21212121212121246
+11,Input,Sol / SS,Images,Text,fact,World_GHS_Classification,10,3.1639836210199874
+11,Input,Sol / SS,Images,Text,fact,World_GHS_Labeling,10,2.6562584497043304
+11,Input,Sol / SS,Images,Text,fact,World_Handling_and_Storage,10,-1.134615384615384
+11,Input,Sol / SS,Images,Text,fact,World_Personal_Protection_Measures,10,-7.333333333333334
+11,Input,Sol / CoT,Images,Text,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Input,Sol / CoT,Images,Text,fact,Identifiers,10,-1.4285714285714293
+11,Input,Sol / CoT,Images,Text,fact,Physical_Chemical_Properties,10,-1.9768397752522504
+11,Input,Sol / CoT,Images,Text,fact,Safety_Related_Properties,10,1.6139982895794631
+11,Input,Sol / CoT,Images,Text,fact,World_Accidental_Release_Measures,10,-0.8695652173913047
+11,Input,Sol / CoT,Images,Text,fact,World_Firefighting_Measures,10,5.205128205128205
+11,Input,Sol / CoT,Images,Text,fact,World_First_Aid_Measures,10,0.9815127401334294
+11,Input,Sol / CoT,Images,Text,fact,World_GHS_Classification,10,-6.70068864160815
+11,Input,Sol / CoT,Images,Text,fact,World_GHS_Labeling,10,1.326929948689083
+11,Input,Sol / CoT,Images,Text,fact,World_Handling_and_Storage,10,0.9380341880341888
+11,Input,Sol / CoT,Images,Text,fact,World_Personal_Protection_Measures,10,-10.425531914893616
+11,Prompt,31B / Text,SS,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,31B / Text,SS,ZS,fact,Identifiers,10,-0.058294220698311604
+11,Prompt,31B / Text,SS,ZS,fact,Physical_Chemical_Properties,10,3.1103490070956012
+11,Prompt,31B / Text,SS,ZS,fact,Safety_Related_Properties,10,10.657413967438519
+11,Prompt,31B / Text,SS,ZS,fact,World_Accidental_Release_Measures,10,0.14116340757732432
+11,Prompt,31B / Text,SS,ZS,fact,World_Firefighting_Measures,10,5.849362936842433
+11,Prompt,31B / Text,SS,ZS,fact,World_First_Aid_Measures,10,5.031316121271144
+11,Prompt,31B / Text,SS,ZS,fact,World_GHS_Classification,10,2.717767895187251
+11,Prompt,31B / Text,SS,ZS,fact,World_GHS_Labeling,10,-4.453424212917884
+11,Prompt,31B / Text,SS,ZS,fact,World_Handling_and_Storage,10,-31.45657120657121
+11,Prompt,31B / Text,SS,ZS,fact,World_Personal_Protection_Measures,10,3.2414965986394577
+11,Prompt,31B / Text,CoT,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,31B / Text,CoT,ZS,fact,Identifiers,10,-0.4844501903325423
+11,Prompt,31B / Text,CoT,ZS,fact,Physical_Chemical_Properties,10,-1.739912828486176
+11,Prompt,31B / Text,CoT,ZS,fact,Safety_Related_Properties,10,8.830925506648791
+11,Prompt,31B / Text,CoT,ZS,fact,World_Accidental_Release_Measures,10,-10.087329434697853
+11,Prompt,31B / Text,CoT,ZS,fact,World_Firefighting_Measures,10,4.433726470358508
+11,Prompt,31B / Text,CoT,ZS,fact,World_First_Aid_Measures,10,3.7931034482758625
+11,Prompt,31B / Text,CoT,ZS,fact,World_GHS_Classification,10,-3.645543345543346
+11,Prompt,31B / Text,CoT,ZS,fact,World_GHS_Labeling,10,0.0
+11,Prompt,31B / Text,CoT,ZS,fact,World_Handling_and_Storage,10,0.5417082917082915
+11,Prompt,31B / Text,CoT,ZS,fact,World_Personal_Protection_Measures,10,0.040438397581256426
+11,Prompt,31B / Text,CoT,SS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,31B / Text,CoT,SS,fact,Identifiers,10,-0.42615596963423064
+11,Prompt,31B / Text,CoT,SS,fact,Physical_Chemical_Properties,10,-4.850261835581778
+11,Prompt,31B / Text,CoT,SS,fact,Safety_Related_Properties,10,-1.8264884607897287
+11,Prompt,31B / Text,CoT,SS,fact,World_Accidental_Release_Measures,10,-10.228492842275179
+11,Prompt,31B / Text,CoT,SS,fact,World_Firefighting_Measures,10,-1.4156364664839252
+11,Prompt,31B / Text,CoT,SS,fact,World_First_Aid_Measures,10,-1.238212672995281
+11,Prompt,31B / Text,CoT,SS,fact,World_GHS_Classification,10,-6.363311240730597
+11,Prompt,31B / Text,CoT,SS,fact,World_GHS_Labeling,10,4.453424212917884
+11,Prompt,31B / Text,CoT,SS,fact,World_Handling_and_Storage,10,31.998279498279498
+11,Prompt,31B / Text,CoT,SS,fact,World_Personal_Protection_Measures,10,-3.2010582010582014
+11,Prompt,31B / Images,SS,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,31B / Images,SS,ZS,fact,Identifiers,10,-0.5277863653822739
+11,Prompt,31B / Images,SS,ZS,fact,Physical_Chemical_Properties,10,4.928557913661167
+11,Prompt,31B / Images,SS,ZS,fact,Safety_Related_Properties,10,9.498120300751879
+11,Prompt,31B / Images,SS,ZS,fact,World_Accidental_Release_Measures,10,9.44047619047619
+11,Prompt,31B / Images,SS,ZS,fact,World_Firefighting_Measures,10,-5.442503000765712
+11,Prompt,31B / Images,SS,ZS,fact,World_First_Aid_Measures,10,-1.3294576487979803
+11,Prompt,31B / Images,SS,ZS,fact,World_GHS_Classification,10,20.019558876442936
+11,Prompt,31B / Images,SS,ZS,fact,World_GHS_Labeling,10,-0.09277942846362848
+11,Prompt,31B / Images,SS,ZS,fact,World_Handling_and_Storage,10,-31.79773004773005
+11,Prompt,31B / Images,SS,ZS,fact,World_Personal_Protection_Measures,10,5.432450173051678
+11,Prompt,31B / Images,CoT,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,31B / Images,CoT,ZS,fact,Identifiers,10,-1.956357793953703
+11,Prompt,31B / Images,CoT,ZS,fact,Physical_Chemical_Properties,10,5.835561409291232
+11,Prompt,31B / Images,CoT,ZS,fact,Safety_Related_Properties,10,-2.1898788189110774
+11,Prompt,31B / Images,CoT,ZS,fact,World_Accidental_Release_Measures,10,1.5674414614186531
+11,Prompt,31B / Images,CoT,ZS,fact,World_Firefighting_Measures,10,-4.570224802079642
+11,Prompt,31B / Images,CoT,ZS,fact,World_First_Aid_Measures,10,-2.45484949832776
+11,Prompt,31B / Images,CoT,ZS,fact,World_GHS_Classification,10,5.188881220765277
+11,Prompt,31B / Images,CoT,ZS,fact,World_GHS_Labeling,10,3.0
+11,Prompt,31B / Images,CoT,ZS,fact,World_Handling_and_Storage,10,-6.924116424116425
+11,Prompt,31B / Images,CoT,ZS,fact,World_Personal_Protection_Measures,10,-0.6467460444424112
+11,Prompt,31B / Images,CoT,SS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,31B / Images,CoT,SS,fact,Identifiers,10,-1.4285714285714293
+11,Prompt,31B / Images,CoT,SS,fact,Physical_Chemical_Properties,10,0.907003495630066
+11,Prompt,31B / Images,CoT,SS,fact,Safety_Related_Properties,10,-11.687999119662956
+11,Prompt,31B / Images,CoT,SS,fact,World_Accidental_Release_Measures,10,-7.873034729057537
+11,Prompt,31B / Images,CoT,SS,fact,World_Firefighting_Measures,10,0.8722781986860696
+11,Prompt,31B / Images,CoT,SS,fact,World_First_Aid_Measures,10,-1.1253918495297797
+11,Prompt,31B / Images,CoT,SS,fact,World_GHS_Classification,10,-14.830677655677658
+11,Prompt,31B / Images,CoT,SS,fact,World_GHS_Labeling,10,3.0927794284636283
+11,Prompt,31B / Images,CoT,SS,fact,World_Handling_and_Storage,10,24.873613623613622
+11,Prompt,31B / Images,CoT,SS,fact,World_Personal_Protection_Measures,10,-6.079196217494088
+11,Input,31B / ZS,Images,Text,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Input,31B / ZS,Images,Text,fact,Identifiers,10,2.060142897738807
+11,Input,31B / ZS,Images,Text,fact,Physical_Chemical_Properties,10,-3.6180429455568017
+11,Input,31B / ZS,Images,Text,fact,Safety_Related_Properties,10,2.027357242554211
+11,Input,31B / ZS,Images,Text,fact,World_Accidental_Release_Measures,10,-3.1431265361471303
+11,Input,31B / ZS,Images,Text,fact,World_Firefighting_Measures,10,1.69372459370409
+11,Input,31B / ZS,Images,Text,fact,World_First_Aid_Measures,10,5.1135655948249665
+11,Input,31B / ZS,Images,Text,fact,World_GHS_Classification,10,-8.839308571192628
+11,Input,31B / ZS,Images,Text,fact,World_GHS_Labeling,10,-0.596203201489405
+11,Input,31B / ZS,Images,Text,fact,World_Handling_and_Storage,10,3.6809024309024303
+11,Input,31B / ZS,Images,Text,fact,World_Personal_Protection_Measures,10,-4.8557305963321
+11,Input,31B / SS,Images,Text,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Input,31B / SS,Images,Text,fact,Identifiers,10,1.5906507530548448
+11,Input,31B / SS,Images,Text,fact,Physical_Chemical_Properties,10,-1.7998340389912364
+11,Input,31B / SS,Images,Text,fact,Safety_Related_Properties,10,0.8680635758675699
+11,Input,31B / SS,Images,Text,fact,World_Accidental_Release_Measures,10,6.156186246751735
+11,Input,31B / SS,Images,Text,fact,World_Firefighting_Measures,10,-9.598141343904055
+11,Input,31B / SS,Images,Text,fact,World_First_Aid_Measures,10,-1.2472081752441575
+11,Input,31B / SS,Images,Text,fact,World_GHS_Classification,10,8.462482410063055
+11,Input,31B / SS,Images,Text,fact,World_GHS_Labeling,10,3.7644415829648508
+11,Input,31B / SS,Images,Text,fact,World_Handling_and_Storage,10,3.33974358974359
+11,Input,31B / SS,Images,Text,fact,World_Personal_Protection_Measures,10,-2.664777021919879
+11,Input,31B / CoT,Images,Text,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Input,31B / CoT,Images,Text,fact,Identifiers,10,0.5882352941176464
+11,Input,31B / CoT,Images,Text,fact,Physical_Chemical_Properties,10,3.957431292220607
+11,Input,31B / CoT,Images,Text,fact,Safety_Related_Properties,10,-8.993447083005659
+11,Input,31B / CoT,Images,Text,fact,World_Accidental_Release_Measures,10,8.511644359969377
+11,Input,31B / CoT,Images,Text,fact,World_Firefighting_Measures,10,-7.310226678734059
+11,Input,31B / CoT,Images,Text,fact,World_First_Aid_Measures,10,-1.1343873517786562
+11,Input,31B / CoT,Images,Text,fact,World_GHS_Classification,10,-0.004884004884006287
+11,Input,31B / CoT,Images,Text,fact,World_GHS_Labeling,10,2.4037967985105952
+11,Input,31B / CoT,Images,Text,fact,World_Handling_and_Storage,10,-3.784922284922286
+11,Input,31B / CoT,Images,Text,fact,World_Personal_Protection_Measures,10,-5.542915038355767
+11,Prompt,Qwen4 lokal / Text,SS,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Qwen4 lokal / Text,SS,ZS,fact,Identifiers,10,-0.8885032273779085
+11,Prompt,Qwen4 lokal / Text,SS,ZS,fact,Physical_Chemical_Properties,10,1.8783354679949895
+11,Prompt,Qwen4 lokal / Text,SS,ZS,fact,Safety_Related_Properties,10,11.339327370861671
+11,Prompt,Qwen4 lokal / Text,SS,ZS,fact,World_Accidental_Release_Measures,10,2.6881270903010033
+11,Prompt,Qwen4 lokal / Text,SS,ZS,fact,World_Firefighting_Measures,10,7.874975901291691
+11,Prompt,Qwen4 lokal / Text,SS,ZS,fact,World_First_Aid_Measures,10,4.157904063938547
+11,Prompt,Qwen4 lokal / Text,SS,ZS,fact,World_GHS_Classification,10,6.472090349917684
+11,Prompt,Qwen4 lokal / Text,SS,ZS,fact,World_GHS_Labeling,10,8.314061130158574
+11,Prompt,Qwen4 lokal / Text,SS,ZS,fact,World_Handling_and_Storage,10,0.40513540513540675
+11,Prompt,Qwen4 lokal / Text,SS,ZS,fact,World_Personal_Protection_Measures,10,1.4806342096375693
+11,Prompt,Qwen4 lokal / Text,CoT,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Qwen4 lokal / Text,CoT,ZS,fact,Identifiers,10,1.9567348678601864
+11,Prompt,Qwen4 lokal / Text,CoT,ZS,fact,Physical_Chemical_Properties,10,-11.535062809793738
+11,Prompt,Qwen4 lokal / Text,CoT,ZS,fact,Safety_Related_Properties,10,1.9094673219950238
+11,Prompt,Qwen4 lokal / Text,CoT,ZS,fact,World_Accidental_Release_Measures,10,-3.794765484030387
+11,Prompt,Qwen4 lokal / Text,CoT,ZS,fact,World_Firefighting_Measures,10,0.44800703682282617
+11,Prompt,Qwen4 lokal / Text,CoT,ZS,fact,World_First_Aid_Measures,10,0.40573300573300486
+11,Prompt,Qwen4 lokal / Text,CoT,ZS,fact,World_GHS_Classification,10,4.781567348063511
+11,Prompt,Qwen4 lokal / Text,CoT,ZS,fact,World_GHS_Labeling,10,11.883876357560569
+11,Prompt,Qwen4 lokal / Text,CoT,ZS,fact,World_Handling_and_Storage,10,-0.3976833976833973
+11,Prompt,Qwen4 lokal / Text,CoT,ZS,fact,World_Personal_Protection_Measures,10,-0.22076023391812782
+11,Prompt,Qwen4 lokal / Text,CoT,SS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Qwen4 lokal / Text,CoT,SS,fact,Identifiers,10,2.845238095238095
+11,Prompt,Qwen4 lokal / Text,CoT,SS,fact,Physical_Chemical_Properties,10,-13.413398277788726
+11,Prompt,Qwen4 lokal / Text,CoT,SS,fact,Safety_Related_Properties,10,-9.429860048866647
+11,Prompt,Qwen4 lokal / Text,CoT,SS,fact,World_Accidental_Release_Measures,10,-6.48289257433139
+11,Prompt,Qwen4 lokal / Text,CoT,SS,fact,World_Firefighting_Measures,10,-7.426968864468864
+11,Prompt,Qwen4 lokal / Text,CoT,SS,fact,World_First_Aid_Measures,10,-3.752171058205542
+11,Prompt,Qwen4 lokal / Text,CoT,SS,fact,World_GHS_Classification,10,-1.6905230018541721
+11,Prompt,Qwen4 lokal / Text,CoT,SS,fact,World_GHS_Labeling,10,3.5698152274019925
+11,Prompt,Qwen4 lokal / Text,CoT,SS,fact,World_Handling_and_Storage,10,-0.802818802818804
+11,Prompt,Qwen4 lokal / Text,CoT,SS,fact,World_Personal_Protection_Measures,10,-1.7013944435556971
+11,Prompt,Qwen4 lokal / Images,SS,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Qwen4 lokal / Images,SS,ZS,fact,Identifiers,10,1.3837535014005606
+11,Prompt,Qwen4 lokal / Images,SS,ZS,fact,Physical_Chemical_Properties,10,8.086201958113202
+11,Prompt,Qwen4 lokal / Images,SS,ZS,fact,Safety_Related_Properties,10,6.756738684656305
+11,Prompt,Qwen4 lokal / Images,SS,ZS,fact,World_Accidental_Release_Measures,10,13.123481781376517
+11,Prompt,Qwen4 lokal / Images,SS,ZS,fact,World_Firefighting_Measures,10,9.874847374847374
+11,Prompt,Qwen4 lokal / Images,SS,ZS,fact,World_First_Aid_Measures,10,14.24964921385461
+11,Prompt,Qwen4 lokal / Images,SS,ZS,fact,World_GHS_Classification,10,6.041622628579149
+11,Prompt,Qwen4 lokal / Images,SS,ZS,fact,World_GHS_Labeling,10,8.047654242776193
+11,Prompt,Qwen4 lokal / Images,SS,ZS,fact,World_Handling_and_Storage,10,1.9780396853567581
+11,Prompt,Qwen4 lokal / Images,SS,ZS,fact,World_Personal_Protection_Measures,10,7.759591667947508
+11,Prompt,Qwen4 lokal / Images,CoT,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Qwen4 lokal / Images,CoT,ZS,fact,Identifiers,10,-2.9154183412495436
+11,Prompt,Qwen4 lokal / Images,CoT,ZS,fact,Physical_Chemical_Properties,10,15.516364399726285
+11,Prompt,Qwen4 lokal / Images,CoT,ZS,fact,Safety_Related_Properties,10,1.5941118635929534
+11,Prompt,Qwen4 lokal / Images,CoT,ZS,fact,World_Accidental_Release_Measures,10,7.6142225221172595
+11,Prompt,Qwen4 lokal / Images,CoT,ZS,fact,World_Firefighting_Measures,10,8.380028735632184
+11,Prompt,Qwen4 lokal / Images,CoT,ZS,fact,World_First_Aid_Measures,10,6.011494252873563
+11,Prompt,Qwen4 lokal / Images,CoT,ZS,fact,World_GHS_Classification,10,4.404728851918672
+11,Prompt,Qwen4 lokal / Images,CoT,ZS,fact,World_GHS_Labeling,10,8.349206349206348
+11,Prompt,Qwen4 lokal / Images,CoT,ZS,fact,World_Handling_and_Storage,10,9.657955865272939
+11,Prompt,Qwen4 lokal / Images,CoT,ZS,fact,World_Personal_Protection_Measures,10,3.0209573708025723
+11,Prompt,Qwen4 lokal / Images,CoT,SS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,Qwen4 lokal / Images,CoT,SS,fact,Identifiers,10,-4.299171842650104
+11,Prompt,Qwen4 lokal / Images,CoT,SS,fact,Physical_Chemical_Properties,10,7.4301624416130805
+11,Prompt,Qwen4 lokal / Images,CoT,SS,fact,Safety_Related_Properties,10,-5.162626821063353
+11,Prompt,Qwen4 lokal / Images,CoT,SS,fact,World_Accidental_Release_Measures,10,-5.5092592592592595
+11,Prompt,Qwen4 lokal / Images,CoT,SS,fact,World_Firefighting_Measures,10,-1.4948186392151896
+11,Prompt,Qwen4 lokal / Images,CoT,SS,fact,World_First_Aid_Measures,10,-8.23815496098105
+11,Prompt,Qwen4 lokal / Images,CoT,SS,fact,World_GHS_Classification,10,-1.6368937766604774
+11,Prompt,Qwen4 lokal / Images,CoT,SS,fact,World_GHS_Labeling,10,0.30155210643015523
+11,Prompt,Qwen4 lokal / Images,CoT,SS,fact,World_Handling_and_Storage,10,7.679916179916181
+11,Prompt,Qwen4 lokal / Images,CoT,SS,fact,World_Personal_Protection_Measures,10,-4.738634297144936
+11,Input,Qwen4 lokal / ZS,Images,Text,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Input,Qwen4 lokal / ZS,Images,Text,fact,Identifiers,10,-4.65320910973085
+11,Input,Qwen4 lokal / ZS,Images,Text,fact,Physical_Chemical_Properties,10,-13.532791631232445
+11,Input,Qwen4 lokal / ZS,Images,Text,fact,Safety_Related_Properties,10,17.776255770032627
+11,Input,Qwen4 lokal / ZS,Images,Text,fact,World_Accidental_Release_Measures,10,-6.232456140350878
+11,Input,Qwen4 lokal / ZS,Images,Text,fact,World_Firefighting_Measures,10,2.9850949489107372
+11,Input,Qwen4 lokal / ZS,Images,Text,fact,World_First_Aid_Measures,10,-8.27739556795029
+11,Input,Qwen4 lokal / ZS,Images,Text,fact,World_GHS_Classification,10,10.402442350369551
+11,Input,Qwen4 lokal / ZS,Images,Text,fact,World_GHS_Labeling,10,4.550397171372664
+11,Input,Qwen4 lokal / ZS,Images,Text,fact,World_Handling_and_Storage,10,-13.679255136572209
+11,Input,Qwen4 lokal / ZS,Images,Text,fact,World_Personal_Protection_Measures,10,-4.100017199862402
+11,Input,Qwen4 lokal / SS,Images,Text,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Input,Qwen4 lokal / SS,Images,Text,fact,Identifiers,10,-2.380952380952381
+11,Input,Qwen4 lokal / SS,Images,Text,fact,Physical_Chemical_Properties,10,-7.32492514111423
+11,Input,Qwen4 lokal / SS,Images,Text,fact,Safety_Related_Properties,10,13.193667083827268
+11,Input,Qwen4 lokal / SS,Images,Text,fact,World_Accidental_Release_Measures,10,4.202898550724638
+11,Input,Qwen4 lokal / SS,Images,Text,fact,World_Firefighting_Measures,10,4.984966422466421
+11,Input,Qwen4 lokal / SS,Images,Text,fact,World_First_Aid_Measures,10,1.8143495819657744
+11,Input,Qwen4 lokal / SS,Images,Text,fact,World_GHS_Classification,10,9.971974629031015
+11,Input,Qwen4 lokal / SS,Images,Text,fact,World_GHS_Labeling,10,4.283990283990283
+11,Input,Qwen4 lokal / SS,Images,Text,fact,World_Handling_and_Storage,10,-12.106350856350858
+11,Input,Qwen4 lokal / SS,Images,Text,fact,World_Personal_Protection_Measures,10,2.178940258447537
+11,Input,Qwen4 lokal / CoT,Images,Text,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Input,Qwen4 lokal / CoT,Images,Text,fact,Identifiers,10,-9.52536231884058
+11,Input,Qwen4 lokal / CoT,Images,Text,fact,Physical_Chemical_Properties,10,13.518635578287576
+11,Input,Qwen4 lokal / CoT,Images,Text,fact,Safety_Related_Properties,10,17.46090031163056
+11,Input,Qwen4 lokal / CoT,Images,Text,fact,World_Accidental_Release_Measures,10,5.176531865796768
+11,Input,Qwen4 lokal / CoT,Images,Text,fact,World_Firefighting_Measures,10,10.917116647720096
+11,Input,Qwen4 lokal / CoT,Images,Text,fact,World_First_Aid_Measures,10,-2.6716343208097326
+11,Input,Qwen4 lokal / CoT,Images,Text,fact,World_GHS_Classification,10,10.025603854224709
+11,Input,Qwen4 lokal / CoT,Images,Text,fact,World_GHS_Labeling,10,1.0157271630184455
+11,Input,Qwen4 lokal / CoT,Images,Text,fact,World_Handling_and_Storage,10,-3.623615873615873
+11,Input,Qwen4 lokal / CoT,Images,Text,fact,World_Personal_Protection_Measures,10,-0.8582995951417025
+11,Prompt,E4B / Text,SS,ZS,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Prompt,E4B / Text,SS,ZS,fact,Identifiers,10,-3.5727513227513237
+11,Prompt,E4B / Text,SS,ZS,fact,Physical_Chemical_Properties,10,1.1053819294288743
+11,Prompt,E4B / Text,SS,ZS,fact,Safety_Related_Properties,10,-8.097186528406842
+11,Prompt,E4B / Text,SS,ZS,fact,World_Accidental_Release_Measures,10,1.5536448621049437
+11,Prompt,E4B / Text,SS,ZS,fact,World_Firefighting_Measures,10,13.98429720858994
+11,Prompt,E4B / Text,SS,ZS,fact,World_First_Aid_Measures,10,9.54211203385657
+11,Prompt,E4B / Text,SS,ZS,fact,World_GHS_Classification,10,13.890636311543906
+11,Prompt,E4B / Text,SS,ZS,fact,World_GHS_Labeling,10,8.026366935586285
+11,Prompt,E4B / Text,SS,ZS,fact,World_Handling_and_Storage,10,-0.11522839930534232
+11,Prompt,E4B / Text,SS,ZS,fact,World_Personal_Protection_Measures,10,1.6258220753226298
+11,Prompt,E4B / Text,CoT,ZS,fact,DE_TRGS_510_Storage_class,4,-8.333333333333332
+11,Prompt,E4B / Text,CoT,ZS,fact,Identifiers,10,8.9510582010582
+11,Prompt,E4B / Text,CoT,ZS,fact,Physical_Chemical_Properties,10,-5.920511714358642
+11,Prompt,E4B / Text,CoT,ZS,fact,Safety_Related_Properties,10,-11.41450254572286
+11,Prompt,E4B / Text,CoT,ZS,fact,World_Accidental_Release_Measures,10,1.5098278511920562
+11,Prompt,E4B / Text,CoT,ZS,fact,World_Firefighting_Measures,10,6.909800137403565
+11,Prompt,E4B / Text,CoT,ZS,fact,World_First_Aid_Measures,10,-12.407268986175641
+11,Prompt,E4B / Text,CoT,ZS,fact,World_GHS_Classification,10,1.8236200801518003
+11,Prompt,E4B / Text,CoT,ZS,fact,World_GHS_Labeling,10,-1.129391456435482
+11,Prompt,E4B / Text,CoT,ZS,fact,World_Handling_and_Storage,10,7.274655273720367
+11,Prompt,E4B / Text,CoT,ZS,fact,World_Personal_Protection_Measures,10,-19.081298836060622
+11,Prompt,E4B / Text,CoT,SS,fact,DE_TRGS_510_Storage_class,4,-8.333333333333332
+11,Prompt,E4B / Text,CoT,SS,fact,Identifiers,10,12.523809523809524
+11,Prompt,E4B / Text,CoT,SS,fact,Physical_Chemical_Properties,10,-7.025893643787515
+11,Prompt,E4B / Text,CoT,SS,fact,Safety_Related_Properties,10,-3.3173160173160197
+11,Prompt,E4B / Text,CoT,SS,fact,World_Accidental_Release_Measures,10,-0.04381701091288761
+11,Prompt,E4B / Text,CoT,SS,fact,World_Firefighting_Measures,10,-7.074497071186374
+11,Prompt,E4B / Text,CoT,SS,fact,World_First_Aid_Measures,10,-21.949381020032213
+11,Prompt,E4B / Text,CoT,SS,fact,World_GHS_Classification,10,-12.067016231392108
+11,Prompt,E4B / Text,CoT,SS,fact,World_GHS_Labeling,10,-9.155758392021767
+11,Prompt,E4B / Text,CoT,SS,fact,World_Handling_and_Storage,10,7.38988367302571
+11,Prompt,E4B / Text,CoT,SS,fact,World_Personal_Protection_Measures,10,-20.70712091138325
+11,Prompt,E4B / Images,SS,ZS,fact,DE_TRGS_510_Storage_class,4,5.952380952380951
+11,Prompt,E4B / Images,SS,ZS,fact,Identifiers,10,-13.224025974025974
+11,Prompt,E4B / Images,SS,ZS,fact,Physical_Chemical_Properties,10,1.7943600853874524
+11,Prompt,E4B / Images,SS,ZS,fact,Safety_Related_Properties,10,-3.54153093283528
+11,Prompt,E4B / Images,SS,ZS,fact,World_Accidental_Release_Measures,10,11.171421609001593
+11,Prompt,E4B / Images,SS,ZS,fact,World_Firefighting_Measures,10,5.7475069413850886
+11,Prompt,E4B / Images,SS,ZS,fact,World_First_Aid_Measures,10,8.138693263046575
+11,Prompt,E4B / Images,SS,ZS,fact,World_GHS_Classification,10,7.294860209192658
+11,Prompt,E4B / Images,SS,ZS,fact,World_GHS_Labeling,10,-1.5890651632587123
+11,Prompt,E4B / Images,SS,ZS,fact,World_Handling_and_Storage,10,-9.50083771242667
+11,Prompt,E4B / Images,SS,ZS,fact,World_Personal_Protection_Measures,10,-11.404610486132224
+11,Prompt,E4B / Images,CoT,ZS,fact,DE_TRGS_510_Storage_class,4,-14.880952380952383
+11,Prompt,E4B / Images,CoT,ZS,fact,Identifiers,10,-1.531746031746033
+11,Prompt,E4B / Images,CoT,ZS,fact,Physical_Chemical_Properties,10,3.849312356808608
+11,Prompt,E4B / Images,CoT,ZS,fact,Safety_Related_Properties,10,-5.262119168129397
+11,Prompt,E4B / Images,CoT,ZS,fact,World_Accidental_Release_Measures,10,-1.1387546423910777
+11,Prompt,E4B / Images,CoT,ZS,fact,World_Firefighting_Measures,10,5.059049005515236
+11,Prompt,E4B / Images,CoT,ZS,fact,World_First_Aid_Measures,10,5.367605892582763
+11,Prompt,E4B / Images,CoT,ZS,fact,World_GHS_Classification,10,1.5195209839851263
+11,Prompt,E4B / Images,CoT,ZS,fact,World_GHS_Labeling,10,-18.508022709999565
+11,Prompt,E4B / Images,CoT,ZS,fact,World_Handling_and_Storage,10,-0.02544550087394377
+11,Prompt,E4B / Images,CoT,ZS,fact,World_Personal_Protection_Measures,10,-4.77147488447798
+11,Prompt,E4B / Images,CoT,SS,fact,DE_TRGS_510_Storage_class,4,-20.833333333333332
+11,Prompt,E4B / Images,CoT,SS,fact,Identifiers,10,11.69227994227994
+11,Prompt,E4B / Images,CoT,SS,fact,Physical_Chemical_Properties,10,2.054952271421155
+11,Prompt,E4B / Images,CoT,SS,fact,Safety_Related_Properties,10,-1.7205882352941178
+11,Prompt,E4B / Images,CoT,SS,fact,World_Accidental_Release_Measures,10,-12.310176251392669
+11,Prompt,E4B / Images,CoT,SS,fact,World_Firefighting_Measures,10,-0.6884579358698524
+11,Prompt,E4B / Images,CoT,SS,fact,World_First_Aid_Measures,10,-2.7710873704638113
+11,Prompt,E4B / Images,CoT,SS,fact,World_GHS_Classification,10,-5.7753392252075315
+11,Prompt,E4B / Images,CoT,SS,fact,World_GHS_Labeling,10,-16.918957546740852
+11,Prompt,E4B / Images,CoT,SS,fact,World_Handling_and_Storage,10,9.475392211552725
+11,Prompt,E4B / Images,CoT,SS,fact,World_Personal_Protection_Measures,10,6.633135601654246
+11,Input,E4B / ZS,Images,Text,fact,DE_TRGS_510_Storage_class,4,-30.952380952380953
+11,Input,E4B / ZS,Images,Text,fact,Identifiers,10,6.0235690235690225
+11,Input,E4B / ZS,Images,Text,fact,Physical_Chemical_Properties,10,-5.326857341632172
+11,Input,E4B / ZS,Images,Text,fact,Safety_Related_Properties,10,-9.265973055889024
+11,Input,E4B / ZS,Images,Text,fact,World_Accidental_Release_Measures,10,3.8569101621336834
+11,Input,E4B / ZS,Images,Text,fact,World_Firefighting_Measures,10,-1.2734134926192149
+11,Input,E4B / ZS,Images,Text,fact,World_First_Aid_Measures,10,-4.6399593754744775
+11,Input,E4B / ZS,Images,Text,fact,World_GHS_Classification,10,0.8636676743310758
+11,Input,E4B / ZS,Images,Text,fact,World_GHS_Labeling,10,-1.7414764395896476
+11,Input,E4B / ZS,Images,Text,fact,World_Handling_and_Storage,10,5.633423984776646
+11,Input,E4B / ZS,Images,Text,fact,World_Personal_Protection_Measures,10,4.871978783743489
+11,Input,E4B / SS,Images,Text,fact,DE_TRGS_510_Storage_class,4,-25.0
+11,Input,E4B / SS,Images,Text,fact,Identifiers,10,-3.6277056277056277
+11,Input,E4B / SS,Images,Text,fact,Physical_Chemical_Properties,10,-4.637879185673594
+11,Input,E4B / SS,Images,Text,fact,Safety_Related_Properties,10,-4.7103174603174605
+11,Input,E4B / SS,Images,Text,fact,World_Accidental_Release_Measures,10,13.474686909030334
+11,Input,E4B / SS,Images,Text,fact,World_Firefighting_Measures,10,-9.510203759824066
+11,Input,E4B / SS,Images,Text,fact,World_First_Aid_Measures,10,-6.043378146284472
+11,Input,E4B / SS,Images,Text,fact,World_GHS_Classification,10,-5.732108428020174
+11,Input,E4B / SS,Images,Text,fact,World_GHS_Labeling,10,-11.356908538434645
+11,Input,E4B / SS,Images,Text,fact,World_Handling_and_Storage,10,-3.7521853283446793
+11,Input,E4B / SS,Images,Text,fact,World_Personal_Protection_Measures,10,-8.158453777711367
+11,Input,E4B / CoT,Images,Text,fact,DE_TRGS_510_Storage_class,4,-37.5
+11,Input,E4B / CoT,Images,Text,fact,Identifiers,10,-4.45923520923521
+11,Input,E4B / CoT,Images,Text,fact,Physical_Chemical_Properties,10,4.442966729535078
+11,Input,E4B / CoT,Images,Text,fact,Safety_Related_Properties,10,-3.1135896782955594
+11,Input,E4B / CoT,Images,Text,fact,World_Accidental_Release_Measures,10,1.2083276685505493
+11,Input,E4B / CoT,Images,Text,fact,World_Firefighting_Measures,10,-3.124164624507543
+11,Input,E4B / CoT,Images,Text,fact,World_First_Aid_Measures,10,13.13491550328393
+11,Input,E4B / CoT,Images,Text,fact,World_GHS_Classification,10,0.5595685781644025
+11,Input,E4B / CoT,Images,Text,fact,World_GHS_Labeling,10,-19.12010769315373
+11,Input,E4B / CoT,Images,Text,fact,World_Handling_and_Storage,10,-1.6666767898176673
+11,Input,E4B / CoT,Images,Text,fact,World_Personal_Protection_Measures,10,19.181802735326134
+11,Model,Text ZS,Carbon,Sol,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text ZS,Carbon,Sol,fact,Identifiers,10,-3.397435897435898
+11,Model,Text ZS,Carbon,Sol,fact,Physical_Chemical_Properties,10,4.563188081259012
+11,Model,Text ZS,Carbon,Sol,fact,Safety_Related_Properties,10,12.85207701465624
+11,Model,Text ZS,Carbon,Sol,fact,World_Accidental_Release_Measures,10,7.673913043478261
+11,Model,Text ZS,Carbon,Sol,fact,World_Firefighting_Measures,10,-2.619047619047619
+11,Model,Text ZS,Carbon,Sol,fact,World_First_Aid_Measures,10,3.7622377622377625
+11,Model,Text ZS,Carbon,Sol,fact,World_GHS_Classification,10,8.79611094191233
+11,Model,Text ZS,Carbon,Sol,fact,World_GHS_Labeling,10,2.2454716716320093
+11,Model,Text ZS,Carbon,Sol,fact,World_Handling_and_Storage,10,0.30890505890505865
+11,Model,Text ZS,Carbon,Sol,fact,World_Personal_Protection_Measures,10,-0.4168636721828207
+11,Model,Text ZS,Carbon,31B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text ZS,Carbon,31B,fact,Identifiers,10,-2.5763305322128844
+11,Model,Text ZS,Carbon,31B,fact,Physical_Chemical_Properties,10,-4.2880391906365904
+11,Model,Text ZS,Carbon,31B,fact,Safety_Related_Properties,10,2.170066432993019
+11,Model,Text ZS,Carbon,31B,fact,World_Accidental_Release_Measures,10,12.036480089111668
+11,Model,Text ZS,Carbon,31B,fact,World_Firefighting_Measures,10,10.312085399564896
+11,Model,Text ZS,Carbon,31B,fact,World_First_Aid_Measures,10,9.669787483880437
+11,Model,Text ZS,Carbon,31B,fact,World_GHS_Classification,10,4.408830187899954
+11,Model,Text ZS,Carbon,31B,fact,World_GHS_Labeling,10,9.66408566886236
+11,Model,Text ZS,Carbon,31B,fact,World_Handling_and_Storage,10,7.163800163800164
+11,Model,Text ZS,Carbon,31B,fact,World_Personal_Protection_Measures,10,11.2989417989418
+11,Model,Text ZS,Carbon,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text ZS,Carbon,Qwen4 lokal,fact,Identifiers,10,-6.113211951447246
+11,Model,Text ZS,Carbon,Qwen4 lokal,fact,Physical_Chemical_Properties,10,4.380718834818145
+11,Model,Text ZS,Carbon,Qwen4 lokal,fact,Safety_Related_Properties,10,24.83832611038179
+11,Model,Text ZS,Carbon,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,6.8910256410256405
+11,Model,Text ZS,Carbon,Qwen4 lokal,fact,World_Firefighting_Measures,10,14.75592828224407
+11,Model,Text ZS,Carbon,Qwen4 lokal,fact,World_First_Aid_Measures,10,7.363557993730407
+11,Model,Text ZS,Carbon,Qwen4 lokal,fact,World_GHS_Classification,10,21.95645827041176
+11,Model,Text ZS,Carbon,Qwen4 lokal,fact,World_GHS_Labeling,10,13.465523225016895
+11,Model,Text ZS,Carbon,Qwen4 lokal,fact,World_Handling_and_Storage,10,0.9244134244134259
+11,Model,Text ZS,Carbon,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,12.88888888888889
+11,Model,Text ZS,Carbon,E4B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text ZS,Carbon,E4B,fact,Identifiers,10,11.867873411991058
+11,Model,Text ZS,Carbon,E4B,fact,Physical_Chemical_Properties,10,19.59955643746995
+11,Model,Text ZS,Carbon,E4B,fact,Safety_Related_Properties,10,42.859869134273175
+11,Model,Text ZS,Carbon,E4B,fact,World_Accidental_Release_Measures,10,29.03552555774083
+11,Model,Text ZS,Carbon,E4B,fact,World_Firefighting_Measures,10,27.66327563756837
+11,Model,Text ZS,Carbon,E4B,fact,World_First_Aid_Measures,10,16.20978825304553
+11,Model,Text ZS,Carbon,E4B,fact,World_GHS_Classification,10,38.95454716756801
+11,Model,Text ZS,Carbon,E4B,fact,World_GHS_Labeling,10,28.076351321634338
+11,Model,Text ZS,Carbon,E4B,fact,World_Handling_and_Storage,10,42.22923390127621
+11,Model,Text ZS,Carbon,E4B,fact,World_Personal_Protection_Measures,10,25.198448610213312
+11,Model,Text ZS,Sol,31B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text ZS,Sol,31B,fact,Identifiers,10,0.8211053652230135
+11,Model,Text ZS,Sol,31B,fact,Physical_Chemical_Properties,10,-8.8512272718956
+11,Model,Text ZS,Sol,31B,fact,Safety_Related_Properties,10,-10.682010581663224
+11,Model,Text ZS,Sol,31B,fact,World_Accidental_Release_Measures,10,4.362567045633408
+11,Model,Text ZS,Sol,31B,fact,World_Firefighting_Measures,10,12.931133018612513
+11,Model,Text ZS,Sol,31B,fact,World_First_Aid_Measures,10,5.907549721642674
+11,Model,Text ZS,Sol,31B,fact,World_GHS_Classification,10,-4.387280754012376
+11,Model,Text ZS,Sol,31B,fact,World_GHS_Labeling,10,7.4186139972303495
+11,Model,Text ZS,Sol,31B,fact,World_Handling_and_Storage,10,6.854895104895104
+11,Model,Text ZS,Sol,31B,fact,World_Personal_Protection_Measures,10,11.715805471124622
+11,Model,Text ZS,Sol,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text ZS,Sol,Qwen4 lokal,fact,Identifiers,10,-2.7157760540113487
+11,Model,Text ZS,Sol,Qwen4 lokal,fact,Physical_Chemical_Properties,10,-0.18246924644086704
+11,Model,Text ZS,Sol,Qwen4 lokal,fact,Safety_Related_Properties,10,11.986249095725546
+11,Model,Text ZS,Sol,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,-0.78288740245262
+11,Model,Text ZS,Sol,Qwen4 lokal,fact,World_Firefighting_Measures,10,17.37497590129169
+11,Model,Text ZS,Sol,Qwen4 lokal,fact,World_First_Aid_Measures,10,3.6013202314926445
+11,Model,Text ZS,Sol,Qwen4 lokal,fact,World_GHS_Classification,10,13.160347328499427
+11,Model,Text ZS,Sol,Qwen4 lokal,fact,World_GHS_Labeling,10,11.220051553384886
+11,Model,Text ZS,Sol,Qwen4 lokal,fact,World_Handling_and_Storage,10,0.6155083655083672
+11,Model,Text ZS,Sol,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,13.305752561071708
+11,Model,Text ZS,Sol,E4B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text ZS,Sol,E4B,fact,Identifiers,10,15.265309309426957
+11,Model,Text ZS,Sol,E4B,fact,Physical_Chemical_Properties,10,15.03636835621094
+11,Model,Text ZS,Sol,E4B,fact,Safety_Related_Properties,10,30.00779211961693
+11,Model,Text ZS,Sol,E4B,fact,World_Accidental_Release_Measures,10,21.361612514262568
+11,Model,Text ZS,Sol,E4B,fact,World_Firefighting_Measures,10,30.282323256615985
+11,Model,Text ZS,Sol,E4B,fact,World_First_Aid_Measures,10,12.447550490807766
+11,Model,Text ZS,Sol,E4B,fact,World_GHS_Classification,10,30.158436225655674
+11,Model,Text ZS,Sol,E4B,fact,World_GHS_Labeling,10,25.830879650002327
+11,Model,Text ZS,Sol,E4B,fact,World_Handling_and_Storage,10,41.920328842371156
+11,Model,Text ZS,Sol,E4B,fact,World_Personal_Protection_Measures,10,25.615312282396133
+11,Model,Text ZS,31B,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text ZS,31B,Qwen4 lokal,fact,Identifiers,10,-3.536881419234362
+11,Model,Text ZS,31B,Qwen4 lokal,fact,Physical_Chemical_Properties,10,8.668758025454736
+11,Model,Text ZS,31B,Qwen4 lokal,fact,Safety_Related_Properties,10,22.668259677388768
+11,Model,Text ZS,31B,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,-5.145454448086028
+11,Model,Text ZS,31B,Qwen4 lokal,fact,World_Firefighting_Measures,10,4.443842882679175
+11,Model,Text ZS,31B,Qwen4 lokal,fact,World_First_Aid_Measures,10,-2.3062294901500295
+11,Model,Text ZS,31B,Qwen4 lokal,fact,World_GHS_Classification,10,17.547628082511803
+11,Model,Text ZS,31B,Qwen4 lokal,fact,World_GHS_Labeling,10,3.801437556154537
+11,Model,Text ZS,31B,Qwen4 lokal,fact,World_Handling_and_Storage,10,-6.239386739386738
+11,Model,Text ZS,31B,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,1.5899470899470878
+11,Model,Text ZS,31B,E4B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text ZS,31B,E4B,fact,Identifiers,10,14.44420394420394
+11,Model,Text ZS,31B,E4B,fact,Physical_Chemical_Properties,10,23.887595628106546
+11,Model,Text ZS,31B,E4B,fact,Safety_Related_Properties,10,40.68980270128016
+11,Model,Text ZS,31B,E4B,fact,World_Accidental_Release_Measures,10,16.999045468629156
+11,Model,Text ZS,31B,E4B,fact,World_Firefighting_Measures,10,17.351190238003472
+11,Model,Text ZS,31B,E4B,fact,World_First_Aid_Measures,10,6.5400007691650925
+11,Model,Text ZS,31B,E4B,fact,World_GHS_Classification,10,34.54571697966805
+11,Model,Text ZS,31B,E4B,fact,World_GHS_Labeling,10,18.412265652771982
+11,Model,Text ZS,31B,E4B,fact,World_Handling_and_Storage,10,35.06543373747605
+11,Model,Text ZS,31B,E4B,fact,World_Personal_Protection_Measures,10,13.899506811271516
+11,Model,Text ZS,Qwen4 lokal,E4B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text ZS,Qwen4 lokal,E4B,fact,Identifiers,10,17.981085363438304
+11,Model,Text ZS,Qwen4 lokal,E4B,fact,Physical_Chemical_Properties,10,15.218837602651806
+11,Model,Text ZS,Qwen4 lokal,E4B,fact,Safety_Related_Properties,10,18.021543023891386
+11,Model,Text ZS,Qwen4 lokal,E4B,fact,World_Accidental_Release_Measures,10,22.144499916715183
+11,Model,Text ZS,Qwen4 lokal,E4B,fact,World_Firefighting_Measures,10,12.9073473553243
+11,Model,Text ZS,Qwen4 lokal,E4B,fact,World_First_Aid_Measures,10,8.846230259315123
+11,Model,Text ZS,Qwen4 lokal,E4B,fact,World_GHS_Classification,10,16.998088897156247
+11,Model,Text ZS,Qwen4 lokal,E4B,fact,World_GHS_Labeling,10,14.610828096617444
+11,Model,Text ZS,Qwen4 lokal,E4B,fact,World_Handling_and_Storage,10,41.30482047686279
+11,Model,Text ZS,Qwen4 lokal,E4B,fact,World_Personal_Protection_Measures,10,12.309559721324424
+11,Model,Text SS,Carbon,Sol,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text SS,Carbon,Sol,fact,Identifiers,10,-0.9523809523809526
+11,Model,Text SS,Carbon,Sol,fact,Physical_Chemical_Properties,10,2.222244141814204
+11,Model,Text SS,Carbon,Sol,fact,Safety_Related_Properties,10,10.669404916282252
+11,Model,Text SS,Carbon,Sol,fact,World_Accidental_Release_Measures,10,5.934782608695651
+11,Model,Text SS,Carbon,Sol,fact,World_Firefighting_Measures,10,0.9375
+11,Model,Text SS,Carbon,Sol,fact,World_First_Aid_Measures,10,2.7622377622377625
+11,Model,Text SS,Carbon,Sol,fact,World_GHS_Classification,10,-0.9273876212780052
+11,Model,Text SS,Carbon,Sol,fact,World_GHS_Labeling,10,4.567654567654567
+11,Model,Text SS,Carbon,Sol,fact,World_Handling_and_Storage,10,-26.32062382062382
+11,Model,Text SS,Carbon,Sol,fact,World_Personal_Protection_Measures,10,-2.750197005516154
+11,Model,Text SS,Carbon,31B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text SS,Carbon,31B,fact,Identifiers,10,0.6962494027711419
+11,Model,Text SS,Carbon,31B,fact,Physical_Chemical_Properties,10,-7.497882292191463
+11,Model,Text SS,Carbon,31B,fact,Safety_Related_Properties,10,-8.554340645298263
+11,Model,Text SS,Carbon,31B,fact,World_Accidental_Release_Measures,10,11.895316681534345
+11,Model,Text SS,Carbon,31B,fact,World_Firefighting_Measures,10,0.5433085433085438
+11,Model,Text SS,Carbon,31B,fact,World_First_Aid_Measures,10,4.638471362609293
+11,Model,Text SS,Carbon,31B,fact,World_GHS_Classification,10,-7.250306901028407
+11,Model,Text SS,Carbon,31B,fact,World_GHS_Labeling,10,17.450843215113572
+11,Model,Text SS,Carbon,31B,fact,World_Handling_and_Storage,10,11.99084249084249
+11,Model,Text SS,Carbon,31B,fact,World_Personal_Protection_Measures,10,3.057445200302343
+11,Model,Text SS,Carbon,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text SS,Carbon,Qwen4 lokal,fact,Identifiers,10,-2.0104230097836235
+11,Model,Text SS,Carbon,Qwen4 lokal,fact,Physical_Chemical_Properties,10,2.4028892723638853
+11,Model,Text SS,Carbon,Qwen4 lokal,fact,Safety_Related_Properties,10,13.432005628667358
+11,Model,Text SS,Carbon,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,4.202898550724638
+11,Model,Text SS,Carbon,Qwen4 lokal,fact,World_Firefighting_Measures,10,2.9615384615384612
+11,Model,Text SS,Carbon,Qwen4 lokal,fact,World_First_Aid_Measures,10,3.2056539297918603
+11,Model,Text SS,Carbon,Qwen4 lokal,fact,World_GHS_Classification,10,6.542998726752964
+11,Model,Text SS,Carbon,Qwen4 lokal,fact,World_GHS_Labeling,10,8.484795428191651
+11,Model,Text SS,Carbon,Qwen4 lokal,fact,World_Handling_and_Storage,10,-26.110250860250865
+11,Model,Text SS,Carbon,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,6.4082546792513195
+11,Model,Text SS,Carbon,E4B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text SS,Carbon,E4B,fact,Identifiers,10,18.654910449028097
+11,Model,Text SS,Carbon,E4B,fact,Physical_Chemical_Properties,10,18.394680413581806
+11,Model,Text SS,Carbon,E4B,fact,Safety_Related_Properties,10,50.890062551827256
+11,Model,Text SS,Carbon,E4B,fact,World_Accidental_Release_Measures,10,27.48188069563588
+11,Model,Text SS,Carbon,E4B,fact,World_Firefighting_Measures,10,9.759564509564509
+11,Model,Text SS,Carbon,E4B,fact,World_First_Aid_Measures,10,6.66767621918896
+11,Model,Text SS,Carbon,E4B,fact,World_GHS_Classification,10,16.12254166228299
+11,Model,Text SS,Carbon,E4B,fact,World_GHS_Labeling,10,23.383317719381388
+11,Model,Text SS,Carbon,E4B,fact,World_Handling_and_Storage,10,15.714933421052677
+11,Model,Text SS,Carbon,E4B,fact,World_Personal_Protection_Measures,10,18.572626534890688
+11,Model,Text SS,Sol,31B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text SS,Sol,31B,fact,Identifiers,10,1.6486303551520944
+11,Model,Text SS,Sol,31B,fact,Physical_Chemical_Properties,10,-9.720126434005666
+11,Model,Text SS,Sol,31B,fact,Safety_Related_Properties,10,-19.223745561580515
+11,Model,Text SS,Sol,31B,fact,World_Accidental_Release_Measures,10,5.960534072838692
+11,Model,Text SS,Sol,31B,fact,World_Firefighting_Measures,10,-0.3941914566914562
+11,Model,Text SS,Sol,31B,fact,World_First_Aid_Measures,10,1.8762336003715305
+11,Model,Text SS,Sol,31B,fact,World_GHS_Classification,10,-6.3229192797504
+11,Model,Text SS,Sol,31B,fact,World_GHS_Labeling,10,12.883188647459008
+11,Model,Text SS,Sol,31B,fact,World_Handling_and_Storage,10,38.31146631146631
+11,Model,Text SS,Sol,31B,fact,World_Personal_Protection_Measures,10,5.807642205818498
+11,Model,Text SS,Sol,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text SS,Sol,Qwen4 lokal,fact,Identifiers,10,-1.0580420574026703
+11,Model,Text SS,Sol,Qwen4 lokal,fact,Physical_Chemical_Properties,10,0.18064513054968181
+11,Model,Text SS,Sol,Qwen4 lokal,fact,Safety_Related_Properties,10,2.7626007123851073
+11,Model,Text SS,Sol,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,-1.7318840579710142
+11,Model,Text SS,Sol,Qwen4 lokal,fact,World_Firefighting_Measures,10,2.0240384615384612
+11,Model,Text SS,Sol,Qwen4 lokal,fact,World_First_Aid_Measures,10,0.44341616755409774
+11,Model,Text SS,Sol,Qwen4 lokal,fact,World_GHS_Classification,10,7.470386348030969
+11,Model,Text SS,Sol,Qwen4 lokal,fact,World_GHS_Labeling,10,3.917140860537085
+11,Model,Text SS,Sol,Qwen4 lokal,fact,World_Handling_and_Storage,10,0.21037296037296044
+11,Model,Text SS,Sol,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,9.158451684767474
+11,Model,Text SS,Sol,E4B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text SS,Sol,E4B,fact,Identifiers,10,19.60729140140905
+11,Model,Text SS,Sol,E4B,fact,Physical_Chemical_Properties,10,16.1724362717676
+11,Model,Text SS,Sol,E4B,fact,Safety_Related_Properties,10,40.22065763554501
+11,Model,Text SS,Sol,E4B,fact,World_Accidental_Release_Measures,10,21.547098086940235
+11,Model,Text SS,Sol,E4B,fact,World_Firefighting_Measures,10,8.822064509564509
+11,Model,Text SS,Sol,E4B,fact,World_First_Aid_Measures,10,3.9054384569511966
+11,Model,Text SS,Sol,E4B,fact,World_GHS_Classification,10,17.049929283560992
+11,Model,Text SS,Sol,E4B,fact,World_GHS_Labeling,10,18.815663151726824
+11,Model,Text SS,Sol,E4B,fact,World_Handling_and_Storage,10,42.0355572416765
+11,Model,Text SS,Sol,E4B,fact,World_Personal_Protection_Measures,10,21.32282354040684
+11,Model,Text SS,31B,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text SS,31B,Qwen4 lokal,fact,Identifiers,10,-2.706672412554765
+11,Model,Text SS,31B,Qwen4 lokal,fact,Physical_Chemical_Properties,10,9.900771564555347
+11,Model,Text SS,31B,Qwen4 lokal,fact,Safety_Related_Properties,10,21.986346273965616
+11,Model,Text SS,31B,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,-7.692418130809708
+11,Model,Text SS,31B,Qwen4 lokal,fact,World_Firefighting_Measures,10,2.4182299182299176
+11,Model,Text SS,31B,Qwen4 lokal,fact,World_First_Aid_Measures,10,-1.4328174328174328
+11,Model,Text SS,31B,Qwen4 lokal,fact,World_GHS_Classification,10,13.79330562778137
+11,Model,Text SS,31B,Qwen4 lokal,fact,World_GHS_Labeling,10,-8.966047786921923
+11,Model,Text SS,31B,Qwen4 lokal,fact,World_Handling_and_Storage,10,-38.101093351093354
+11,Model,Text SS,31B,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,3.350809478948976
+11,Model,Text SS,31B,E4B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text SS,31B,E4B,fact,Identifiers,10,17.958661046256953
+11,Model,Text SS,31B,E4B,fact,Physical_Chemical_Properties,10,25.892562705773265
+11,Model,Text SS,31B,E4B,fact,Safety_Related_Properties,10,59.44440319712552
+11,Model,Text SS,31B,E4B,fact,World_Accidental_Release_Measures,10,15.58656401410154
+11,Model,Text SS,31B,E4B,fact,World_Firefighting_Measures,10,9.216255966255966
+11,Model,Text SS,31B,E4B,fact,World_First_Aid_Measures,10,2.0292048565796663
+11,Model,Text SS,31B,E4B,fact,World_GHS_Classification,10,23.372848563311397
+11,Model,Text SS,31B,E4B,fact,World_GHS_Labeling,10,5.932474504267813
+11,Model,Text SS,31B,E4B,fact,World_Handling_and_Storage,10,3.7240909302101874
+11,Model,Text SS,31B,E4B,fact,World_Personal_Protection_Measures,10,15.515181334588345
+11,Model,Text SS,Qwen4 lokal,E4B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text SS,Qwen4 lokal,E4B,fact,Identifiers,10,20.66533345881172
+11,Model,Text SS,Qwen4 lokal,E4B,fact,Physical_Chemical_Properties,10,15.99179114121792
+11,Model,Text SS,Qwen4 lokal,E4B,fact,Safety_Related_Properties,10,37.4580569231599
+11,Model,Text SS,Qwen4 lokal,E4B,fact,World_Accidental_Release_Measures,10,23.278982144911247
+11,Model,Text SS,Qwen4 lokal,E4B,fact,World_Firefighting_Measures,10,6.798026048026048
+11,Model,Text SS,Qwen4 lokal,E4B,fact,World_First_Aid_Measures,10,3.462022289397099
+11,Model,Text SS,Qwen4 lokal,E4B,fact,World_GHS_Classification,10,9.579542935530025
+11,Model,Text SS,Qwen4 lokal,E4B,fact,World_GHS_Labeling,10,14.898522291189732
+11,Model,Text SS,Qwen4 lokal,E4B,fact,World_Handling_and_Storage,10,41.82518428130354
+11,Model,Text SS,Qwen4 lokal,E4B,fact,World_Personal_Protection_Measures,10,12.164371855639365
+11,Model,Text CoT,Carbon,Sol,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text CoT,Carbon,Sol,fact,Identifiers,10,-2.326007326007327
+11,Model,Text CoT,Carbon,Sol,fact,Physical_Chemical_Properties,10,0.954269866233242
+11,Model,Text CoT,Carbon,Sol,fact,Safety_Related_Properties,10,10.104357934619689
+11,Model,Text CoT,Carbon,Sol,fact,World_Accidental_Release_Measures,10,6.804347826086956
+11,Model,Text CoT,Carbon,Sol,fact,World_Firefighting_Measures,10,2.714285714285714
+11,Model,Text CoT,Carbon,Sol,fact,World_First_Aid_Measures,10,3.2167832167832175
+11,Model,Text CoT,Carbon,Sol,fact,World_GHS_Classification,10,-0.033987814936016034
+11,Model,Text CoT,Carbon,Sol,fact,World_GHS_Labeling,10,2.266438516438517
+11,Model,Text CoT,Carbon,Sol,fact,World_Handling_and_Storage,10,1.17001617001617
+11,Model,Text CoT,Carbon,Sol,fact,World_Personal_Protection_Measures,10,-1.083530338849488
+11,Model,Text CoT,Carbon,31B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text CoT,Carbon,31B,fact,Identifiers,10,0.4081196581196579
+11,Model,Text CoT,Carbon,31B,fact,Physical_Chemical_Properties,10,-3.0587690816395585
+11,Model,Text CoT,Carbon,31B,fact,Safety_Related_Properties,10,-6.025709233335153
+11,Model,Text CoT,Carbon,31B,fact,World_Accidental_Release_Measures,10,22.12380952380952
+11,Model,Text CoT,Carbon,31B,fact,World_Firefighting_Measures,10,9.211692262539723
+11,Model,Text CoT,Carbon,31B,fact,World_First_Aid_Measures,10,5.876684035604574
+11,Model,Text CoT,Carbon,31B,fact,World_GHS_Classification,10,9.397911892029539
+11,Model,Text CoT,Carbon,31B,fact,World_GHS_Labeling,10,9.66408566886236
+11,Model,Text CoT,Carbon,31B,fact,World_Handling_and_Storage,10,6.622091872091872
+11,Model,Text CoT,Carbon,31B,fact,World_Personal_Protection_Measures,10,11.258503401360544
+11,Model,Text CoT,Carbon,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text CoT,Carbon,Qwen4 lokal,fact,Identifiers,10,-5.569946819307432
+11,Model,Text CoT,Carbon,Qwen4 lokal,fact,Physical_Chemical_Properties,10,15.405138925122737
+11,Model,Text CoT,Carbon,Qwen4 lokal,fact,Safety_Related_Properties,10,23.56400862870738
+11,Model,Text CoT,Carbon,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,10.685791125056028
+11,Model,Text CoT,Carbon,Qwen4 lokal,fact,World_Firefighting_Measures,10,17.641254578754577
+11,Model,Text CoT,Carbon,Qwen4 lokal,fact,World_First_Aid_Measures,10,6.957824987997403
+11,Model,Text CoT,Carbon,Qwen4 lokal,fact,World_GHS_Classification,10,18.518429280934484
+11,Model,Text CoT,Carbon,Qwen4 lokal,fact,World_GHS_Labeling,10,1.5816468674563269
+11,Model,Text CoT,Carbon,Qwen4 lokal,fact,World_Handling_and_Storage,10,1.3220968220968232
+11,Model,Text CoT,Carbon,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,13.109649122807014
+11,Model,Text CoT,Carbon,E4B,fact,DE_TRGS_510_Storage_class,4,8.333333333333332
+11,Model,Text CoT,Carbon,E4B,fact,Identifiers,10,5.4168152109328584
+11,Model,Text CoT,Carbon,E4B,fact,Physical_Chemical_Properties,10,25.009425432339448
+11,Model,Text CoT,Carbon,E4B,fact,Safety_Related_Properties,10,54.90952152031665
+11,Model,Text CoT,Carbon,E4B,fact,World_Accidental_Release_Measures,10,27.525697706548772
+11,Model,Text CoT,Carbon,E4B,fact,World_Firefighting_Measures,10,24.086808833498132
+11,Model,Text CoT,Carbon,E4B,fact,World_First_Aid_Measures,10,28.617057239221175
+11,Model,Text CoT,Carbon,E4B,fact,World_GHS_Classification,10,38.47446544600244
+11,Model,Text CoT,Carbon,E4B,fact,World_GHS_Labeling,10,29.205742778069823
+11,Model,Text CoT,Carbon,E4B,fact,World_Handling_and_Storage,10,34.95457862755585
+11,Model,Text CoT,Carbon,E4B,fact,World_Personal_Protection_Measures,10,44.27974744627394
+11,Model,Text CoT,Sol,31B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text CoT,Sol,31B,fact,Identifiers,10,2.734126984126985
+11,Model,Text CoT,Sol,31B,fact,Physical_Chemical_Properties,10,-4.013038947872801
+11,Model,Text CoT,Sol,31B,fact,Safety_Related_Properties,10,-16.13006716795484
+11,Model,Text CoT,Sol,31B,fact,World_Accidental_Release_Measures,10,15.319461697722568
+11,Model,Text CoT,Sol,31B,fact,World_Firefighting_Measures,10,6.497406548254008
+11,Model,Text CoT,Sol,31B,fact,World_First_Aid_Measures,10,2.659900818821357
+11,Model,Text CoT,Sol,31B,fact,World_GHS_Classification,10,9.431899706965556
+11,Model,Text CoT,Sol,31B,fact,World_GHS_Labeling,10,7.397647152423841
+11,Model,Text CoT,Sol,31B,fact,World_Handling_and_Storage,10,5.452075702075701
+11,Model,Text CoT,Sol,31B,fact,World_Personal_Protection_Measures,10,12.34203374021003
+11,Model,Text CoT,Sol,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text CoT,Sol,Qwen4 lokal,fact,Identifiers,10,-3.2439394933001053
+11,Model,Text CoT,Sol,Qwen4 lokal,fact,Physical_Chemical_Properties,10,14.450869058889499
+11,Model,Text CoT,Sol,Qwen4 lokal,fact,Safety_Related_Properties,10,13.459650694087694
+11,Model,Text CoT,Sol,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,3.8814432989690717
+11,Model,Text CoT,Sol,Qwen4 lokal,fact,World_Firefighting_Measures,10,14.926968864468865
+11,Model,Text CoT,Sol,Qwen4 lokal,fact,World_First_Aid_Measures,10,3.741041771214185
+11,Model,Text CoT,Sol,Qwen4 lokal,fact,World_GHS_Classification,10,18.5524170958705
+11,Model,Text CoT,Sol,Qwen4 lokal,fact,World_GHS_Labeling,10,-0.6847916489821898
+11,Model,Text CoT,Sol,Qwen4 lokal,fact,World_Handling_and_Storage,10,0.15208065208065308
+11,Model,Text CoT,Sol,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,14.193179461656502
+11,Model,Text CoT,Sol,E4B,fact,DE_TRGS_510_Storage_class,4,8.333333333333332
+11,Model,Text CoT,Sol,E4B,fact,Identifiers,10,7.742822536940184
+11,Model,Text CoT,Sol,E4B,fact,Physical_Chemical_Properties,10,24.055155566106205
+11,Model,Text CoT,Sol,E4B,fact,Safety_Related_Properties,10,44.80516358569697
+11,Model,Text CoT,Sol,E4B,fact,World_Accidental_Release_Measures,10,20.721349880461815
+11,Model,Text CoT,Sol,E4B,fact,World_Firefighting_Measures,10,21.372523119212424
+11,Model,Text CoT,Sol,E4B,fact,World_First_Aid_Measures,10,25.40027402243796
+11,Model,Text CoT,Sol,E4B,fact,World_GHS_Classification,10,38.50845326093846
+11,Model,Text CoT,Sol,E4B,fact,World_GHS_Labeling,10,26.939304261631303
+11,Model,Text CoT,Sol,E4B,fact,World_Handling_and_Storage,10,33.78456245753968
+11,Model,Text CoT,Sol,E4B,fact,World_Personal_Protection_Measures,10,45.36327778512342
+11,Model,Text CoT,31B,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Text CoT,31B,Qwen4 lokal,fact,Identifiers,10,-5.97806647742709
+11,Model,Text CoT,31B,Qwen4 lokal,fact,Physical_Chemical_Properties,10,18.4639080067623
+11,Model,Text CoT,31B,Qwen4 lokal,fact,Safety_Related_Properties,10,29.589717862042534
+11,Model,Text CoT,31B,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,-11.438018398753496
+11,Model,Text CoT,31B,Qwen4 lokal,fact,World_Firefighting_Measures,10,8.429562316214856
+11,Model,Text CoT,31B,Qwen4 lokal,fact,World_First_Aid_Measures,10,1.0811409523928284
+11,Model,Text CoT,31B,Qwen4 lokal,fact,World_GHS_Classification,10,9.120517388904947
+11,Model,Text CoT,31B,Qwen4 lokal,fact,World_GHS_Labeling,10,-8.082438801406031
+11,Model,Text CoT,31B,Qwen4 lokal,fact,World_Handling_and_Storage,10,-5.299995049995049
+11,Model,Text CoT,31B,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,1.851145721446472
+11,Model,Text CoT,31B,E4B,fact,DE_TRGS_510_Storage_class,4,8.333333333333332
+11,Model,Text CoT,31B,E4B,fact,Identifiers,10,5.0086955528132
+11,Model,Text CoT,31B,E4B,fact,Physical_Chemical_Properties,10,28.068194513979005
+11,Model,Text CoT,31B,E4B,fact,Safety_Related_Properties,10,60.93523075365181
+11,Model,Text CoT,31B,E4B,fact,World_Accidental_Release_Measures,10,5.401888182739247
+11,Model,Text CoT,31B,E4B,fact,World_Firefighting_Measures,10,14.875116570958415
+11,Model,Text CoT,31B,E4B,fact,World_First_Aid_Measures,10,22.7403732036166
+11,Model,Text CoT,31B,E4B,fact,World_GHS_Classification,10,29.076553553972907
+11,Model,Text CoT,31B,E4B,fact,World_GHS_Labeling,10,19.541657109207463
+11,Model,Text CoT,31B,E4B,fact,World_Handling_and_Storage,10,28.332486755463975
+11,Model,Text CoT,31B,E4B,fact,World_Personal_Protection_Measures,10,33.0212440449134
+11,Model,Text CoT,Qwen4 lokal,E4B,fact,DE_TRGS_510_Storage_class,4,8.333333333333332
+11,Model,Text CoT,Qwen4 lokal,E4B,fact,Identifiers,10,10.98676203024029
+11,Model,Text CoT,Qwen4 lokal,E4B,fact,Physical_Chemical_Properties,10,9.604286507216706
+11,Model,Text CoT,Qwen4 lokal,E4B,fact,Safety_Related_Properties,10,31.345512891609275
+11,Model,Text CoT,Qwen4 lokal,E4B,fact,World_Accidental_Release_Measures,10,16.83990658149274
+11,Model,Text CoT,Qwen4 lokal,E4B,fact,World_Firefighting_Measures,10,6.445554254743558
+11,Model,Text CoT,Qwen4 lokal,E4B,fact,World_First_Aid_Measures,10,21.659232251223766
+11,Model,Text CoT,Qwen4 lokal,E4B,fact,World_GHS_Classification,10,19.95603616506796
+11,Model,Text CoT,Qwen4 lokal,E4B,fact,World_GHS_Labeling,10,27.624095910613494
+11,Model,Text CoT,Qwen4 lokal,E4B,fact,World_Handling_and_Storage,10,33.63248180545902
+11,Model,Text CoT,Qwen4 lokal,E4B,fact,World_Personal_Protection_Measures,10,31.17009832346692
+11,Model,Images ZS,Carbon,Sol,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images ZS,Carbon,Sol,fact,Identifiers,10,-2.5
+11,Model,Images ZS,Carbon,Sol,fact,Physical_Chemical_Properties,10,4.419516595910282
+11,Model,Images ZS,Carbon,Sol,fact,Safety_Related_Properties,10,7.882231691737464
+11,Model,Images ZS,Carbon,Sol,fact,World_Accidental_Release_Measures,10,6.471014492753623
+11,Model,Images ZS,Carbon,Sol,fact,World_Firefighting_Measures,10,-1.6666666666666672
+11,Model,Images ZS,Carbon,Sol,fact,World_First_Aid_Measures,10,4.4289044289044295
+11,Model,Images ZS,Carbon,Sol,fact,World_GHS_Classification,10,6.526963963382499
+11,Model,Images ZS,Carbon,Sol,fact,World_GHS_Labeling,10,6.103551561831407
+11,Model,Images ZS,Carbon,Sol,fact,World_Handling_and_Storage,10,2.2948717948717943
+11,Model,Images ZS,Carbon,Sol,fact,World_Personal_Protection_Measures,10,0.8331363278171793
+11,Model,Images ZS,Carbon,31B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images ZS,Carbon,31B,fact,Identifiers,10,-2.9698067632850242
+11,Model,Images ZS,Carbon,31B,fact,Physical_Chemical_Properties,10,-0.692902611527898
+11,Model,Images ZS,Carbon,31B,fact,Safety_Related_Properties,10,1.2347620491949534
+11,Model,Images ZS,Carbon,31B,fact,World_Accidental_Release_Measures,10,15.1796066252588
+11,Model,Images ZS,Carbon,31B,fact,World_Firefighting_Measures,10,11.951694139194139
+11,Model,Images ZS,Carbon,31B,fact,World_First_Aid_Measures,10,4.55622188905547
+11,Model,Images ZS,Carbon,31B,fact,World_GHS_Classification,10,14.461424851110019
+11,Model,Images ZS,Carbon,31B,fact,World_GHS_Labeling,10,15.541875208541876
+11,Model,Images ZS,Carbon,31B,fact,World_Handling_and_Storage,10,4.313978813978814
+11,Model,Images ZS,Carbon,31B,fact,World_Personal_Protection_Measures,10,17.4046723952739
+11,Model,Images ZS,Carbon,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images ZS,Carbon,Qwen4 lokal,fact,Identifiers,10,0.20666382495027022
+11,Model,Images ZS,Carbon,Qwen4 lokal,fact,Physical_Chemical_Properties,10,17.89060409960248
+11,Model,Images ZS,Carbon,Qwen4 lokal,fact,Safety_Related_Properties,10,8.154123199105303
+11,Model,Images ZS,Carbon,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,13.123481781376517
+11,Model,Images ZS,Carbon,Qwen4 lokal,fact,World_Firefighting_Measures,10,15.104166666666668
+11,Model,Images ZS,Carbon,Qwen4 lokal,fact,World_First_Aid_Measures,10,15.640953561680698
+11,Model,Images ZS,Carbon,Qwen4 lokal,fact,World_GHS_Classification,10,12.767302012059643
+11,Model,Images ZS,Carbon,Qwen4 lokal,fact,World_GHS_Labeling,10,14.196712391834343
+11,Model,Images ZS,Carbon,Qwen4 lokal,fact,World_Handling_and_Storage,10,15.434749642066715
+11,Model,Images ZS,Carbon,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,18.23890608875129
+11,Model,Images ZS,Carbon,E4B,fact,DE_TRGS_510_Storage_class,4,30.952380952380953
+11,Model,Images ZS,Carbon,E4B,fact,Identifiers,10,7.510971055088701
+11,Model,Images ZS,Carbon,E4B,fact,Physical_Chemical_Properties,10,24.90350741265401
+11,Model,Images ZS,Carbon,E4B,fact,Safety_Related_Properties,10,53.21789504891834
+11,Model,Images ZS,Carbon,E4B,fact,World_Accidental_Release_Measures,10,25.178615395607142
+11,Model,Images ZS,Carbon,E4B,fact,World_Firefighting_Measures,10,32.27002246352092
+11,Model,Images ZS,Carbon,E4B,fact,World_First_Aid_Measures,10,20.84974762852001
+11,Model,Images ZS,Carbon,E4B,fact,World_GHS_Classification,10,39.30416558525436
+11,Model,Images ZS,Carbon,E4B,fact,World_GHS_Labeling,10,35.0994140994141
+11,Model,Images ZS,Carbon,E4B,fact,World_Handling_and_Storage,10,37.42689099758065
+11,Model,Images ZS,Carbon,E4B,fact,World_Personal_Protection_Measures,10,21.576469826469825
+11,Model,Images ZS,Sol,31B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images ZS,Sol,31B,fact,Identifiers,10,-0.46980676328502435
+11,Model,Images ZS,Sol,31B,fact,Physical_Chemical_Properties,10,-5.11241920743818
+11,Model,Images ZS,Sol,31B,fact,Safety_Related_Properties,10,-6.647469642542509
+11,Model,Images ZS,Sol,31B,fact,World_Accidental_Release_Measures,10,8.708592132505176
+11,Model,Images ZS,Sol,31B,fact,World_Firefighting_Measures,10,13.618360805860807
+11,Model,Images ZS,Sol,31B,fact,World_First_Aid_Measures,10,0.1273174601510405
+11,Model,Images ZS,Sol,31B,fact,World_GHS_Classification,10,7.93446088772752
+11,Model,Images ZS,Sol,31B,fact,World_GHS_Labeling,10,9.438323646710469
+11,Model,Images ZS,Sol,31B,fact,World_Handling_and_Storage,10,2.0191070191070195
+11,Model,Images ZS,Sol,31B,fact,World_Personal_Protection_Measures,10,16.57153606745672
+11,Model,Images ZS,Sol,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images ZS,Sol,Qwen4 lokal,fact,Identifiers,10,2.70666382495027
+11,Model,Images ZS,Sol,Qwen4 lokal,fact,Physical_Chemical_Properties,10,13.4710875036922
+11,Model,Images ZS,Sol,Qwen4 lokal,fact,Safety_Related_Properties,10,0.27189150736783957
+11,Model,Images ZS,Sol,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,6.652467288622896
+11,Model,Images ZS,Sol,Qwen4 lokal,fact,World_Firefighting_Measures,10,16.770833333333336
+11,Model,Images ZS,Sol,Qwen4 lokal,fact,World_First_Aid_Measures,10,11.212049132776269
+11,Model,Images ZS,Sol,Qwen4 lokal,fact,World_GHS_Classification,10,6.240338048677144
+11,Model,Images ZS,Sol,Qwen4 lokal,fact,World_GHS_Labeling,10,8.093160830002937
+11,Model,Images ZS,Sol,Qwen4 lokal,fact,World_Handling_and_Storage,10,13.13987784719492
+11,Model,Images ZS,Sol,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,17.40576976093411
+11,Model,Images ZS,Sol,E4B,fact,DE_TRGS_510_Storage_class,4,30.952380952380953
+11,Model,Images ZS,Sol,E4B,fact,Identifiers,10,10.010971055088701
+11,Model,Images ZS,Sol,E4B,fact,Physical_Chemical_Properties,10,20.483990816743734
+11,Model,Images ZS,Sol,E4B,fact,Safety_Related_Properties,10,45.33566335718088
+11,Model,Images ZS,Sol,E4B,fact,World_Accidental_Release_Measures,10,18.707600902853518
+11,Model,Images ZS,Sol,E4B,fact,World_Firefighting_Measures,10,33.93668913018759
+11,Model,Images ZS,Sol,E4B,fact,World_First_Aid_Measures,10,16.420843199615575
+11,Model,Images ZS,Sol,E4B,fact,World_GHS_Classification,10,32.77720162187187
+11,Model,Images ZS,Sol,E4B,fact,World_GHS_Labeling,10,28.99586253758269
+11,Model,Images ZS,Sol,E4B,fact,World_Handling_and_Storage,10,35.13201920270886
+11,Model,Images ZS,Sol,E4B,fact,World_Personal_Protection_Measures,10,20.743333498652646
+11,Model,Images ZS,31B,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images ZS,31B,Qwen4 lokal,fact,Identifiers,10,3.176470588235295
+11,Model,Images ZS,31B,Qwen4 lokal,fact,Physical_Chemical_Properties,10,18.583506711130383
+11,Model,Images ZS,31B,Qwen4 lokal,fact,Safety_Related_Properties,10,6.919361149910349
+11,Model,Images ZS,31B,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,-2.056124843882281
+11,Model,Images ZS,31B,Qwen4 lokal,fact,World_Firefighting_Measures,10,3.1524725274725283
+11,Model,Images ZS,31B,Qwen4 lokal,fact,World_First_Aid_Measures,10,11.08473167262523
+11,Model,Images ZS,31B,Qwen4 lokal,fact,World_GHS_Classification,10,-1.694122839050376
+11,Model,Images ZS,31B,Qwen4 lokal,fact,World_GHS_Labeling,10,-1.3451628167075327
+11,Model,Images ZS,31B,Qwen4 lokal,fact,World_Handling_and_Storage,10,11.120770828087903
+11,Model,Images ZS,31B,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,0.8342336934773911
+11,Model,Images ZS,31B,E4B,fact,DE_TRGS_510_Storage_class,4,30.952380952380953
+11,Model,Images ZS,31B,E4B,fact,Identifiers,10,10.480777818373726
+11,Model,Images ZS,31B,E4B,fact,Physical_Chemical_Properties,10,25.59641002418191
+11,Model,Images ZS,31B,E4B,fact,Safety_Related_Properties,10,51.98313299972339
+11,Model,Images ZS,31B,E4B,fact,World_Accidental_Release_Measures,10,9.999008770348343
+11,Model,Images ZS,31B,E4B,fact,World_Firefighting_Measures,10,20.318328324326778
+11,Model,Images ZS,31B,E4B,fact,World_First_Aid_Measures,10,16.293525739464535
+11,Model,Images ZS,31B,E4B,fact,World_GHS_Classification,10,24.842740734144346
+11,Model,Images ZS,31B,E4B,fact,World_GHS_Labeling,10,19.557538890872223
+11,Model,Images ZS,31B,E4B,fact,World_Handling_and_Storage,10,33.112912183601836
+11,Model,Images ZS,31B,E4B,fact,World_Personal_Protection_Measures,10,4.171797431195927
+11,Model,Images ZS,Qwen4 lokal,E4B,fact,DE_TRGS_510_Storage_class,4,30.952380952380953
+11,Model,Images ZS,Qwen4 lokal,E4B,fact,Identifiers,10,7.30430723013843
+11,Model,Images ZS,Qwen4 lokal,E4B,fact,Physical_Chemical_Properties,10,7.012903313051533
+11,Model,Images ZS,Qwen4 lokal,E4B,fact,Safety_Related_Properties,10,45.06377184981303
+11,Model,Images ZS,Qwen4 lokal,E4B,fact,World_Accidental_Release_Measures,10,12.055133614230625
+11,Model,Images ZS,Qwen4 lokal,E4B,fact,World_Firefighting_Measures,10,17.16585579685425
+11,Model,Images ZS,Qwen4 lokal,E4B,fact,World_First_Aid_Measures,10,5.2087940668393085
+11,Model,Images ZS,Qwen4 lokal,E4B,fact,World_GHS_Classification,10,26.53686357319473
+11,Model,Images ZS,Qwen4 lokal,E4B,fact,World_GHS_Labeling,10,20.90270170757976
+11,Model,Images ZS,Qwen4 lokal,E4B,fact,World_Handling_and_Storage,10,21.992141355513933
+11,Model,Images ZS,Qwen4 lokal,E4B,fact,World_Personal_Protection_Measures,10,3.3375637377185363
+11,Model,Images SS,Carbon,Sol,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images SS,Carbon,Sol,fact,Identifiers,10,0.5714285714285708
+11,Model,Images SS,Carbon,Sol,fact,Physical_Chemical_Properties,10,2.1913157619987143
+11,Model,Images SS,Carbon,Sol,fact,Safety_Related_Properties,10,11.21435147365828
+11,Model,Images SS,Carbon,Sol,fact,World_Accidental_Release_Measures,10,4.971014492753623
+11,Model,Images SS,Carbon,Sol,fact,World_Firefighting_Measures,10,0.0
+11,Model,Images SS,Carbon,Sol,fact,World_First_Aid_Measures,10,2.9743589743589753
+11,Model,Images SS,Carbon,Sol,fact,World_GHS_Classification,10,3.2050305629029188
+11,Model,Images SS,Carbon,Sol,fact,World_GHS_Labeling,10,3.859649122807016
+11,Model,Images SS,Carbon,Sol,fact,World_Handling_and_Storage,10,-15.066960816960819
+11,Model,Images SS,Carbon,Sol,fact,World_Personal_Protection_Measures,10,4.583136327817181
+11,Model,Images SS,Carbon,31B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images SS,Carbon,31B,fact,Identifiers,10,0.057979602097249484
+11,Model,Images SS,Carbon,31B,fact,Physical_Chemical_Properties,10,-6.4077996000467765
+11,Model,Images SS,Carbon,31B,fact,Safety_Related_Properties,10,-1.912698412698412
+11,Model,Images SS,Carbon,31B,fact,World_Accidental_Release_Measures,10,6.739130434782609
+11,Model,Images SS,Carbon,31B,fact,World_Firefighting_Measures,10,10.141449887212598
+11,Model,Images SS,Carbon,31B,fact,World_First_Aid_Measures,10,5.88567953785345
+11,Model,Images SS,Carbon,31B,fact,World_GHS_Classification,10,-8.416387505890548
+11,Model,Images SS,Carbon,31B,fact,World_GHS_Labeling,10,15.634654637005502
+11,Model,Images SS,Carbon,31B,fact,World_Handling_and_Storage,10,18.77014652014652
+11,Model,Images SS,Carbon,31B,fact,World_Personal_Protection_Measures,10,5.722222222222223
+11,Model,Images SS,Carbon,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images SS,Carbon,Qwen4 lokal,fact,Identifiers,10,1.3229103235497106
+11,Model,Images SS,Carbon,Qwen4 lokal,fact,Physical_Chemical_Properties,10,9.018063066631564
+11,Model,Images SS,Carbon,Qwen4 lokal,fact,Safety_Related_Properties,10,7.7480443533075105
+11,Model,Images SS,Carbon,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,1.0
+11,Model,Images SS,Carbon,Qwen4 lokal,fact,World_Firefighting_Measures,10,-2.0234279609279597
+11,Model,Images SS,Carbon,Qwen4 lokal,fact,World_First_Aid_Measures,10,1.391304347826086
+11,Model,Images SS,Carbon,Qwen4 lokal,fact,World_GHS_Classification,10,3.867425902922861
+11,Model,Images SS,Carbon,Qwen4 lokal,fact,World_GHS_Labeling,10,6.149058149058149
+11,Model,Images SS,Carbon,Qwen4 lokal,fact,World_Handling_and_Storage,10,-3.884852384852384
+11,Model,Images SS,Carbon,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,4.229314420803783
+11,Model,Images SS,Carbon,E4B,fact,DE_TRGS_510_Storage_class,4,25.0
+11,Model,Images SS,Carbon,E4B,fact,Identifiers,10,23.234997029114677
+11,Model,Images SS,Carbon,E4B,fact,Physical_Chemical_Properties,10,22.322808252408844
+11,Model,Images SS,Carbon,E4B,fact,Safety_Related_Properties,10,63.11008582061213
+11,Model,Images SS,Carbon,E4B,fact,World_Accidental_Release_Measures,10,15.007193786605551
+11,Model,Images SS,Carbon,E4B,fact,World_Firefighting_Measures,10,19.269768269388575
+11,Model,Images SS,Carbon,E4B,fact,World_First_Aid_Measures,10,12.711054365473432
+11,Model,Images SS,Carbon,E4B,fact,World_GHS_Classification,10,29.151051895504075
+11,Model,Images SS,Carbon,E4B,fact,World_GHS_Labeling,10,36.68847926267281
+11,Model,Images SS,Carbon,E4B,fact,World_Handling_and_Storage,10,29.586166368444974
+11,Model,Images SS,Carbon,E4B,fact,World_Personal_Protection_Measures,10,26.731080312602057
+11,Model,Images SS,Sol,31B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images SS,Sol,31B,fact,Identifiers,10,-0.5134489693313213
+11,Model,Images SS,Sol,31B,fact,Physical_Chemical_Properties,10,-8.599115362045492
+11,Model,Images SS,Sol,31B,fact,Safety_Related_Properties,10,-13.12704988635669
+11,Model,Images SS,Sol,31B,fact,World_Accidental_Release_Measures,10,1.7681159420289858
+11,Model,Images SS,Sol,31B,fact,World_Firefighting_Measures,10,10.141449887212598
+11,Model,Images SS,Sol,31B,fact,World_First_Aid_Measures,10,2.9113205634944754
+11,Model,Images SS,Sol,31B,fact,World_GHS_Classification,10,-11.621418068793467
+11,Model,Images SS,Sol,31B,fact,World_GHS_Labeling,10,11.775005514198487
+11,Model,Images SS,Sol,31B,fact,World_Handling_and_Storage,10,33.83710733710734
+11,Model,Images SS,Sol,31B,fact,World_Personal_Protection_Measures,10,1.1390858944050422
+11,Model,Images SS,Sol,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images SS,Sol,Qwen4 lokal,fact,Identifiers,10,0.7514817521211399
+11,Model,Images SS,Sol,Qwen4 lokal,fact,Physical_Chemical_Properties,10,6.826747304632851
+11,Model,Images SS,Sol,Qwen4 lokal,fact,Safety_Related_Properties,10,-3.466307120350767
+11,Model,Images SS,Sol,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,-3.9710144927536235
+11,Model,Images SS,Sol,Qwen4 lokal,fact,World_Firefighting_Measures,10,-2.0234279609279597
+11,Model,Images SS,Sol,Qwen4 lokal,fact,World_First_Aid_Measures,10,-1.583054626532889
+11,Model,Images SS,Sol,Qwen4 lokal,fact,World_GHS_Classification,10,0.6623953400199418
+11,Model,Images SS,Sol,Qwen4 lokal,fact,World_GHS_Labeling,10,2.289409026251133
+11,Model,Images SS,Sol,Qwen4 lokal,fact,World_Handling_and_Storage,10,11.182108432108434
+11,Model,Images SS,Sol,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,-0.35382190701339766
+11,Model,Images SS,Sol,E4B,fact,DE_TRGS_510_Storage_class,4,25.0
+11,Model,Images SS,Sol,E4B,fact,Identifiers,10,22.663568457686104
+11,Model,Images SS,Sol,E4B,fact,Physical_Chemical_Properties,10,20.131492490410132
+11,Model,Images SS,Sol,E4B,fact,Safety_Related_Properties,10,51.89573434695386
+11,Model,Images SS,Sol,E4B,fact,World_Accidental_Release_Measures,10,10.036179293851928
+11,Model,Images SS,Sol,E4B,fact,World_Firefighting_Measures,10,19.269768269388575
+11,Model,Images SS,Sol,E4B,fact,World_First_Aid_Measures,10,9.736695391114456
+11,Model,Images SS,Sol,E4B,fact,World_GHS_Classification,10,25.946021332601156
+11,Model,Images SS,Sol,E4B,fact,World_GHS_Labeling,10,32.828830139865794
+11,Model,Images SS,Sol,E4B,fact,World_Handling_and_Storage,10,44.65312718540579
+11,Model,Images SS,Sol,E4B,fact,World_Personal_Protection_Measures,10,22.14794398478487
+11,Model,Images SS,31B,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images SS,31B,Qwen4 lokal,fact,Identifiers,10,1.2649307214524605
+11,Model,Images SS,31B,Qwen4 lokal,fact,Physical_Chemical_Properties,10,15.425862666678341
+11,Model,Images SS,31B,Qwen4 lokal,fact,Safety_Related_Properties,10,9.660742766005923
+11,Model,Images SS,31B,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,-5.739130434782609
+11,Model,Images SS,31B,Qwen4 lokal,fact,World_Firefighting_Measures,10,-12.164877848140558
+11,Model,Images SS,31B,Qwen4 lokal,fact,World_First_Aid_Measures,10,-4.494375190027364
+11,Model,Images SS,31B,Qwen4 lokal,fact,World_GHS_Classification,10,12.28381340881341
+11,Model,Images SS,31B,Qwen4 lokal,fact,World_GHS_Labeling,10,-9.485596487947355
+11,Model,Images SS,31B,Qwen4 lokal,fact,World_Handling_and_Storage,10,-22.6549989049989
+11,Model,Images SS,31B,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,-1.4929078014184398
+11,Model,Images SS,31B,E4B,fact,DE_TRGS_510_Storage_class,4,25.0
+11,Model,Images SS,31B,E4B,fact,Identifiers,10,23.17701742701743
+11,Model,Images SS,31B,E4B,fact,Physical_Chemical_Properties,10,28.730607852455627
+11,Model,Images SS,31B,E4B,fact,Safety_Related_Properties,10,65.02278423331055
+11,Model,Images SS,31B,E4B,fact,World_Accidental_Release_Measures,10,8.268063351822942
+11,Model,Images SS,31B,E4B,fact,World_Firefighting_Measures,10,9.128318382175976
+11,Model,Images SS,31B,E4B,fact,World_First_Aid_Measures,10,6.8253748276199815
+11,Model,Images SS,31B,E4B,fact,World_GHS_Classification,10,37.56743940139462
+11,Model,Images SS,31B,E4B,fact,World_GHS_Labeling,10,21.05382462566731
+11,Model,Images SS,31B,E4B,fact,World_Handling_and_Storage,10,10.816019848298458
+11,Model,Images SS,31B,E4B,fact,World_Personal_Protection_Measures,10,21.008858090379828
+11,Model,Images SS,Qwen4 lokal,E4B,fact,DE_TRGS_510_Storage_class,4,25.0
+11,Model,Images SS,Qwen4 lokal,E4B,fact,Identifiers,10,21.912086705564967
+11,Model,Images SS,Qwen4 lokal,E4B,fact,Physical_Chemical_Properties,10,13.304745185777284
+11,Model,Images SS,Qwen4 lokal,E4B,fact,Safety_Related_Properties,10,55.36204146730463
+11,Model,Images SS,Qwen4 lokal,E4B,fact,World_Accidental_Release_Measures,10,14.007193786605551
+11,Model,Images SS,Qwen4 lokal,E4B,fact,World_Firefighting_Measures,10,21.293196230316536
+11,Model,Images SS,Qwen4 lokal,E4B,fact,World_First_Aid_Measures,10,11.319750017647346
+11,Model,Images SS,Qwen4 lokal,E4B,fact,World_GHS_Classification,10,25.283625992581214
+11,Model,Images SS,Qwen4 lokal,E4B,fact,World_GHS_Labeling,10,30.53942111361466
+11,Model,Images SS,Qwen4 lokal,E4B,fact,World_Handling_and_Storage,10,33.471018753297365
+11,Model,Images SS,Qwen4 lokal,E4B,fact,World_Personal_Protection_Measures,10,22.50176589179827
+11,Model,Images CoT,Carbon,Sol,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images CoT,Carbon,Sol,fact,Identifiers,10,-0.6593406593406599
+11,Model,Images CoT,Carbon,Sol,fact,Physical_Chemical_Properties,10,2.6980170499027287
+11,Model,Images CoT,Carbon,Sol,fact,Safety_Related_Properties,10,8.711823660288271
+11,Model,Images CoT,Carbon,Sol,fact,World_Accidental_Release_Measures,10,7.673913043478261
+11,Model,Images CoT,Carbon,Sol,fact,World_Firefighting_Measures,10,-2.4908424908424913
+11,Model,Images CoT,Carbon,Sol,fact,World_First_Aid_Measures,10,2.235270476649788
+11,Model,Images CoT,Carbon,Sol,fact,World_GHS_Classification,10,4.450838713409198
+11,Model,Images CoT,Carbon,Sol,fact,World_GHS_Labeling,10,2.8877615726062134
+11,Model,Images CoT,Carbon,Sol,fact,World_Handling_and_Storage,10,1.5392535392535378
+11,Model,Images CoT,Carbon,Sol,fact,World_Personal_Protection_Measures,10,8.09200157604413
+11,Model,Images CoT,Carbon,31B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images CoT,Carbon,31B,fact,Identifiers,10,0.057979602097249484
+11,Model,Images CoT,Carbon,31B,fact,Physical_Chemical_Properties,10,-7.249292965442928
+11,Model,Images CoT,Carbon,31B,fact,Safety_Related_Properties,10,3.189201864918549
+11,Model,Images CoT,Carbon,31B,fact,World_Accidental_Release_Measures,10,13.612165163840146
+11,Model,Images CoT,Carbon,31B,fact,World_Firefighting_Measures,10,16.52191894127378
+11,Model,Images CoT,Carbon,31B,fact,World_First_Aid_Measures,10,7.011071387383231
+11,Model,Images CoT,Carbon,31B,fact,World_GHS_Classification,10,7.186933783650611
+11,Model,Images CoT,Carbon,31B,fact,World_GHS_Labeling,10,9.208541875208542
+11,Model,Images CoT,Carbon,31B,fact,World_Handling_and_Storage,10,11.714285714285715
+11,Model,Images CoT,Carbon,31B,fact,World_Personal_Protection_Measures,10,15.551418439716311
+11,Model,Images CoT,Carbon,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images CoT,Carbon,Qwen4 lokal,fact,Identifiers,10,4.193510737628385
+11,Model,Images CoT,Carbon,Qwen4 lokal,fact,Physical_Chemical_Properties,10,1.6534107552523984
+11,Model,Images CoT,Carbon,Qwen4 lokal,fact,Safety_Related_Properties,10,6.324572332324868
+11,Model,Images CoT,Carbon,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,5.5092592592592595
+11,Model,Images CoT,Carbon,Qwen4 lokal,fact,World_Firefighting_Measures,10,6.724137931034482
+11,Model,Images CoT,Carbon,Qwen4 lokal,fact,World_First_Aid_Measures,10,9.629459308807135
+11,Model,Images CoT,Carbon,Qwen4 lokal,fact,World_GHS_Classification,10,6.276963313446839
+11,Model,Images CoT,Carbon,Qwen4 lokal,fact,World_GHS_Labeling,10,2.514172709294661
+11,Model,Images CoT,Carbon,Qwen4 lokal,fact,World_Handling_and_Storage,10,6.252984252984253
+11,Model,Images CoT,Carbon,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,12.717948717948719
+11,Model,Images CoT,Carbon,E4B,fact,DE_TRGS_510_Storage_class,4,45.83333333333333
+11,Model,Images CoT,Carbon,E4B,fact,Identifiers,10,10.114145658263306
+11,Model,Images CoT,Carbon,E4B,fact,Physical_Chemical_Properties,10,20.333366111221604
+11,Model,Images CoT,Carbon,E4B,fact,Safety_Related_Properties,10,58.24457521386025
+11,Model,Images CoT,Carbon,E4B,fact,World_Accidental_Release_Measures,10,26.317370037998217
+11,Model,Images CoT,Carbon,E4B,fact,World_Firefighting_Measures,10,27.21097345800568
+11,Model,Images CoT,Carbon,E4B,fact,World_First_Aid_Measures,10,15.482141735937242
+11,Model,Images CoT,Carbon,E4B,fact,World_GHS_Classification,10,35.69903475457511
+11,Model,Images CoT,Carbon,E4B,fact,World_GHS_Labeling,10,50.27410347608033
+11,Model,Images CoT,Carbon,E4B,fact,World_Handling_and_Storage,10,37.92852697464507
+11,Model,Images CoT,Carbon,E4B,fact,World_Personal_Protection_Measures,10,23.847944710947807
+11,Model,Images CoT,Sol,31B,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images CoT,Sol,31B,fact,Identifiers,10,0.7173202614379093
+11,Model,Images CoT,Sol,31B,fact,Physical_Chemical_Properties,10,-9.947310015345659
+11,Model,Images CoT,Sol,31B,fact,Safety_Related_Properties,10,-5.522621795369721
+11,Model,Images CoT,Sol,31B,fact,World_Accidental_Release_Measures,10,5.938252120361885
+11,Model,Images CoT,Sol,31B,fact,World_Firefighting_Measures,10,19.012761432116275
+11,Model,Images CoT,Sol,31B,fact,World_First_Aid_Measures,10,4.775800910733443
+11,Model,Images CoT,Sol,31B,fact,World_GHS_Classification,10,2.7360950702414124
+11,Model,Images CoT,Sol,31B,fact,World_GHS_Labeling,10,6.320780302602329
+11,Model,Images CoT,Sol,31B,fact,World_Handling_and_Storage,10,10.175032175032175
+11,Model,Images CoT,Sol,31B,fact,World_Personal_Protection_Measures,10,7.45941686367218
+11,Model,Images CoT,Sol,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images CoT,Sol,Qwen4 lokal,fact,Identifiers,10,4.852851396969045
+11,Model,Images CoT,Sol,Qwen4 lokal,fact,Physical_Chemical_Properties,10,-1.0446062946503307
+11,Model,Images CoT,Sol,Qwen4 lokal,fact,Safety_Related_Properties,10,-2.3872513279634013
+11,Model,Images CoT,Sol,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,-2.1646537842190012
+11,Model,Images CoT,Sol,Qwen4 lokal,fact,World_Firefighting_Measures,10,9.214980421876973
+11,Model,Images CoT,Sol,Qwen4 lokal,fact,World_First_Aid_Measures,10,7.394188832157347
+11,Model,Images CoT,Sol,Qwen4 lokal,fact,World_GHS_Classification,10,1.8261246000376417
+11,Model,Images CoT,Sol,Qwen4 lokal,fact,World_GHS_Labeling,10,-0.37358886331155217
+11,Model,Images CoT,Sol,Qwen4 lokal,fact,World_Handling_and_Storage,10,4.7137307137307145
+11,Model,Images CoT,Sol,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,4.6259471419045886
+11,Model,Images CoT,Sol,E4B,fact,DE_TRGS_510_Storage_class,4,45.83333333333333
+11,Model,Images CoT,Sol,E4B,fact,Identifiers,10,10.773486317603965
+11,Model,Images CoT,Sol,E4B,fact,Physical_Chemical_Properties,10,17.635349061318877
+11,Model,Images CoT,Sol,E4B,fact,Safety_Related_Properties,10,49.532751553571984
+11,Model,Images CoT,Sol,E4B,fact,World_Accidental_Release_Measures,10,18.64345699451996
+11,Model,Images CoT,Sol,E4B,fact,World_Firefighting_Measures,10,29.701815948848168
+11,Model,Images CoT,Sol,E4B,fact,World_First_Aid_Measures,10,13.246871259287454
+11,Model,Images CoT,Sol,E4B,fact,World_GHS_Classification,10,31.248196041165915
+11,Model,Images CoT,Sol,E4B,fact,World_GHS_Labeling,10,47.38634190347412
+11,Model,Images CoT,Sol,E4B,fact,World_Handling_and_Storage,10,36.38927343539153
+11,Model,Images CoT,Sol,E4B,fact,World_Personal_Protection_Measures,10,15.75594313490368
+11,Model,Images CoT,31B,Qwen4 lokal,fact,DE_TRGS_510_Storage_class,4,0.0
+11,Model,Images CoT,31B,Qwen4 lokal,fact,Identifiers,10,4.135531135531136
+11,Model,Images CoT,31B,Qwen4 lokal,fact,Physical_Chemical_Properties,10,8.902703720695328
+11,Model,Images CoT,31B,Qwen4 lokal,fact,Safety_Related_Properties,10,3.135370467406319
+11,Model,Images CoT,31B,Qwen4 lokal,fact,World_Accidental_Release_Measures,10,-8.102905904580886
+11,Model,Images CoT,31B,Qwen4 lokal,fact,World_Firefighting_Measures,10,-9.7977810102393
+11,Model,Images CoT,31B,Qwen4 lokal,fact,World_First_Aid_Measures,10,2.618387921423905
+11,Model,Images CoT,31B,Qwen4 lokal,fact,World_GHS_Classification,10,-0.9099704702037705
+11,Model,Images CoT,31B,Qwen4 lokal,fact,World_GHS_Labeling,10,-6.694369165913881
+11,Model,Images CoT,31B,Qwen4 lokal,fact,World_Handling_and_Storage,10,-5.461301461301462
+11,Model,Images CoT,31B,Qwen4 lokal,fact,World_Personal_Protection_Measures,10,-2.8334697217675924
+11,Model,Images CoT,31B,E4B,fact,DE_TRGS_510_Storage_class,4,45.83333333333333
+11,Model,Images CoT,31B,E4B,fact,Identifiers,10,10.056166056166056
+11,Model,Images CoT,31B,E4B,fact,Physical_Chemical_Properties,10,27.582659076664537
+11,Model,Images CoT,31B,E4B,fact,Safety_Related_Properties,10,55.055373348941714
+11,Model,Images CoT,31B,E4B,fact,World_Accidental_Release_Measures,10,12.705204874158074
+11,Model,Images CoT,31B,E4B,fact,World_Firefighting_Measures,10,10.689054516731897
+11,Model,Images CoT,31B,E4B,fact,World_First_Aid_Measures,10,8.471070348554013
+11,Model,Images CoT,31B,E4B,fact,World_GHS_Classification,10,28.5121009709245
+11,Model,Images CoT,31B,E4B,fact,World_GHS_Labeling,10,41.06556160087179
+11,Model,Images CoT,31B,E4B,fact,World_Handling_and_Storage,10,26.21424126035936
+11,Model,Images CoT,31B,E4B,fact,World_Personal_Protection_Measures,10,8.296526271231494
+11,Model,Images CoT,Qwen4 lokal,E4B,fact,DE_TRGS_510_Storage_class,4,45.83333333333333
+11,Model,Images CoT,Qwen4 lokal,E4B,fact,Identifiers,10,5.92063492063492
+11,Model,Images CoT,Qwen4 lokal,E4B,fact,Physical_Chemical_Properties,10,18.67995535596921
+11,Model,Images CoT,Qwen4 lokal,E4B,fact,Safety_Related_Properties,10,51.92000288153539
+11,Model,Images CoT,Qwen4 lokal,E4B,fact,World_Accidental_Release_Measures,10,20.80811077873896
+11,Model,Images CoT,Qwen4 lokal,E4B,fact,World_Firefighting_Measures,10,20.4868355269712
+11,Model,Images CoT,Qwen4 lokal,E4B,fact,World_First_Aid_Measures,10,5.852682427130107
+11,Model,Images CoT,Qwen4 lokal,E4B,fact,World_GHS_Classification,10,29.42207144112827
+11,Model,Images CoT,Qwen4 lokal,E4B,fact,World_GHS_Labeling,10,47.759930766785665
+11,Model,Images CoT,Qwen4 lokal,E4B,fact,World_Handling_and_Storage,10,31.675542721660815
+11,Model,Images CoT,Qwen4 lokal,E4B,fact,World_Personal_Protection_Measures,10,11.129995992999088

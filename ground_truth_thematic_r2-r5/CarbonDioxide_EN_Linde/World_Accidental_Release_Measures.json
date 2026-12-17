@@ -1,0 +1,59 @@
+{
+  "World_Accidental_Release_Measures": {
+    "Personal_Precautions": [
+      {
+        "Source_Headings": [
+          "Personal precautions, protective equipment and emergency procedures",
+          "6.1.1 For non-emergency personnel",
+          "Emergency procedures"
+        ],
+        "Text": [
+          "Act in accordance with local emergency plan. Try to stop release. Evacuate area. Ensure adequate air ventilation. Prevent from entering sewers, basements and workpits, or any place where its accumulation can be dangerous. Stay upwind. See section 8 of the SDS for more information on personal protective equipment."
+        ],
+        "Audience": "non_emergency_personnel"
+      },
+      {
+        "Source_Headings": [
+          "Personal precautions, protective equipment and emergency procedures",
+          "6.1.2 For emergency responders",
+          "Emergency procedures"
+        ],
+        "Text": [
+          "Wear self-contained breathing apparatus when entering area unless atmosphere is proved to be safe. Oxygen detectors should be used when asphyxiating gases may be released. See section 5.3 of the SDS for more information."
+        ],
+        "Audience": "emergency_responders"
+      }
+    ],
+    "Environmental_Precautions": [
+      {
+        "Source_Headings": [
+          "Environmental precautions"
+        ],
+        "Text": [
+          "Try to stop release."
+        ]
+      }
+    ],
+    "Cleaning_Up": [
+      {
+        "Source_Headings": [
+          "Methods and material for containment and cleaning up",
+          "Methods and material for containment and cleaning up"
+        ],
+        "Text": [
+          "Ventilate area."
+        ]
+      }
+    ],
+    "References_to_Other_Sections": [
+      {
+        "Source_Headings": [
+          "Reference to other sections"
+        ],
+        "Text": [
+          "See also sections 8 and 13."
+        ]
+      }
+    ]
+  }
+}

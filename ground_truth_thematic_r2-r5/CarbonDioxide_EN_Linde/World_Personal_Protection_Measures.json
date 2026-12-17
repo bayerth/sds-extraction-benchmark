@@ -1,0 +1,76 @@
+{
+  "World_Personal_Protection_Measures": {
+    "Eye_and_Face_Protection": [
+      {
+        "Text": [
+          "Wear goggles when transfilling or breaking transfer connections.",
+          "Standard EN 166 - Personal eye-protection - specifications"
+        ]
+      }
+    ],
+    "Respiratory_Protection": [
+      {
+        "Text": [
+          "Self contained breathing apparatus (SCBA) or positive pressure airline with mask are to be used in oxygen-deficient atmospheres.",
+          "Self contained breathing apparatus is recommended, where unknown exposure may be expected, e.g. during maintenance activities on installation systems.",
+          "Standard EN 137 - Self-contained open-circuit compressed air breathing apparatus with full face mask.",
+          "Consult respiratory device supplier´s product information for the selection of the appropriate device."
+        ]
+      }
+    ],
+    "Thermal_Hazards": [
+      {
+        "Text": [
+          "None in addition to the above sections."
+        ]
+      }
+    ],
+    "General_Protective_and_Hygiene_Measures": [
+      {
+        "Text": [
+          "A risk assessment should be conducted and documented in each work area to assess the risks related to the use of the product and to select the PPE that matches the relevant risk.",
+          "The following recommendations should be considered: PPE compliant to the recommended EN/ISO standards should be selected."
+        ]
+      }
+    ],
+    "Hand_Protection": [
+      {
+        "Source_Headings": [
+          "8.2.2.2. Skin protection",
+          "Hand protection"
+        ],
+        "Text": [
+          "Wear working gloves when handling gas containers.",
+          "Standard EN 388 - Protective gloves against mechanical risks, performance level 1 or higher.",
+          "Wear cold insulating gloves when transfilling or breaking transfer connections.",
+          "Standard EN 511 - Cold insulating gloves, performance level 1 or higher.",
+          "Recommended types include insulated gauntlets or gloves specifically selected to prevent liquid penetration and ingress of cryogenic liquids and to provide mechanical resistance."
+        ]
+      }
+    ],
+    "Skin_and_Body_Protection": [
+      {
+        "Source_Headings": [
+          "8.2.2.2. Skin protection",
+          "Other skin protection"
+        ],
+        "Text": [
+          "Wear safety shoes while handling containers.",
+          "Standard EN ISO 20345 - Personal protective equipment - Safety footwear."
+        ]
+      }
+    ],
+    "Other_Information": [
+      {
+        "Source_Headings": [
+          "8.2.2.2. Skin protection",
+          "Other information"
+        ],
+        "Text": [
+          "Wear safety shoes while handling containers.",
+          "Standard EN ISO 20345 - Personal protective equipment - Safety footwear."
+        ]
+      }
+    ]
+  }
+}

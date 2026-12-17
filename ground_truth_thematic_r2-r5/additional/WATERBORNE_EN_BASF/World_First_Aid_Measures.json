@@ -1,0 +1,69 @@
+{
+  "World_First_Aid_Measures": {
+    "General_Information": [
+      {
+        "Text": [
+          "If the patient is likely to become unconscious, place and transport in stable sideways position (recovery position).",
+          "Remove contaminated clothing."
+        ]
+      }
+    ],
+    "Following_Inhalation": [
+      {
+        "Text": [
+          "Keep patient calm, remove to fresh air.",
+          "If breathing difficulties develop, aid in breathing and seek immediate medical attention."
+        ]
+      }
+    ],
+    "Following_Skin_Contact": [
+      {
+        "Text": [
+          "Wash affected areas with water for at least 15 minutes.",
+          "If symptoms persist, seek medical advice."
+        ]
+      }
+    ],
+    "Following_Eye_Contact": [
+      {
+        "Text": [
+          "Flush with copious amounts of water for at least 15 minutes.",
+          "Hold eyelids open to facilitate rinsing.",
+          "If irritation develops, seek medical attention.",
+          "Seek medical attention."
+        ]
+      }
+    ],
+    "Following_Ingestion": [
+      {
+        "Text": [
+          "Rinse mouth and then drink plenty of water.",
+          "Do not induce vomiting due to aspiration hazard.",
+          "Never induce vomiting or give anything by mouth if the victim is unconscious or having convulsions.",
+          "Immediate medical attention is required."
+        ]
+      }
+    ],
+    "Protection_of_First_Aid_Responders": [
+      {
+        "Text": [
+          "First aid personnel should pay attention to their own safety."
+        ]
+      }
+    ],
+    "Symptoms": [
+      {
+        "Text": [
+          "The most important known symptoms and effects are described in the labelling (see section 2) and/or in section 11."
+        ]
+      }
+    ],
+    "Treatment": [
+      {
+        "Text": [
+          "Treat according to symptoms (decontamination, vital functions), no known specific antidote."
+        ]
+      }
+    ]
+  }
+}

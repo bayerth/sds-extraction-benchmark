@@ -1,0 +1,81 @@
+{
+  "World_First_Aid_Measures": {
+    "General_Information": [
+      {
+        "Source_Headings": [
+          "Description of first aid measures",
+          "General advice"
+        ],
+        "Text": [
+          "No hazards which require special first aid measures. Use first aid treatment according to the nature of the injury."
+        ]
+      }
+    ],
+    "Following_Inhalation": [
+      {
+        "Source_Headings": [
+          "Description of first aid measures",
+          "Inhalation"
+        ],
+        "Text": [
+          "Remove to fresh air."
+        ]
+      }
+    ],
+    "Following_Eye_Contact": [
+      {
+        "Source_Headings": [
+          "Description of first aid measures",
+          "Eye contact"
+        ],
+        "Text": [
+          "Rinse thoroughly with plenty of water for at least 15 minutes, lifting lower and upper eyelids. Consult a physician."
+        ]
+      }
+    ],
+    "Following_Skin_Contact": [
+      {
+        "Source_Headings": [
+          "Description of first aid measures",
+          "Skin contact"
+        ],
+        "Text": [
+          "Wash skin with soap and water."
+        ]
+      }
+    ],
+    "Following_Ingestion": [
+      {
+        "Source_Headings": [
+          "Description of first aid measures",
+          "Ingestion"
+        ],
+        "Text": [
+          "Clean mouth with water and drink afterwards plenty of water."
+        ]
+      }
+    ],
+    "Symptoms": [
+      {
+        "Source_Headings": [
+          "Most important symptoms and effects, both acute and delayed",
+          "Symptoms"
+        ],
+        "Text": [
+          "See Section 11 for additional Toxicological Information."
+        ]
+      }
+    ],
+    "Treatment": [
+      {
+        "Source_Headings": [
+          "Indication of any immediate medical attention and special treatment needed",
+          "Note to physicians"
+        ],
+        "Text": [
+          "Treat symptomatically."
+        ]
+      }
+    ]
+  }
+}

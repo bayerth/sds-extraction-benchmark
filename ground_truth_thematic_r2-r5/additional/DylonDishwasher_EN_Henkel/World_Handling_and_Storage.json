@@ -1,0 +1,36 @@
+{
+  "World_Handling_and_Storage": {
+    "Safe_Handling": [
+      {
+        "Text": [
+          "No special measures required if used properly."
+        ]
+      }
+    ],
+    "Hygiene_Measures": [
+      {
+        "Text": [
+          "Avoid contact with skin and eyes.",
+          "Remove soiled or soaked clothing immediately.",
+          "Wash off any contamination that gets onto the skin with plenty of water, skin care.",
+          "Protective equipment only required in case of industrial use or for large packs (not for household packs)"
+        ]
+      }
+    ],
+    "Storage_Conditions": [
+      {
+        "Text": [
+          "Store dry at between +5 and +40°C.",
+          "Consider national regulations."
+        ]
+      }
+    ],
+    "Specific_End_Uses": [
+      {
+        "Text": [
+          "special detergent"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "09_PHYSICAL_AND_CHEMICAL_PROPERTIES": {
+    "Source_Groups": [
+      {
+        "Label": "Appearance",
+        "Fields": {
+          "Physical_State": [
+            {
+              "Value": "liquid"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Color",
+        "Fields": {
+          "Color": [
+            {
+              "Value": "clear dark blue"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Odor",
+        "Fields": {
+          "Odor": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Odor Threshold",
+        "Fields": {
+          "Odor_Threshold": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "pH",
+        "Fields": {
+          "pH": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Melting point/freezing point",
+        "Fields": {
+          "Melting_or_Freezing_Point": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Initial boiling point and boiling range",
+        "Fields": {
+          "Boiling_Point_or_Range": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Flash point",
+        "Fields": {
+          "Flash_Point": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Evaporation rate",
+        "Fields": {
+          "Evaporation_Rate": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Flammability (solid, gas)",
+        "Fields": {
+          "Flammability": [
+            {
+              "Value": "Not applicable"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Flammability (liquids)",
+        "Fields": {
+          "Flammability": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Upper explosion limit / Upper flammability limit",
+        "Fields": {
+          "Upper_Explosion_Limit": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Lower explosion limit / Lower flammability limit",
+        "Fields": {
+          "Lower_Explosion_Limit": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Vapor pressure",
+        "Fields": {
+          "Vapor_Pressure": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Relative vapor density",
+        "Fields": {
+          "Relative_Vapor_Density": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Relative density",
+        "Fields": {
+          "Relative_Density": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Density",
+        "Fields": {
+          "Density": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Solubility(ies)",
+        "Groups": [
+          {
+            "Label": "Water solubility",
+            "Fields": {
+              "Water_Solubility": [
+                {
+                  "Value": "No data available"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "Label": "Partition coefficient: n-octanol/water",
+        "Fields": {
+          "Partition_Coefficient_n_Octanol_Water": [
+            {
+              "Value": "Not applicable"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Autoignition temperature",
+        "Fields": {
+          "Auto_Ignition_Temperature": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Decomposition temperature",
+        "Fields": {
+          "Decomposition_Temperature": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Viscosity",
+        "Groups": [
+          {
+            "Label": "Viscosity, kinematic",
+            "Fields": {
+              "Kinematic_Viscosity": [
+                {
+                  "Value": "No data available"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "Label": "Explosive properties",
+        "Fields": {
+          "Explosive_Properties": [
+            {
+              "Value": "Not explosive"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Oxidizing properties",
+        "Fields": {
+          "Oxidizing_Properties": [
+            {
+              "Value": "The substance or mixture is not classified as oxidizing."
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Molecular weight",
+        "Fields": {
+          "Molar_Mass": [
+            {
+              "Value": "No data available"
+            }
+          ]
+        }
+      },
+      {
+        "Label": "Particle size",
+        "Fields": {
+          "Particle_Characteristics": [
+            {
+              "Value": "Not applicable"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

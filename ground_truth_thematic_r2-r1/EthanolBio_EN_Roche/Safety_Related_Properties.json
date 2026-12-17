@@ -1,0 +1,110 @@
+{
+  "Safety_Related_Properties": {
+    "Flammability": {
+      "Flammability_of_Gases_Solids": [
+        {
+          "Material": "R1",
+          "Assessment": "The product is not flammable."
+        },
+        {
+          "Material": "R2 (C)/SR (C)",
+          "Assessment": "The product is not flammable."
+        }
+      ],
+      "Flammability_of_Liquids": [
+        {
+          "Material": "R1",
+          "Assessment": "Does not sustain combustion."
+        },
+        {
+          "Material": "R2 (C)/SR (C)",
+          "Assessment": "Does not sustain combustion."
+        }
+      ],
+      "Flash_Point": [
+        {
+          "Material": "R1",
+          "Assessment": "does not flash"
+        },
+        {
+          "Material": "R2 (C)/SR (C)",
+          "Assessment": "does not flash"
+        }
+      ],
+      "Self_Ignition": [
+        {
+          "Status": "no_data",
+          "Material": "R1"
+        },
+        {
+          "Status": "no_data",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ],
+      "Upper_Explosion_Limit": [
+        {
+          "Status": "no_data",
+          "Material": "R1"
+        },
+        {
+          "Status": "no_data",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ],
+      "Lower_Explosion_Limit": [
+        {
+          "Status": "no_data",
+          "Material": "R1"
+        },
+        {
+          "Status": "no_data",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ],
+      "Auto_Ignition_Temperature": [
+        {
+          "Status": "no_data",
+          "Material": "R1"
+        },
+        {
+          "Status": "no_data",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ]
+    },
+    "Reaction_and_Stability": {
+      "Thermal_Decomposition_Temperature": [
+        {
+          "Status": "no_data",
+          "Material": "R1"
+        },
+        {
+          "Status": "no_data",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ],
+      "Oxidizing": [
+        {
+          "Material": "R1",
+          "Assessment": "The substance or mixture is not classified as oxidizing."
+        },
+        {
+          "Material": "R2 (C)/SR (C)",
+          "Assessment": "The substance or mixture is not classified as oxidizing."
+        }
+      ]
+    },
+    "Explosiveness": {
+      "Explosiveness": [
+        {
+          "Material": "R1",
+          "Assessment": "Not explosive"
+        },
+        {
+          "Material": "R2 (C)/SR (C)",
+          "Assessment": "Not explosive"
+        }
+      ]
+    }
+  }
+}

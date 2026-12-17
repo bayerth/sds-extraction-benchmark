@@ -1,0 +1,1 @@
+Use section 7 only. Keep safe handling, storage, incompatibilities, hygiene, fire/explosion prevention and end uses. Preserve combined handling/storage paragraphs under Handling_and_Storage. Do not split out hygiene or other advice merely by interpreting an unheaded sentence.

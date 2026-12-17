@@ -1,0 +1,24 @@
+{
+  "World_Accidental_Release_Measures": {
+    "Personal_Precautions": [
+      {
+        "Source_Headings": [
+          "Personal Precautions, Protective Equipment and Emergency Procedures"
+        ],
+        "Text": [
+          "Wear appropriate PPE for the size and nature of the spill. As a general rule, wear safety glasses and gloves."
+        ]
+      }
+    ],
+    "Cleaning_Up": [
+      {
+        "Source_Headings": [
+          "Cleanup and Containment Methods and Materials"
+        ],
+        "Text": [
+          "Collect liquid and dilute with water. Neutralize with dilute acid solutions. Release to drain if local regulations allow. For larger spills, absorb with suitable material (vermiculite, clay, etc.). Collect the solid residue and save for disposal."
+        ]
+      }
+    ]
+  }
+}

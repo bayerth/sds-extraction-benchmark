@@ -1,0 +1,49 @@
+{
+  "Identifiers": {
+    "Names": [
+      {
+        "Type": "Product_Name",
+        "Name": "Gasoline Reformulated with Ethanol",
+        "Language": "en",
+        "Sequence": 1
+      },
+      {
+        "Type": "Alternative_Name",
+        "Name": "Arizona Clean Burning Gasoline (CBG) (All Grades)",
+        "Language": "en",
+        "Sequence": 2
+      },
+      {
+        "Type": "Alternative_Name",
+        "Name": "CARB Gasoline with Ethanol (All Grades)",
+        "Language": "en",
+        "Sequence": 3
+      },
+      {
+        "Type": "Alternative_Name",
+        "Name": "CBNV (All Grades)",
+        "Language": "en",
+        "Sequence": 4
+      },
+      {
+        "Type": "Alternative_Name",
+        "Name": "Conventional Unleaded Gasoline with Ethanol (All Grades)",
+        "Language": "en",
+        "Sequence": 5
+      },
+      {
+        "Type": "Alternative_Name",
+        "Name": "Reformulated Gasoline with Ethanol (All Grades)",
+        "Language": "en",
+        "Sequence": 6
+      }
+    ],
+    "Numbers": [
+      {
+        "Type": "Product_Number",
+        "Number": "723433",
+        "Sequence": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "object",
+  "properties": {
+    "Identifiers": {
+      "type": "object",
+      "properties": {
+        "Names": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "Type": {"type": "string"},
+              "Legal_Area": {"type": ["string", "null"]},
+              "Language": {"type": ["string", "null"]},
+              "Name": {"type": "string"},
+              "Sequence": {"type": "integer"}
+            }
+          }
+        },
+        "Numbers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "Type": {"type": "string"},
+              "Legal_Area": {"type": ["string", "null"]},
+              "Number": {"type": "string"},
+              "Sequence": {"type": "integer"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

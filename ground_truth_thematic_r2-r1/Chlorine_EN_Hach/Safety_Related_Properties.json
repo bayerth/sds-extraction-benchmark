@@ -1,0 +1,43 @@
+{
+  "Safety_Related_Properties": {
+    "Flammability": {
+      "Upper_Explosion_Limit": [
+        {
+          "Status": "no_data"
+        }
+      ],
+      "Lower_Explosion_Limit": [
+        {
+          "Status": "no_data"
+        }
+      ],
+      "Flash_Point": [
+        {
+          "Status": "no_data"
+        }
+      ],
+      "Auto_Ignition_Temperature": [
+        {
+          "Status": "no_data"
+        }
+      ]
+    },
+    "Reaction_and_Stability": {
+      "Thermal_Decomposition_Temperature": [
+        {
+          "Status": "no_data"
+        }
+      ],
+      "Oxidizing": [
+        {
+          "Status": "no_data"
+        }
+      ],
+      "Corrosion_of_Metals": [
+        {
+          "Assessment": "Classified as corrosive to metal according to GHS criteria. Steel Corrosion Rate 0.9144 mm/yr / 0.036 in/yr. Aluminum Corrosion Rate 754.63 mm/yr / 29.71 in/yr."
+        }
+      ]
+    }
+  }
+}

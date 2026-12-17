@@ -1,0 +1,106 @@
+scope,kind,fixed,left,right,metric,doc,theme,a,b,delta
+11,Prompt,Carbon / Text,SS,ZS,fact,SDS_Sodium_EN_Ricca,World_Handling_and_Storage,0.0,100.0,-100.0
+11,Prompt,Carbon / Text,CoT,ZS,fact,SDS_Sodium_EN_Ricca,World_Firefighting_Measures,100.0,66.66666666666667,33.33333333333333
+11,Prompt,Carbon / Text,CoT,SS,fact,SDS_Sodium_EN_Ricca,World_Handling_and_Storage,100.0,0.0,100.0
+11,Prompt,Carbon / Images,SS,ZS,fact,SDS_Sodium_EN_Ricca,World_Handling_and_Storage,0.0,100.0,-100.0
+11,Prompt,Carbon / Images,CoT,ZS,fact,SDS_EthanolBio_EN_Roche,World_GHS_Labeling,66.66666666666667,100.0,-33.33333333333333
+11,Prompt,Carbon / Images,CoT,SS,fact,SDS_Sodium_EN_Ricca,World_Handling_and_Storage,100.0,0.0,100.0
+11,Input,Carbon / ZS,Images,Text,fact,SDS_EthanolBio_EN_Roche,World_GHS_Labeling,100.0,66.66666666666667,33.33333333333333
+11,Input,Carbon / SS,Images,Text,fact,SDS_Acetone_DE-EN_Roth_T906,World_Handling_and_Storage,94.44444444444444,27.77777777777778,66.66666666666666
+11,Input,Carbon / CoT,Images,Text,fact,SDS_Gasoline_EN_Phillips,World_GHS_Classification,67.6470588235294,94.11764705882354,-26.47058823529413
+11,Prompt,Sol / Text,SS,ZS,fact,SDS_Sodium_EN_Ricca,World_Personal_Protection_Measures,66.66666666666667,100.0,-33.33333333333333
+11,Prompt,Sol / Text,CoT,ZS,fact,SDS_Acetone_DE-EN_Roth_T906,World_GHS_Classification,90.9090909090909,7.142857142857143,83.76623376623377
+11,Prompt,Sol / Text,CoT,SS,fact,SDS_Acetone_DE-EN_Roth_T906,World_GHS_Classification,90.9090909090909,7.6923076923076925,83.21678321678321
+11,Prompt,Sol / Images,SS,ZS,fact,SDS_EthanolBio_EN_Roche,World_Personal_Protection_Measures,0.0,100.0,-100.0
+11,Prompt,Sol / Images,CoT,ZS,fact,SDS_EthanolBio_EN_Roche,World_Personal_Protection_Measures,0.0,100.0,-100.0
+11,Prompt,Sol / Images,CoT,SS,fact,SDS_ecovio_PS1606_DE_BASF,World_Firefighting_Measures,76.92307692307692,46.15384615384615,30.769230769230766
+11,Input,Sol / ZS,Images,Text,fact,SDS_SULFURIC_EN_Univar,World_GHS_Classification,100.0,70.58823529411765,29.411764705882348
+11,Input,Sol / SS,Images,Text,fact,SDS_EthanolBio_EN_Roche,World_Personal_Protection_Measures,0.0,100.0,-100.0
+11,Input,Sol / CoT,Images,Text,fact,SDS_EthanolBio_EN_Roche,World_Personal_Protection_Measures,0.0,100.0,-100.0
+11,Prompt,31B / Text,SS,ZS,fact,SDS_Acetone_DE-EN_Roth_T906,World_Handling_and_Storage,27.77777777777778,100.0,-72.22222222222223
+11,Prompt,31B / Text,CoT,ZS,fact,SDS_Sodium_EN_Ricca,Safety_Related_Properties,76.19047619047619,10.0,66.19047619047619
+11,Prompt,31B / Text,CoT,SS,fact,SDS_Acetone_DE-EN_Roth_T906,World_Handling_and_Storage,100.0,27.77777777777778,72.22222222222223
+11,Prompt,31B / Images,SS,ZS,fact,SDS_CarbonDioxide_EN_Linde,World_Handling_and_Storage,20.0,92.5,-72.5
+11,Prompt,31B / Images,CoT,ZS,fact,SDS_Gasoline_EN_Phillips,World_Firefighting_Measures,54.83870967741935,96.875,-42.03629032258065
+11,Prompt,31B / Images,CoT,SS,fact,SDS_Acetone_DE-EN_Roth_T906,World_Handling_and_Storage,97.29729729729729,27.77777777777778,69.51951951951952
+11,Input,31B / ZS,Images,Text,fact,SDS_Sodium_EN_Ricca,Safety_Related_Properties,66.66666666666667,10.0,56.66666666666667
+11,Input,31B / SS,Images,Text,fact,SDS_Acetone_DE-EN_Roth_T906,World_GHS_Classification,90.9090909090909,9.523809523809524,81.38528138528139
+11,Input,31B / CoT,Images,Text,fact,SDS_Sodium_EN_Ricca,World_GHS_Classification,57.142857142857146,100.0,-42.857142857142854
+11,Prompt,Qwen4 lokal / Text,SS,ZS,fact,SDS_ecovio_PS1606_DE_BASF,World_GHS_Labeling,100.0,40.0,60.0
+11,Prompt,Qwen4 lokal / Text,CoT,ZS,fact,SDS_EthanolBio_EN_Roche,Physical_Chemical_Properties,0.0,95.45454545454545,-95.45454545454545
+11,Prompt,Qwen4 lokal / Text,CoT,SS,fact,SDS_EthanolBio_EN_Roche,Physical_Chemical_Properties,0.0,96.96969696969697,-96.96969696969697
+11,Prompt,Qwen4 lokal / Images,SS,ZS,fact,SDS_SULFURIC_EN_Univar,World_Firefighting_Measures,100.0,0.0,100.0
+11,Prompt,Qwen4 lokal / Images,CoT,ZS,fact,SDS_EthanolBio_EN_Roche,Physical_Chemical_Properties,98.4375,0.0,98.4375
+11,Prompt,Qwen4 lokal / Images,CoT,SS,fact,SDS_EthanolBio_EN_Roche,Physical_Chemical_Properties,98.4375,0.0,98.4375
+11,Input,Qwen4 lokal / ZS,Images,Text,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Input,Qwen4 lokal / SS,Images,Text,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Input,Qwen4 lokal / CoT,Images,Text,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Prompt,E4B / Text,SS,ZS,fact,SDS_Loctite406_DE_Henkel,World_Accidental_Release_Measures,20.0,100.0,-80.0
+11,Prompt,E4B / Text,CoT,ZS,fact,SDS_Acetone_DE-EN_Roth_T906,World_First_Aid_Measures,0.0,94.73684210526316,-94.73684210526316
+11,Prompt,E4B / Text,CoT,SS,fact,SDS_Acetone_DE-EN_Roth_T906,World_First_Aid_Measures,0.0,100.0,-100.0
+11,Prompt,E4B / Images,SS,ZS,fact,SDS_Gasoline_EN_Phillips,Identifiers,22.22222222222222,100.0,-77.77777777777777
+11,Prompt,E4B / Images,CoT,ZS,fact,SDS_Acetone_DE-EN_Roth_T906,DE_TRGS_510_Storage_class,0.0,100.0,-100.0
+11,Prompt,E4B / Images,CoT,SS,fact,SDS_Acetone_DE-EN_Roth_T906,DE_TRGS_510_Storage_class,0.0,100.0,-100.0
+11,Input,E4B / ZS,Images,Text,fact,SDS_CarbonDioxide_EN_Linde,DE_TRGS_510_Storage_class,9.523809523809524,100.0,-90.47619047619048
+11,Input,E4B / SS,Images,Text,fact,SDS_CarbonDioxide_EN_Linde,DE_TRGS_510_Storage_class,0.0,100.0,-100.0
+11,Input,E4B / CoT,Images,Text,fact,SDS_Acetone_DE-EN_Roth_T906,DE_TRGS_510_Storage_class,0.0,100.0,-100.0
+11,Model,Text ZS,Carbon,Sol,fact,SDS_Acetone_DE-EN_Roth_T906,World_GHS_Classification,71.42857142857143,7.142857142857143,64.28571428571429
+11,Model,Text ZS,Carbon,31B,fact,SDS_Sodium_EN_Ricca,Safety_Related_Properties,76.19047619047619,10.0,66.19047619047619
+11,Model,Text ZS,Carbon,Qwen4 lokal,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,98.76543209876543,0.0,98.76543209876543
+11,Model,Text ZS,Carbon,E4B,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,98.76543209876543,0.0,98.76543209876543
+11,Model,Text ZS,Sol,31B,fact,SDS_Acetone_DE-EN_Roth_T906,World_GHS_Classification,7.142857142857143,70.0,-62.857142857142854
+11,Model,Text ZS,Sol,Qwen4 lokal,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Model,Text ZS,Sol,E4B,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Model,Text ZS,31B,Qwen4 lokal,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Model,Text ZS,31B,E4B,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Model,Text ZS,Qwen4 lokal,E4B,fact,SDS_CarbonDioxide_EN_Linde,World_Handling_and_Storage,100.0,9.195402298850574,90.80459770114942
+11,Model,Text SS,Carbon,Sol,fact,SDS_Sodium_EN_Ricca,World_Handling_and_Storage,0.0,100.0,-100.0
+11,Model,Text SS,Carbon,31B,fact,SDS_Sodium_EN_Ricca,World_Handling_and_Storage,0.0,100.0,-100.0
+11,Model,Text SS,Carbon,Qwen4 lokal,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Model,Text SS,Carbon,E4B,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Model,Text SS,Sol,31B,fact,SDS_Acetone_DE-EN_Roth_T906,World_Handling_and_Storage,100.0,27.77777777777778,72.22222222222223
+11,Model,Text SS,Sol,Qwen4 lokal,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Model,Text SS,Sol,E4B,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Model,Text SS,31B,Qwen4 lokal,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Model,Text SS,31B,E4B,fact,SDS_EthanolBio_EN_Roche,Physical_Chemical_Properties,100.0,0.0,100.0
+11,Model,Text SS,Qwen4 lokal,E4B,fact,SDS_SULFURIC_EN_Univar,Safety_Related_Properties,100.0,0.0,100.0
+11,Model,Text CoT,Carbon,Sol,fact,SDS_Acetone_DE-EN_Roth_T906,World_GHS_Classification,50.0,90.9090909090909,-40.90909090909091
+11,Model,Text CoT,Carbon,31B,fact,SDS_Piryt_EN_AkzoNobel,World_Accidental_Release_Measures,100.0,26.666666666666668,73.33333333333333
+11,Model,Text CoT,Carbon,Qwen4 lokal,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,98.76543209876543,0.0,98.76543209876543
+11,Model,Text CoT,Carbon,E4B,fact,SDS_Acetone_DE-EN_Roth_T906,World_First_Aid_Measures,100.0,0.0,100.0
+11,Model,Text CoT,Sol,31B,fact,SDS_EthanolBio_EN_Roche,World_Personal_Protection_Measures,100.0,50.0,50.0
+11,Model,Text CoT,Sol,Qwen4 lokal,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Model,Text CoT,Sol,E4B,fact,SDS_Acetone_DE-EN_Roth_T906,World_First_Aid_Measures,100.0,0.0,100.0
+11,Model,Text CoT,31B,Qwen4 lokal,fact,SDS_EthanolBio_EN_Roche,Physical_Chemical_Properties,100.0,0.0,100.0
+11,Model,Text CoT,31B,E4B,fact,SDS_Acetone_DE-EN_Roth_T906,World_First_Aid_Measures,100.0,0.0,100.0
+11,Model,Text CoT,Qwen4 lokal,E4B,fact,SDS_Acetone_DE-EN_Roth_T906,World_First_Aid_Measures,100.0,0.0,100.0
+11,Model,Images ZS,Carbon,Sol,fact,SDS_Acetone_DE-EN_Roth_T906,World_GHS_Classification,46.666666666666664,6.896551724137931,39.770114942528735
+11,Model,Images ZS,Carbon,31B,fact,SDS_EthanolBio_EN_Roche,World_Personal_Protection_Measures,100.0,50.0,50.0
+11,Model,Images ZS,Carbon,Qwen4 lokal,fact,SDS_SULFURIC_EN_Univar,World_Firefighting_Measures,100.0,0.0,100.0
+11,Model,Images ZS,Carbon,E4B,fact,SDS_Loctite406_DE_Henkel,World_GHS_Classification,100.0,0.0,100.0
+11,Model,Images ZS,Sol,31B,fact,SDS_Acetone_DE-EN_Roth_T906,World_GHS_Classification,6.896551724137931,60.869565217391305,-53.973013493253376
+11,Model,Images ZS,Sol,Qwen4 lokal,fact,SDS_SULFURIC_EN_Univar,World_Firefighting_Measures,100.0,0.0,100.0
+11,Model,Images ZS,Sol,E4B,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Model,Images ZS,31B,Qwen4 lokal,fact,SDS_EthanolBio_EN_Roche,Physical_Chemical_Properties,89.55223880597015,0.0,89.55223880597015
+11,Model,Images ZS,31B,E4B,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Model,Images ZS,Qwen4 lokal,E4B,fact,SDS_EthanolBio_EN_Roche,Safety_Related_Properties,100.0,0.0,100.0
+11,Model,Images SS,Carbon,Sol,fact,SDS_EthanolBio_EN_Roche,World_Personal_Protection_Measures,100.0,0.0,100.0
+11,Model,Images SS,Carbon,31B,fact,SDS_Sodium_EN_Ricca,World_Handling_and_Storage,0.0,100.0,-100.0
+11,Model,Images SS,Carbon,Qwen4 lokal,fact,SDS_Sodium_EN_Ricca,World_Handling_and_Storage,0.0,100.0,-100.0
+11,Model,Images SS,Carbon,E4B,fact,SDS_CarbonDioxide_EN_Linde,DE_TRGS_510_Storage_class,100.0,0.0,100.0
+11,Model,Images SS,Sol,31B,fact,SDS_Acetone_DE-EN_Roth_T906,World_GHS_Classification,7.6923076923076925,90.9090909090909,-83.21678321678321
+11,Model,Images SS,Sol,Qwen4 lokal,fact,SDS_EthanolBio_EN_Roche,Physical_Chemical_Properties,88.27586206896552,0.0,88.27586206896552
+11,Model,Images SS,Sol,E4B,fact,SDS_CarbonDioxide_EN_Linde,DE_TRGS_510_Storage_class,100.0,0.0,100.0
+11,Model,Images SS,31B,Qwen4 lokal,fact,SDS_EthanolBio_EN_Roche,Physical_Chemical_Properties,91.17647058823529,0.0,91.17647058823529
+11,Model,Images SS,31B,E4B,fact,SDS_CarbonDioxide_EN_Linde,DE_TRGS_510_Storage_class,100.0,0.0,100.0
+11,Model,Images SS,Qwen4 lokal,E4B,fact,SDS_CarbonDioxide_EN_Linde,DE_TRGS_510_Storage_class,100.0,0.0,100.0
+11,Model,Images CoT,Carbon,Sol,fact,SDS_EthanolBio_EN_Roche,World_Personal_Protection_Measures,100.0,0.0,100.0
+11,Model,Images CoT,Carbon,31B,fact,SDS_Gasoline_EN_Phillips,World_Handling_and_Storage,100.0,49.523809523809526,50.476190476190474
+11,Model,Images CoT,Carbon,Qwen4 lokal,fact,SDS_EthanolBio_EN_Roche,World_Personal_Protection_Measures,100.0,46.15384615384615,53.84615384615385
+11,Model,Images CoT,Carbon,E4B,fact,SDS_Acetone_DE-EN_Roth_T906,DE_TRGS_510_Storage_class,100.0,0.0,100.0
+11,Model,Images CoT,Sol,31B,fact,SDS_Sodium_EN_Ricca,World_Personal_Protection_Measures,100.0,33.333333333333336,66.66666666666666
+11,Model,Images CoT,Sol,Qwen4 lokal,fact,SDS_Sodium_EN_Ricca,World_Personal_Protection_Measures,100.0,33.333333333333336,66.66666666666666
+11,Model,Images CoT,Sol,E4B,fact,SDS_Acetone_DE-EN_Roth_T906,DE_TRGS_510_Storage_class,100.0,0.0,100.0
+11,Model,Images CoT,31B,Qwen4 lokal,fact,SDS_Acetone_DE-EN_Roth_T906,World_GHS_Labeling,51.851851851851855,100.0,-48.148148148148145
+11,Model,Images CoT,31B,E4B,fact,SDS_Acetone_DE-EN_Roth_T906,DE_TRGS_510_Storage_class,100.0,0.0,100.0
+11,Model,Images CoT,Qwen4 lokal,E4B,fact,SDS_Acetone_DE-EN_Roth_T906,DE_TRGS_510_Storage_class,100.0,0.0,100.0

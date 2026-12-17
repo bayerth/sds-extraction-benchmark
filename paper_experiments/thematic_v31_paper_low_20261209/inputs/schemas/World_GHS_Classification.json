@@ -1,0 +1,63 @@
+{
+  "type": "object",
+  "properties": {
+    "World_GHS_Classification": {
+      "type": "object",
+      "properties": {
+        "Hazardous_Definition": {"type": "array", "items": {"type": "string"}},
+        "Classification": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "Hazard_Class": {"type": "string"},
+              "Hazard_Category": {"type": "string"},
+              "Route_of_Exposure": {"type": ["string", "null"]},
+              "Hazard_Statements": {"type": "string"},
+              "Target_Organs": {"type": ["string", "null"]},
+              "Classification_Procedure": {"type": ["string", "null"]},
+              "Regulatory_Additional_Information": {"type": ["string", "null"]},
+              "Additional_Statement": {"type": ["string", "null"]}
+            }
+          }
+        }
+      }
+    },
+    "Acute_Toxicity_Estimation": {
+      "type": "object",
+      "properties": {
+        "Oral": {
+          "type": "object",
+          "properties": {
+            "Value": {"type": ["string", "null"]},
+            "Unit": {"type": ["string", "null"]},
+            "Method": {"type": ["string", "null"]}
+          }
+        },
+        "Inhalation": {
+          "type": "object",
+          "properties": {
+            "Value": {"type": ["string", "null"]},
+            "Unit": {"type": ["string", "null"]},
+            "Method": {"type": ["string", "null"]},
+            "Test_Atmosphere": {"type": ["string", "null"]}
+          }
+        },
+        "Dermal": {
+          "type": "object",
+          "properties": {
+            "Value": {"type": ["string", "null"]},
+            "Unit": {"type": ["string", "null"]},
+            "Method": {"type": ["string", "null"]}
+          }
+        }
+      }
+    },
+    "Notes": {
+      "type": "object",
+      "properties": {
+        "Comments": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

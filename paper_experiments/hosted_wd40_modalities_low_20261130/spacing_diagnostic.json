@@ -1,0 +1,1315 @@
+{
+  "status": "diagnostic_only_not_official",
+  "source_data_changed": false,
+  "gt_changed": false,
+  "cases": [
+    {
+      "case": "opus55_pymupdf4llm_few-shot_11",
+      "slug": "opus55",
+      "section": "11_TOXICOLOGICAL_INFORMATION",
+      "changed_cells": 0,
+      "changes": [],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "WV": 18,
+        "exact_matches": 3,
+        "missing_fields": 220,
+        "missing_empty_fields": 157,
+        "fact_tp": 102,
+        "fact_fp": 37,
+        "fact_fn": 97,
+        "TN": 79,
+        "TP": 101,
+        "missing_records": 20,
+        "FN": 223,
+        "complete_records": 8,
+        "matched_records": 18,
+        "reordered_records": 18,
+        "ambiguous_records": 0,
+        "FP": 12
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "WV": 18,
+        "exact_matches": 3,
+        "missing_fields": 220,
+        "missing_empty_fields": 157,
+        "fact_tp": 102,
+        "fact_fp": 37,
+        "fact_fn": 97,
+        "TN": 79,
+        "TP": 101,
+        "missing_records": 20,
+        "FN": 223,
+        "complete_records": 8,
+        "matched_records": 18,
+        "reordered_records": 18,
+        "ambiguous_records": 0,
+        "FP": 12
+      },
+      "official_fact_f1": 0.37735849056603776,
+      "diagnostic_fact_f1": 0.37735849056603776
+    },
+    {
+      "case": "opus55_pymupdf4llm_few-shot_12",
+      "slug": "opus55",
+      "section": "12_ECOLOGICAL_INFORMATION",
+      "changed_cells": 0,
+      "changes": [],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 35,
+        "exact_matches": 70,
+        "missing_fields": 28,
+        "missing_empty_fields": 8,
+        "fact_tp": 60,
+        "fact_fp": 63,
+        "fact_fn": 48,
+        "matched_records": 13,
+        "reordered_records": 1,
+        "ambiguous_records": 3,
+        "TN": 18,
+        "WV": 7,
+        "TP": 58,
+        "complete_records": 0,
+        "FP": 35,
+        "missing_records": 4,
+        "extra_records": 6,
+        "misplaced_record_candidates": 1
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 35,
+        "exact_matches": 70,
+        "missing_fields": 28,
+        "missing_empty_fields": 8,
+        "fact_tp": 60,
+        "fact_fp": 63,
+        "fact_fn": 48,
+        "matched_records": 13,
+        "reordered_records": 1,
+        "ambiguous_records": 3,
+        "TN": 18,
+        "WV": 7,
+        "TP": 58,
+        "complete_records": 0,
+        "FP": 35,
+        "missing_records": 4,
+        "extra_records": 6,
+        "misplaced_record_candidates": 1
+      },
+      "official_fact_f1": 0.3252032520325203,
+      "diagnostic_fact_f1": 0.3252032520325203
+    },
+    {
+      "case": "opus55_pymupdf4llm_single-shot-de_11",
+      "slug": "opus55",
+      "section": "11_TOXICOLOGICAL_INFORMATION",
+      "changed_cells": 0,
+      "changes": [],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "WV": 20,
+        "exact_matches": 2,
+        "missing_fields": 220,
+        "missing_empty_fields": 157,
+        "fact_tp": 100,
+        "fact_fp": 38,
+        "fact_fn": 99,
+        "TN": 80,
+        "missing_records": 20,
+        "FN": 223,
+        "complete_records": 9,
+        "matched_records": 18,
+        "reordered_records": 18,
+        "ambiguous_records": 0,
+        "TP": 99,
+        "FP": 11
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "WV": 20,
+        "exact_matches": 2,
+        "missing_fields": 220,
+        "missing_empty_fields": 157,
+        "fact_tp": 100,
+        "fact_fp": 38,
+        "fact_fn": 99,
+        "TN": 80,
+        "missing_records": 20,
+        "FN": 223,
+        "complete_records": 9,
+        "matched_records": 18,
+        "reordered_records": 18,
+        "ambiguous_records": 0,
+        "TP": 99,
+        "FP": 11
+      },
+      "official_fact_f1": 0.389937106918239,
+      "diagnostic_fact_f1": 0.389937106918239
+    },
+    {
+      "case": "opus55_pymupdf4llm_single-shot-de_12",
+      "slug": "opus55",
+      "section": "12_ECOLOGICAL_INFORMATION",
+      "changed_cells": 7,
+      "changes": [
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Ecotoxicity_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Ecotoxicity_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Ecotoxicity_Results/2/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/2/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/3/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        }
+      ],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 60,
+        "exact_matches": 54,
+        "missing_fields": 56,
+        "missing_empty_fields": 24,
+        "fact_tp": 53,
+        "fact_fp": 67,
+        "fact_fn": 55,
+        "missing_records": 8,
+        "complete_records": 0,
+        "matched_records": 9,
+        "reordered_records": 0,
+        "ambiguous_records": 0,
+        "TP": 51,
+        "FP": 42,
+        "TN": 3,
+        "WV": 4,
+        "extra_records": 10,
+        "PC": 1,
+        "misplaced_record_candidates": 1
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 42,
+        "exact_matches": 69,
+        "missing_fields": 35,
+        "missing_empty_fields": 12,
+        "fact_tp": 56,
+        "fact_fp": 64,
+        "fact_fn": 52,
+        "matched_records": 12,
+        "reordered_records": 0,
+        "ambiguous_records": 3,
+        "TN": 15,
+        "WV": 7,
+        "TP": 54,
+        "complete_records": 0,
+        "FP": 36,
+        "missing_records": 5,
+        "extra_records": 7,
+        "PC": 1,
+        "misplaced_record_candidates": 1
+      },
+      "official_fact_f1": 0.3025210084033613,
+      "diagnostic_fact_f1": 0.3025210084033613
+    },
+    {
+      "case": "opus55_pymupdf4llm_zero-shot_11",
+      "slug": "opus55",
+      "section": "11_TOXICOLOGICAL_INFORMATION",
+      "changed_cells": 3,
+      "changes": [
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/2/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        }
+      ],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "WV": 18,
+        "exact_matches": 3,
+        "missing_fields": 220,
+        "missing_empty_fields": 157,
+        "fact_tp": 104,
+        "fact_fp": 49,
+        "fact_fn": 95,
+        "TN": 77,
+        "TP": 101,
+        "missing_records": 20,
+        "FN": 223,
+        "complete_records": 6,
+        "matched_records": 18,
+        "reordered_records": 18,
+        "ambiguous_records": 0,
+        "FP": 26,
+        "extra_records": 3
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "WV": 18,
+        "exact_matches": 36,
+        "missing_fields": 187,
+        "missing_empty_fields": 136,
+        "fact_tp": 116,
+        "fact_fp": 37,
+        "fact_fn": 83,
+        "TN": 98,
+        "TP": 113,
+        "matched_records": 21,
+        "reordered_records": 18,
+        "ambiguous_records": 0,
+        "complete_records": 9,
+        "missing_records": 17,
+        "FN": 190,
+        "FP": 14
+      },
+      "official_fact_f1": 0.32098765432098764,
+      "diagnostic_fact_f1": 0.35802469135802467
+    },
+    {
+      "case": "opus55_pymupdf4llm_zero-shot_12",
+      "slug": "opus55",
+      "section": "12_ECOLOGICAL_INFORMATION",
+      "changed_cells": 6,
+      "changes": [
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Ecotoxicity_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Ecotoxicity_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Ecotoxicity_Results/2/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/2/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        }
+      ],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "WV": 9,
+        "exact_matches": 54,
+        "missing_fields": 49,
+        "missing_empty_fields": 20,
+        "fact_tp": 55,
+        "fact_fp": 71,
+        "fact_fn": 53,
+        "missing_records": 7,
+        "FN": 49,
+        "complete_records": 0,
+        "matched_records": 10,
+        "reordered_records": 1,
+        "ambiguous_records": 0,
+        "TP": 54,
+        "FP": 37,
+        "TN": 6,
+        "extra_records": 8,
+        "misplaced_record_candidates": 1
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "WV": 12,
+        "exact_matches": 69,
+        "missing_fields": 28,
+        "missing_empty_fields": 8,
+        "fact_tp": 58,
+        "fact_fp": 68,
+        "fact_fn": 50,
+        "matched_records": 13,
+        "reordered_records": 1,
+        "ambiguous_records": 3,
+        "FN": 31,
+        "TN": 18,
+        "TP": 57,
+        "complete_records": 0,
+        "FP": 31,
+        "missing_records": 4,
+        "extra_records": 5,
+        "misplaced_record_candidates": 1
+      },
+      "official_fact_f1": 0.28125,
+      "diagnostic_fact_f1": 0.28125
+    },
+    {
+      "case": "opus55_pymupdf4llm_few-fix-shot_11",
+      "slug": "opus55",
+      "section": "11_TOXICOLOGICAL_INFORMATION",
+      "changed_cells": 3,
+      "changes": [
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/2/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        }
+      ],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 222,
+        "exact_matches": 2,
+        "missing_fields": 220,
+        "missing_empty_fields": 157,
+        "fact_tp": 109,
+        "fact_fp": 26,
+        "fact_fn": 90,
+        "WV": 12,
+        "TN": 91,
+        "missing_records": 20,
+        "complete_records": 17,
+        "matched_records": 18,
+        "reordered_records": 18,
+        "ambiguous_records": 0,
+        "TP": 108,
+        "extra_records": 3,
+        "FP": 9
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 192,
+        "exact_matches": 32,
+        "missing_fields": 187,
+        "missing_empty_fields": 136,
+        "fact_tp": 118,
+        "fact_fp": 17,
+        "fact_fn": 81,
+        "WV": 12,
+        "TN": 112,
+        "matched_records": 21,
+        "reordered_records": 18,
+        "ambiguous_records": 0,
+        "TP": 117,
+        "complete_records": 17,
+        "missing_records": 17
+      },
+      "official_fact_f1": 0.5394736842105263,
+      "diagnostic_fact_f1": 0.5394736842105263
+    },
+    {
+      "case": "opus55_pymupdf4llm_few-fix-shot_12",
+      "slug": "opus55",
+      "section": "12_ECOLOGICAL_INFORMATION",
+      "changed_cells": 0,
+      "changes": [],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 123,
+        "exact_matches": 0,
+        "missing_fields": 119,
+        "missing_empty_fields": 35,
+        "fact_tp": 0,
+        "fact_fp": 115,
+        "fact_fn": 108,
+        "missing_records": 17,
+        "complete_records": 0,
+        "extra_records": 19,
+        "FP": 89,
+        "WV": 4,
+        "misplaced_record_candidates": 1
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 123,
+        "exact_matches": 0,
+        "missing_fields": 119,
+        "missing_empty_fields": 35,
+        "fact_tp": 0,
+        "fact_fp": 115,
+        "fact_fn": 108,
+        "missing_records": 17,
+        "complete_records": 0,
+        "extra_records": 19,
+        "FP": 89,
+        "WV": 4,
+        "misplaced_record_candidates": 1
+      },
+      "official_fact_f1": 0.0,
+      "diagnostic_fact_f1": 0.0
+    },
+    {
+      "case": "luna_pymupdf4llm_few-shot_11",
+      "slug": "luna",
+      "section": "11_TOXICOLOGICAL_INFORMATION",
+      "changed_cells": 13,
+      "changes": [
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/2/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/3/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/4/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/5/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/6/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/7/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/8/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/9/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/10/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/11/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/12/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        }
+      ],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 189,
+        "exact_matches": 239,
+        "missing_fields": 176,
+        "missing_empty_fields": 125,
+        "fact_tp": 121,
+        "fact_fp": 46,
+        "fact_fn": 78,
+        "TN": 120,
+        "TP": 119,
+        "PC": 1,
+        "missing_records": 16,
+        "complete_records": 18,
+        "matched_records": 22,
+        "reordered_records": 0,
+        "ambiguous_records": 0,
+        "FP": 45,
+        "WV": 1,
+        "extra_records": 13
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 46,
+        "exact_matches": 382,
+        "missing_fields": 33,
+        "missing_empty_fields": 24,
+        "fact_tp": 163,
+        "fact_fp": 4,
+        "fact_fn": 36,
+        "TN": 221,
+        "TP": 161,
+        "PC": 1,
+        "matched_records": 35,
+        "reordered_records": 0,
+        "ambiguous_records": 0,
+        "complete_records": 31,
+        "FP": 3,
+        "WV": 1,
+        "missing_records": 3
+      },
+      "official_fact_f1": 0.5562913907284768,
+      "diagnostic_fact_f1": 0.7284768211920529
+    },
+    {
+      "case": "luna_pymupdf4llm_few-shot_12",
+      "slug": "luna",
+      "section": "12_ECOLOGICAL_INFORMATION",
+      "changed_cells": 1,
+      "changes": [
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        }
+      ],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 51,
+        "exact_matches": 8,
+        "missing_fields": 49,
+        "missing_empty_fields": 21,
+        "fact_tp": 70,
+        "fact_fp": 52,
+        "fact_fn": 38,
+        "missing_records": 7,
+        "complete_records": 0,
+        "matched_records": 10,
+        "reordered_records": 9,
+        "ambiguous_records": 0,
+        "TP": 56,
+        "FP": 29,
+        "WV": 5,
+        "TN": 5,
+        "extra_records": 4,
+        "PC": 1,
+        "misplaced_record_candidates": 0
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 51,
+        "exact_matches": 8,
+        "missing_fields": 49,
+        "missing_empty_fields": 21,
+        "fact_tp": 70,
+        "fact_fp": 52,
+        "fact_fn": 38,
+        "missing_records": 7,
+        "complete_records": 0,
+        "matched_records": 10,
+        "reordered_records": 9,
+        "ambiguous_records": 0,
+        "TP": 56,
+        "FP": 29,
+        "WV": 5,
+        "TN": 5,
+        "extra_records": 4,
+        "PC": 1,
+        "misplaced_record_candidates": 0
+      },
+      "official_fact_f1": 0.5076923076923077,
+      "diagnostic_fact_f1": 0.5076923076923077
+    },
+    {
+      "case": "luna_pymupdf4llm_single-shot-de_11",
+      "slug": "luna",
+      "section": "11_TOXICOLOGICAL_INFORMATION",
+      "changed_cells": 14,
+      "changes": [
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/2/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/3/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/4/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/5/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/6/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/7/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/8/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/9/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/10/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/11/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/12/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/35/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        }
+      ],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 178,
+        "exact_matches": 241,
+        "missing_fields": 165,
+        "missing_empty_fields": 117,
+        "fact_tp": 123,
+        "fact_fp": 47,
+        "fact_fn": 76,
+        "TN": 130,
+        "PC": 1,
+        "missing_records": 15,
+        "complete_records": 21,
+        "matched_records": 23,
+        "reordered_records": 1,
+        "ambiguous_records": 0,
+        "TP": 122,
+        "WV": 1,
+        "FP": 46,
+        "extra_records": 14
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 24,
+        "exact_matches": 395,
+        "missing_fields": 11,
+        "missing_empty_fields": 8,
+        "fact_tp": 168,
+        "fact_fp": 2,
+        "fact_fn": 31,
+        "TN": 239,
+        "PC": 1,
+        "matched_records": 37,
+        "reordered_records": 1,
+        "ambiguous_records": 0,
+        "TP": 167,
+        "complete_records": 35,
+        "WV": 1,
+        "FP": 1,
+        "missing_records": 1
+      },
+      "official_fact_f1": 0.5827814569536424,
+      "diagnostic_fact_f1": 0.7682119205298014
+    },
+    {
+      "case": "luna_pymupdf4llm_single-shot-de_12",
+      "slug": "luna",
+      "section": "12_ECOLOGICAL_INFORMATION",
+      "changed_cells": 6,
+      "changes": [
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Ecotoxicity_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Ecotoxicity_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Ecotoxicity_Results/2/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/4/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        }
+      ],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "PC": 2,
+        "exact_matches": 54,
+        "missing_fields": 49,
+        "missing_empty_fields": 21,
+        "fact_tp": 61,
+        "fact_fp": 73,
+        "fact_fn": 47,
+        "missing_records": 7,
+        "FN": 52,
+        "complete_records": 0,
+        "matched_records": 10,
+        "reordered_records": 1,
+        "ambiguous_records": 0,
+        "TP": 55,
+        "FP": 48,
+        "WV": 4,
+        "TN": 5,
+        "extra_records": 11,
+        "misplaced_record_candidates": 0
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "PC": 2,
+        "exact_matches": 69,
+        "missing_fields": 28,
+        "missing_empty_fields": 9,
+        "fact_tp": 64,
+        "fact_fp": 70,
+        "fact_fn": 44,
+        "matched_records": 13,
+        "reordered_records": 1,
+        "ambiguous_records": 3,
+        "FN": 34,
+        "TN": 17,
+        "WV": 7,
+        "TP": 58,
+        "complete_records": 0,
+        "FP": 42,
+        "missing_records": 4,
+        "extra_records": 8,
+        "misplaced_record_candidates": 0
+      },
+      "official_fact_f1": 0.3875968992248062,
+      "diagnostic_fact_f1": 0.3875968992248062
+    },
+    {
+      "case": "luna_pymupdf4llm_zero-shot_11",
+      "slug": "luna",
+      "section": "11_TOXICOLOGICAL_INFORMATION",
+      "changed_cells": 15,
+      "changes": [
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/2/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/3/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/4/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/5/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/6/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/7/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/8/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/9/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/10/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/11/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/12/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/35/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/36/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        }
+      ],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 179,
+        "exact_matches": 250,
+        "missing_fields": 165,
+        "missing_empty_fields": 117,
+        "fact_tp": 122,
+        "fact_fp": 52,
+        "fact_fn": 77,
+        "TN": 128,
+        "missing_records": 15,
+        "complete_records": 19,
+        "matched_records": 23,
+        "reordered_records": 0,
+        "ambiguous_records": 0,
+        "TP": 122,
+        "FP": 51,
+        "WV": 1,
+        "extra_records": 15
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 14,
+        "exact_matches": 415,
+        "missing_fields": 0,
+        "missing_empty_fields": 0,
+        "fact_tp": 170,
+        "fact_fp": 4,
+        "fact_fn": 29,
+        "TN": 245,
+        "matched_records": 38,
+        "reordered_records": 0,
+        "ambiguous_records": 0,
+        "TP": 170,
+        "complete_records": 34,
+        "FP": 3,
+        "WV": 1
+      },
+      "official_fact_f1": 0.5165562913907285,
+      "diagnostic_fact_f1": 0.7152317880794702
+    },
+    {
+      "case": "luna_pymupdf4llm_zero-shot_12",
+      "slug": "luna",
+      "section": "12_ECOLOGICAL_INFORMATION",
+      "changed_cells": 7,
+      "changes": [
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Ecotoxicity_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Ecotoxicity_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Ecotoxicity_Results/2/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/2/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/3/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        }
+      ],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 48,
+        "exact_matches": 62,
+        "missing_fields": 42,
+        "missing_empty_fields": 17,
+        "fact_tp": 61,
+        "fact_fp": 54,
+        "fact_fn": 47,
+        "missing_records": 6,
+        "complete_records": 9,
+        "matched_records": 11,
+        "reordered_records": 2,
+        "ambiguous_records": 0,
+        "TP": 58,
+        "TN": 17,
+        "FP": 41,
+        "WV": 2,
+        "extra_records": 11,
+        "PC": 1,
+        "misplaced_record_candidates": 0
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 48,
+        "exact_matches": 62,
+        "missing_fields": 42,
+        "missing_empty_fields": 17,
+        "fact_tp": 61,
+        "fact_fp": 54,
+        "fact_fn": 47,
+        "missing_records": 6,
+        "complete_records": 9,
+        "matched_records": 11,
+        "reordered_records": 2,
+        "ambiguous_records": 0,
+        "TP": 58,
+        "TN": 17,
+        "FP": 41,
+        "WV": 2,
+        "extra_records": 11,
+        "PC": 1,
+        "misplaced_record_candidates": 0
+      },
+      "official_fact_f1": 0.44,
+      "diagnostic_fact_f1": 0.44
+    },
+    {
+      "case": "luna_pymupdf4llm_few-fix-shot_11",
+      "slug": "luna",
+      "section": "11_TOXICOLOGICAL_INFORMATION",
+      "changed_cells": 14,
+      "changes": [
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/2/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/3/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/4/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/5/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/6/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/7/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/8/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/9/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/10/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/11/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/12/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/11_TOXICOLOGICAL_INFORMATION/Test_Results/35/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        }
+      ],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 177,
+        "exact_matches": 239,
+        "missing_fields": 165,
+        "missing_empty_fields": 117,
+        "fact_tp": 124,
+        "fact_fp": 50,
+        "fact_fn": 75,
+        "TN": 127,
+        "PC": 1,
+        "missing_records": 15,
+        "complete_records": 19,
+        "matched_records": 23,
+        "reordered_records": 1,
+        "ambiguous_records": 0,
+        "TP": 123,
+        "FP": 49,
+        "WV": 1,
+        "extra_records": 14
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 23,
+        "exact_matches": 393,
+        "missing_fields": 11,
+        "missing_empty_fields": 8,
+        "fact_tp": 169,
+        "fact_fp": 5,
+        "fact_fn": 30,
+        "TN": 236,
+        "PC": 1,
+        "matched_records": 37,
+        "reordered_records": 1,
+        "ambiguous_records": 0,
+        "TP": 168,
+        "complete_records": 33,
+        "FP": 4,
+        "WV": 1,
+        "missing_records": 1
+      },
+      "official_fact_f1": 0.5298013245033113,
+      "diagnostic_fact_f1": 0.7152317880794702
+    },
+    {
+      "case": "luna_pymupdf4llm_few-fix-shot_12",
+      "slug": "luna",
+      "section": "12_ECOLOGICAL_INFORMATION",
+      "changed_cells": 5,
+      "changes": [
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Ecotoxicity_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Ecotoxicity_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Ecotoxicity_Results/2/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/0/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        },
+        {
+          "path": "/12_ECOLOGICAL_INFORMATION/Fate_and_Bioaccumulation_Results/1/Substance",
+          "before": "WD-40® MULTI-USE PRODUCT -[Aerosol]",
+          "after": "WD-40® MULTI-USE PRODUCT - [Aerosol]"
+        }
+      ],
+      "official_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 39,
+        "exact_matches": 64,
+        "missing_fields": 35,
+        "missing_empty_fields": 16,
+        "fact_tp": 72,
+        "fact_fp": 20,
+        "fact_fn": 36,
+        "missing_records": 5,
+        "complete_records": 11,
+        "matched_records": 12,
+        "reordered_records": 3,
+        "ambiguous_records": 0,
+        "TP": 67,
+        "TN": 18,
+        "FP": 16,
+        "WV": 1,
+        "extra_records": 5,
+        "PC": 1,
+        "misplaced_record_candidates": 0
+      },
+      "diagnostic_counts": {
+        "evaluated_sections": 1,
+        "section_exact_matches": 0,
+        "FN": 14,
+        "exact_matches": 86,
+        "missing_fields": 7,
+        "missing_empty_fields": 3,
+        "fact_tp": 81,
+        "fact_fp": 11,
+        "fact_fn": 27,
+        "matched_records": 16,
+        "reordered_records": 3,
+        "ambiguous_records": 3,
+        "TN": 31,
+        "WV": 4,
+        "TP": 76,
+        "complete_records": 12,
+        "FP": 4,
+        "missing_records": 1,
+        "extra_records": 1,
+        "PC": 1,
+        "misplaced_record_candidates": 0
+      },
+      "official_fact_f1": 0.6138613861386139,
+      "diagnostic_fact_f1": 0.693069306930693
+    }
+  ]
+}

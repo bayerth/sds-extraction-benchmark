@@ -1,0 +1,30 @@
+id,doc,page,title,note
+SULFURIC_EN_Univar-10-476,SULFURIC_EN_Univar,10,Materialnummern,Die 17 Nummern stehen unter einer eigenen Überschrift. Die drei älteren SDS-Nummern im Absatz darüber bleiben ausgeschlossen.
+SULFURIC_EN_Univar-8-262,SULFURIC_EN_Univar,8,Transport,"DOT, IATA und IMDG nennen jeweils UN1830. Die GT bewahrt alle drei Zuordnungen. Für die primäre Bewertung zählt die Nummer einmal."
+Piryt_EN_AkzoNobel-16-300,Piryt_EN_AkzoNobel,16,MSDS-Nummern,Alle drei Werte gehören zur Zeile „MSDS #“. Die Reihenfolge folgt der sichtbaren Zeile von links nach rechts. Führende Nullen bleiben erhalten.
+Piryt_EN_AkzoNobel-14-156,Piryt_EN_AkzoNobel,14,Transport,"DOT, TDG, Mexico, IMDG und IATA weisen jeweils UN1263 aus. Die fünf Zuordnungen bleiben einzeln abfragbar."
+Gasoline_EN_Phillips-11-72,Gasoline_EN_Phillips,11,SDS-Nummer,Abschnitt 16 bezeichnet 723433 ausdrücklich als SDS-Nummer. In Abschnitt 1 hat dieselbe Ziffernfolge eine zweite Rolle als Produktcode.
+Gasoline_EN_Phillips-1-68,Gasoline_EN_Phillips,1,Produktcode,Der Produktcode aus Abschnitt 1 bleibt neben der gleichlautenden SDS-Nummer aus Abschnitt 16 erhalten.
+Gasoline_EN_Phillips-10-95,Gasoline_EN_Phillips,10,Transport,UN1203 steht ohne Zuordnung zu einer bestimmten Transportvorschrift im SDS. Das Quellenlabel „UN Number“ bleibt erhalten.
+Loctite406_DE_Henkel-11-95,Loctite406_DE_Henkel,11,14.1 · IATA-Nummer,Nur die IATA-Zeile nennt die UN-Nummer 3334. Die Verpackungsausnahme für Primärpackungen unter 500 ml steht in Abschnitt 14.6 und liegt außerhalb des Extraktionsumfangs von „Identifiers“.
+Loctite406_DE_Henkel-11-531,Loctite406_DE_Henkel,11,14.6 · IATA-Ausnahme (außerhalb von Identifiers),"Abschnitt 14.6 nennt für ADR, RID, ADN und IMDG jeweils „Nicht anwendbar“. Für IATA beschreibt das SDS eine Ausnahme für Primärpackungen mit weniger als 500 ml. Diese Vorsichtsmaßnahmen erscheinen hier nur zum Vergleich. Bei „Identifiers“ wird aus Abschnitt 14 die UN-Nummer 3334 erfasst. Die Zuordnung zu IATA wird separat ausgewertet."
+Acetone_DE-EN_Roth_T906-12-88,Acetone_DE-EN_Roth_T906,12,14.1 · Fünf Zuordnungen,Die Zeile ADR/RID/ADN belegt drei Zuordnungen. Mit IMDG-Code und ICAO-TI sind es fünf. Die Angabe „ICAO-IATA/DGR“ auf Seite 13 bezieht sich auf dieselbe Lufttransportklassifikation.
+Acetone_DE-EN_Roth_T906-13-105,Acetone_DE-EN_Roth_T906,13,14.8 · IATA als Suchbezeichnung,Die Versendererklärung unter „ICAO-IATA/DGR“ wiederholt UN1090 aus Abschnitt 14.1 auf Seite 12. IATA bleibt als Suchbezeichnung erhalten. Beide Fundstellen verweisen auf denselben GT-Eintrag für ICAO-TI und zählen zusammen einmal.
+CarbonDioxide_EN_Linde-12-190,CarbonDioxide_EN_Linde,12,Transport,"ADR, IMDG, IATA, ADN und RID weisen jeweils UN 1013 aus. Die Wiederholungen in 14.2 erzeugen keine weiteren Zuordnungen."
+CarbonDioxide_EN_Linde-6-630,CarbonDioxide_EN_Linde,6,Lokale Bezeichnung,„Kohlenstoffdioxid“ steht in der deutschen Grenzwerttabelle als lokale Stoffbezeichnung. Eine zusätzliche Produktbezeichnung ist hier nicht ausgewiesen.
+CarbonDioxide_EN_Linde-15-127,CarbonDioxide_EN_Linde,15,AwSV-Kennnummer,256 bezeichnet die AwSV-Einstufung. Sie gehört damit nicht zu den Produkt- oder SDS-Nummern.
+Chlorine_EN_Hach-12-342,Chlorine_EN_Hach,12,Produkt und Kit,"U.S. DOT, TDG, IATA und IMDG nennen UN1824. Der Wert stand bereits in r5. UN3316 gilt ausschließlich für den bedingten Kit-Fall und bleibt ausgeschlossen."
+EthanolBio_EN_Roche-15-617,EthanolBio_EN_Roche,15,Internationale Vorschriften,"UNRTDG, IATA-DGR und IMDG-Code führen keine anwendbare UN-Nummer auf."
+EthanolBio_EN_Roche-16-125,EthanolBio_EN_Roche,16,Nationale Vorschrift,Auch der Abschnitt zu 49 CFR enthält keine UN-Nummer.
+EthanolBio_EN_Roche-21-367,EthanolBio_EN_Roche,21,Fußzeile,„US / Z8 / 2104“ hat keine Beschriftung als Produkt- oder SDS-Nummer. Der Wert bleibt ausgeschlossen.
+Sodium_EN_Ricca-1-169,Sodium_EN_Ricca,1,Produktnummern,Das Blatt unterscheidet die Produktnummer und die zusätzliche Produktnummer. Beide sind bereits enthalten.
+Sodium_EN_Ricca-2-277,Sodium_EN_Ricca,2,Bestandteil-CAS,Die CAS-Nummern in Abschnitt 3 beziehen sich auf die Bestandteile der Mischung.
+Sodium_EN_Ricca-6-411,Sodium_EN_Ricca,6,Landtransport,Im DOT-Abschnitt ist keine UN-Nummer angegeben.
+Sodium_EN_Ricca-7-120,Sodium_EN_Ricca,7,IATA und TDG,Weder IATA noch TDG nennt eine UN-Nummer für das Produkt.
+ecovio_PS1606_DE_BASF-12-222,ecovio_PS1606_DE_BASF,12,Transport,Das Feld in 14.1 weist keine UN-Nummer aus. „Nicht anwendbar“ ist hier kein Identifikator.
+ecovio_PS1606_DE_BASF-13-186,ecovio_PS1606_DE_BASF,13,See- und Lufttransport,IMDG und IATA/ICAO weisen keine anwendbare UN-Nummer aus.
+ecovio_PS1606_DE_BASF-1-152,ecovio_PS1606_DE_BASF,1,Versionsstand,7.0 ist die aktuelle Version. 6.0 bezeichnet den vorherigen Stand.
+Acetone_DE-EN_Roth_T906-1-23,Acetone_DE-EN_Roth_T906,1,Version und Sprache,"Der Kopf nennt „1.0 en“. In der GT stehen die Version 1.0 und die Sprache en in derselben Zeile. V8 akzeptiert auch die vollständige Schreibweise „1.0 en“. Fehlt „en“ oder widersprechen sich die Sprachangaben, gilt die Version als unvollständig oder falsch."
+Acetone_DE-EN_Roth_T906-1-150,Acetone_DE-EN_Roth_T906,1,"Rechtsgebiet · REACH, CLP und EG",Die drei Nummern stehen in Abschnitt 1.1. Die Zeilen nennen kein Rechtsgebiet. Daher entfällt bei allen drei Einträgen die frühere Ergänzung „EU“. Die Nummern bleiben unverändert.
+CarbonDioxide_EN_Linde-1-201,CarbonDioxide_EN_Linde,1,Rechtsgebiet · EG-Nummer,Abschnitt 1.1 nennt 204-696-9 als EG-Nummer. Die Zeile enthält keine eigene Angabe zum Rechtsgebiet. Die GT übernimmt die Nummer ohne den ergänzten Wert „EU“.
+Loctite406_DE_Henkel-1-206,Loctite406_DE_Henkel,1,Rechtsgebiet · UFI,Der UFI steht in Abschnitt 1.1 ohne Angabe eines Rechtsgebiets. Die GT übernimmt den vollständigen Code und lässt die frühere Ergänzung „EU“ weg.

@@ -1,0 +1,30 @@
+{
+  "Identifiers": {
+    "Names": [
+      {
+        "Type": "Product_Name",
+        "Name": "LOCTITE 406",
+        "Language": "de",
+        "Sequence": 1
+      }
+    ],
+    "Numbers": [
+      {
+        "Type": "SDS_Number",
+        "Number": "671387",
+        "Sequence": 1
+      },
+      {
+        "Type": "Version",
+        "Number": "V001.8",
+        "Sequence": 2
+      },
+      {
+        "Type": "UFI",
+        "Number": "GTJ2-6WM9-N203-G0KS",
+        "Sequence": 3,
+        "Legal_Area": "EU"
+      }
+    ]
+  }
+}

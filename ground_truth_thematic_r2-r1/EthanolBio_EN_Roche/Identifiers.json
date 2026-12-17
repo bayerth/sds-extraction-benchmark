@@ -1,0 +1,24 @@
+{
+  "Identifiers": {
+    "Names": [
+      {
+        "Type": "Product_Name",
+        "Name": "Ethanol Bio",
+        "Language": "en",
+        "Sequence": 1
+      }
+    ],
+    "Numbers": [
+      {
+        "Type": "Version",
+        "Number": "1.10",
+        "Sequence": 1
+      },
+      {
+        "Type": "Product_Number",
+        "Number": "08055645001",
+        "Sequence": 2
+      }
+    ]
+  }
+}

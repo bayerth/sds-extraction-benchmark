@@ -1,0 +1,66 @@
+{
+  "World_First_Aid_Measures": {
+    "General_Information": [
+      {
+        "Text": [
+          "In case of adverse health effects seek medical advice."
+        ]
+      }
+    ],
+    "Following_Inhalation": [
+      {
+        "Text": [
+          "Move to fresh air.",
+          "In case of breathing difficulties seek immediate medical advise."
+        ]
+      }
+    ],
+    "Following_Skin_Contact": [
+      {
+        "Text": [
+          "Rinse with water.",
+          "Take off all clothing contaminated by the product."
+        ]
+      }
+    ],
+    "Following_Eye_Contact": [
+      {
+        "Text": [
+          "Rinse immediately with plenty of running water (for 10 minutes).",
+          "Seek medical attention if necessary."
+        ]
+      }
+    ],
+    "Following_Ingestion": [
+      {
+        "Text": [
+          "Do not induce vomiting, seek medical advice immediately.",
+          "Rinse mouth with water, (only if the person is conscious)."
+        ]
+      }
+    ],
+    "Symptoms": [
+      {
+        "Text": [
+          "After inhalation: Irritation of the respiratory tract, coughing.",
+          "Inhalation of larger amounts may cause laryngospasm with shortness of breath.",
+          "After skin contact: Temporary irritation of the skin (redness, swelling, burning).",
+          "After eye contact: Moderate to strong irritation of the eyes (redness, swelling, burning, watering eyes).",
+          "After ingestion: Ingestion may cause irritation of mouth, throat, digestive tract, diarrhea and vomiting.",
+          "Vomit may get into the lungs causing damage (aspiration)."
+        ]
+      }
+    ],
+    "Treatment": [
+      {
+        "Text": [
+          "After inhalation: No special action.",
+          "After skin contact: No special action.",
+          "After eye contact: No special action.",
+          "After ingestion: Do not induce vomiting.",
+          "Single administration of a non-carbonated beverage (water or tea)."
+        ]
+      }
+    ]
+  }
+}

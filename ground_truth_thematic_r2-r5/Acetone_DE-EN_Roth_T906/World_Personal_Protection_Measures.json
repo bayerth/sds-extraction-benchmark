@@ -1,0 +1,82 @@
+{
+  "World_Personal_Protection_Measures": {
+    "Eye_and_Face_Protection": [
+      {
+        "Text": [
+          "Use safety goggle with side protection."
+        ]
+      }
+    ],
+    "Respiratory_Protection": [
+      {
+        "Text": [
+          "Respiratory protection necessary at: Aerosol or mist formation.",
+          "Type: AX (gas filters and combined filters against low-boiling point organic compounds, colour code: Brown).",
+          "Observe the wear time limits according GefStoffV in combination with the rules for using respiratory protection apparatus (DGUV-Rule 112/190)."
+        ]
+      }
+    ],
+    "Hand_Protection": [
+      {
+        "Source_Headings": [
+          "Skin protection",
+          "hand protection"
+        ],
+        "Text": [
+          "Wear suitable gloves.",
+          "Chemical protection gloves are suitable, which are tested according to EN 374.",
+          "For special purposes, it is recommended to check the resistance to chemicals of the protective gloves mentioned above together with the supplier of these gloves.",
+          "The times are approximate values from measurements at 22 ° C and permanent contact.",
+          "Increased temperatures due to heated substances, body heat etc. and a reduction of the effective layer thickness by stretching can lead to a considerable reduction of the breakthrough time.",
+          "If in doubt, contact manufacturer.",
+          "At an approx. 1.5 times larger / smaller layer thickness, the respective breakthrough time is doubled / halved.",
+          "The data apply only to the pure substance.",
+          "When transferred to substance mixtures, they may only be considered as a guide."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Skin protection",
+          "type of material"
+        ],
+        "Text": [
+          "Butyl caoutchouc (butyl rubber)"
+        ],
+        "Protection_Detail": "material"
+      },
+      {
+        "Source_Headings": [
+          "Skin protection",
+          "material thickness"
+        ],
+        "Text": [
+          "0,7 mm"
+        ],
+        "Protection_Detail": "thickness"
+      },
+      {
+        "Source_Headings": [
+          "Skin protection",
+          "breakthrough times of the glove material"
+        ],
+        "Text": [
+          ">480 minutes (permeation: level 6)"
+        ],
+        "Protection_Detail": "breakthrough_time"
+      }
+    ],
+    "Skin_and_Body_Protection": [
+      {
+        "Source_Headings": [
+          "Skin protection",
+          "other protection measures"
+        ],
+        "Text": [
+          "Take recovery periods for skin regeneration.",
+          "Preventive skin protection (barrier creams/ointments) is recommended.",
+          "Flame-retardant protective clothing."
+        ]
+      }
+    ]
+  }
+}

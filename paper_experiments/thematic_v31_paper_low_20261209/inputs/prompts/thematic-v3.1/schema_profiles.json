@@ -1,0 +1,40 @@
+{
+  "prompt_family": "thematic",
+  "version": "3.1",
+  "schemas": [
+    {
+      "name": "Physical_Chemical_Properties",
+      "schema_sha256": "131826e1c5caf34046d58cec6e81e818250ff8608021373f23086c57c4ca3bf0",
+      "root_keys": [
+        "Physical_Chemical_Properties"
+      ],
+      "rules_file": "Physical_Chemical_Properties.txt"
+    },
+    {
+      "name": "Safety_Related_Properties",
+      "schema_sha256": "b72576d9c9de3ec534b67f8b85f6272f13ffa0dd7ba1e2c82b1e7f420411ec2c",
+      "root_keys": [
+        "Safety_Related_Properties"
+      ],
+      "rules_file": "Safety_Related_Properties.txt"
+    },
+    {
+      "name": "World_GHS_Classification",
+      "schema_sha256": "df6fbb3697d1d3d078108bd233b1c64ee73a1687e0adf782bb07eb46998eadc1",
+      "root_keys": [
+        "World_GHS_Classification",
+        "Acute_Toxicity_Estimation",
+        "Notes"
+      ],
+      "rules_file": "World_GHS_Classification.txt"
+    },
+    {
+      "name": "Identifiers",
+      "schema_sha256": "31e594e95d99abcb92214436dd19a5c0753526a48a9d4160fd6023d663903ea5",
+      "root_keys": [
+        "Identifiers"
+      ],
+      "rules_file": "Identifiers.txt"
+    }
+  ]
+}

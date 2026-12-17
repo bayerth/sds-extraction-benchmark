@@ -1,0 +1,76 @@
+{
+  "World_First_Aid_Measures": {
+    "General_Information": [
+      {
+        "Text": [
+          "In the case of accident or if you feel unwell, seek medical advice immediately.",
+          "When symptoms persist or in all cases of doubt seek medical advice."
+        ]
+      }
+    ],
+    "Following_Inhalation": [
+      {
+        "Text": [
+          "If inhaled, remove to fresh air.",
+          "If not breathing, give artificial respiration.",
+          "If breathing is difficult, give oxygen.",
+          "Get medical attention."
+        ]
+      }
+    ],
+    "Following_Skin_Contact": [
+      {
+        "Text": [
+          "In case of contact, immediately flush skin with soap and plenty of water.",
+          "Remove contaminated clothing and shoes.",
+          "Get medical attention.",
+          "Wash clothing before reuse.",
+          "Thoroughly clean shoes before reuse."
+        ]
+      }
+    ],
+    "Following_Eye_Contact": [
+      {
+        "Text": [
+          "In case of contact, immediately flush eyes with plenty of water for at least 15 minutes.",
+          "If easy to do, remove contact lens, if worn.",
+          "Get medical attention."
+        ]
+      }
+    ],
+    "Following_Ingestion": [
+      {
+        "Text": [
+          "If swallowed, DO NOT induce vomiting.",
+          "Get medical attention.",
+          "Rinse mouth thoroughly with water."
+        ]
+      }
+    ],
+    "Protection_of_First_Aid_Responders": [
+      {
+        "Text": [
+          "First Aid responders should pay attention to self-protection, and use the recommended personal protective equipment when the potential for exposure exists (see section 8)."
+        ]
+      }
+    ],
+    "Symptoms": [
+      {
+        "Text": [
+          "May cause an allergic skin reaction.",
+          "Causes serious eye irritation.",
+          "Harmful if inhaled.",
+          "Suspected of damaging fertility. Suspected of damaging the unborn child.",
+          "May cause damage to organs through prolonged or repeated exposure."
+        ]
+      }
+    ],
+    "Treatment": [
+      {
+        "Text": [
+          "Treat symptomatically and supportively."
+        ]
+      }
+    ]
+  }
+}

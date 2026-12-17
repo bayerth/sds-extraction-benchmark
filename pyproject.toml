@@ -1,0 +1,33 @@
+[project]
+name = "sds-extraction"
+version = "0.1.0"
+description = "LLM-based extraction of structured JSON from Safety Data Sheets (text-based via PyMuPDF4LLM and multimodal)."
+requires-python = ">=3.10"
+dependencies = [
+    "rwu-llmconnector",
+    "pymupdf>=1.24",
+    "pymupdf4llm>=0.0.17",
+    "jsonschema>=4.0",
+    "json-repair>=0.30",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.2.4",
+    "rapidocr>=3.10.0",
+    "onnxruntime>=1.24.3",
+]
+
+[project.optional-dependencies]
+docling = ["docling>=2,<3"]
+anthropic = ["anthropic>=0.40"]
+bertscore = ["bert-score>=0.3.13"]
+
+[tool.uv.sources]
+rwu-llmconnector = { path = "../connectors", editable = true }
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.3.0",
+    "jupyterlab>=4.6.5",
+]
+
+[tool.uv]
+package = false

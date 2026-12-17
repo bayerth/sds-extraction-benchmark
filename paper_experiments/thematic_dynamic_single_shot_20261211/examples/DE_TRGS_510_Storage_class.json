@@ -1,0 +1,26 @@
+{
+  "theme": "DE_TRGS_510_Storage_class",
+  "document": "SDS_desderman_DE_Schuelke.pdf",
+  "source_section": "07_HANDLING_AND_STORAGE",
+  "source_pages": [
+    4,
+    5
+  ],
+  "source_pdf": "prompts/v3-r4/all-sections/few-shot/sds/SDS_desderman_DE_Schuelke.pdf",
+  "source_pdf_sha256": "a5c155ecbaba77f754af772cab7be6a805c7324370843d2b56a37a77f4f480e5",
+  "source_excerpt_path": "prompts/v3-r4/all-sections/few-shot/sections/desderman_DE_Schuelke/07_HANDLING_AND_STORAGE.txt",
+  "source_excerpt_sha256": "64ab0b98dd229c41340a46c210303b622a8c8153ba89d4bbf7783ac2ef98391f",
+  "reference_basis": "Manual transcription of this source excerpt",
+  "target_schema": "schemas_thematic_r2-r2/DE_TRGS_510_Storage_class.json",
+  "target_schema_sha256": "757914648241f312675fdca61909e19c269ee2310d64d7328cab403b867b5588",
+  "source": "Lagerklasse (TRGS 510) \n \n:  3",
+  "output": {
+    "DE_TRGS_510_Storage_class": {
+      "Storage_Class": [
+        {
+          "Code": "3"
+        }
+      ]
+    }
+  }
+}

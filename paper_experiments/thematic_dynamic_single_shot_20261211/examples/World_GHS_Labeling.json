@@ -1,0 +1,74 @@
+{
+  "theme": "World_GHS_Labeling",
+  "document": "SDS_AceticAcid_EN_PanReac.pdf",
+  "source_section": "02_HAZARDS_IDENTIFICATION",
+  "source_pages": [
+    2,
+    3
+  ],
+  "source_pdf": "prompts/v3-r4/all-sections/few-shot/sds/SDS_AceticAcid_EN_PanReac.pdf",
+  "source_pdf_sha256": "c062cd22531cb9a6004a77c0e56c2326cee56e61c2064de1308b733219fb3571",
+  "source_excerpt_path": "prompts/v3-r4/all-sections/few-shot/sections/AceticAcid_EN_PanReac/02_HAZARDS_IDENTIFICATION.txt",
+  "source_excerpt_sha256": "3dadc31903fe7a2009379d3bcd0be2121ddbb8c9738be9ed3e21e67a9cb5b00e",
+  "reference_basis": "Manual transcription of this source excerpt",
+  "target_schema": "schemas_thematic_r2-r2/World_GHS_Labeling.json",
+  "target_schema_sha256": "6e79cd3c387cf8ead16da0fd47409d757da155eb35848de72a821b062046fe2b",
+  "source": "2.2 Label elements\n· Labelling according to Regulation (EC) No 1272/2008\nThe substance is classified and labelled according to the CLP regulation.\n· Hazard pictograms\nGHS02\nGHS05\n· Signal word Danger\n· Hazard statements\nH226 Flammable liquid and vapour.\nH314 Causes severe skin burns and eye damage.\n· Precautionary statements\nP280\nWear protective gloves/protective clothing/eye protection/face protection/hearing\nprotection.\nP303+P361+P353 IF ON SKIN (or hair): Take off immediately all contaminated clothing. Rinse skin with\nwater [or shower].\nP305+P351+P338 IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if\npresent and easy to do. Continue rinsing.\nP310\nImmediately call a POISON CENTER/doctor.\nP321\nSpecific treatment (see on this label).\nP405\nStore locked up.\nP501\nDispose of contents/container in accordance with local/regional/national/international\nregulations.",
+  "output": {
+    "World_GHS_Labeling": {
+      "Regulatory_Framework": [
+        "Labelling according to Regulation (EC) No 1272/2008"
+      ],
+      "Labeling_Verdict": [
+        "The substance is classified and labelled according to the CLP regulation."
+      ],
+      "Pictograms": [
+        "GHS02",
+        "GHS05"
+      ],
+      "Signal_Words": [
+        "Danger"
+      ],
+      "Hazard_Statements": [
+        {
+          "Code": "H226",
+          "Text": "Flammable liquid and vapour."
+        },
+        {
+          "Code": "H314",
+          "Text": "Causes severe skin burns and eye damage."
+        }
+      ],
+      "Precautionary_Statements": [
+        {
+          "Code": "P280",
+          "Text": "Wear protective gloves/protective clothing/eye protection/face protection/hearing protection."
+        },
+        {
+          "Code": "P303+P361+P353",
+          "Text": "IF ON SKIN (or hair): Take off immediately all contaminated clothing. Rinse skin with water [or shower]."
+        },
+        {
+          "Code": "P305+P351+P338",
+          "Text": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing."
+        },
+        {
+          "Code": "P310",
+          "Text": "Immediately call a POISON CENTER/doctor."
+        },
+        {
+          "Code": "P321",
+          "Text": "Specific treatment (see on this label)."
+        },
+        {
+          "Code": "P405",
+          "Text": "Store locked up."
+        },
+        {
+          "Code": "P501",
+          "Text": "Dispose of contents/container in accordance with local/regional/national/international regulations."
+        }
+      ]
+    }
+  }
+}

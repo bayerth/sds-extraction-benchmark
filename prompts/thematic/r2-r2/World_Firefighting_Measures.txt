@@ -1,0 +1,1 @@
+Use section 5 only. Preserve suitable versus unsuitable media, hazards, combustion products, equipment, procedures and other information. Keep a combined unsplit media paragraph in Extinguishing_Media. Preserve NFPA source rating dimensions; never infer ratings or split source paragraphs by unprinted headings.

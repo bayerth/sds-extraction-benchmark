@@ -1,0 +1,57 @@
+{
+  "World_Accidental_Release_Measures": {
+    "Personal_Precautions": [
+      {
+        "Source_Headings": [
+          "Personenbezogene Vorsichtsmaßnahmen, Schutzausrüstungen und in Notfällen anzuwendende Verfahren"
+        ],
+        "Text": [
+          "Einatmen vermeiden. Zündquellen fernhalten."
+        ],
+        "Context": [
+          "Personenbezogene Vorsichtsmaßnahmen, Schutzausrüstungen und in Notfällen anzuwendende Verfahren"
+        ]
+      }
+    ],
+    "Environmental_Precautions": [
+      {
+        "Source_Headings": [
+          "Umweltschutzmaßnahmen"
+        ],
+        "Text": [
+          "Keine besonderen Maßnahmen erforderlich."
+        ],
+        "Context": [
+          "Umweltschutzmaßnahmen"
+        ]
+      }
+    ],
+    "Cleaning_Up": [
+      {
+        "Source_Headings": [
+          "Methoden und Material für Rückhaltung und Reinigung"
+        ],
+        "Text": [
+          "Für große Mengen: Mechanisch aufnehmen. Bei Resten: Mechanisch aufnehmen. Das aufgenommene Material vorschriftsmäßig entsorgen."
+        ]
+      }
+    ],
+    "References_to_Other_Sections": [
+      {
+        "Source_Headings": [
+          "Verweis auf andere Abschnitte"
+        ],
+        "Text": [
+          "Angaben zur Begrenzung und Überwachung der Exposition/Persönliche Schutzausrüstungen und zu Hinweisen zur Entsorgung können den Abschnitten 8 und 13 entnommen werden."
+        ]
+      }
+    ],
+    "Other_Information": [
+      {
+        "Text": [
+          "Besondere Rutschgefahr durch ausgelaufenes/verschüttetes Produkt."
+        ]
+      }
+    ]
+  }
+}

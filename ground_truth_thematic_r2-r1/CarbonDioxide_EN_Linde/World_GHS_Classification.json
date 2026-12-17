@@ -1,0 +1,15 @@
+{
+  "World_GHS_Classification": {
+    "Regulatory_Framework": [
+      "Classification according to Regulation (EC) No. 1272/2008 [CLP]"
+    ],
+    "Classification": [
+      {
+        "Hazard_Class": "Gases under pressure",
+        "Hazard_Category": "Liquefied gas",
+        "Hazard_Statements": "H280 Contains gas under pressure; may explode if heated.",
+        "Classification_Procedure": "Classification in accordance with the procedures and calculation methods of Regulation (EC) 1272/2008 (CLP)."
+      }
+    ]
+  }
+}

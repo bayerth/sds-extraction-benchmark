@@ -1,0 +1,117 @@
+{
+  "Physical_Chemical_Properties": {
+    "General": {
+      "Physical_State": [
+        {
+          "Value": "flüssig"
+        }
+      ],
+      "Color": [
+        {
+          "Value": "klar, farblos"
+        }
+      ],
+      "Odor": [
+        {
+          "Value": "reizend"
+        }
+      ],
+      "Form": [
+        {
+          "Value": "Flüssigkeit"
+        }
+      ]
+    },
+    "Phase_Transitions": {
+      "Melting_Point": [
+        {
+          "Assessment": "Nicht anwendbar, Produkt ist eine Flüssigkeit"
+        }
+      ],
+      "Boiling_Point": [
+        {
+          "Unit": "°C",
+          "Value": "> 149"
+        },
+        {
+          "Unit": "°F",
+          "Value": "> 300.2"
+        }
+      ],
+      "Vapor_Pressure": [
+        {
+          "Assessment": "< 700 mbar (50 °C (122 °F))"
+        }
+      ],
+      "Partition_Coefficient_n-Octanol/Water": [
+        {
+          "Assessment": "Nicht anwendbar, Gemisch"
+        }
+      ]
+    },
+    "Solutions": {
+      "Solubility_in_Water": [
+        {
+          "Assessment": [
+            "Polymerisiert bei kontakt mit Feuchtigkeit. unlöslich",
+            "20 °C (68 °F); Lsm.: Wasser"
+          ]
+        }
+      ],
+      "pH": [
+        {
+          "Assessment": "Nicht anwendbar, Das Produkt reagiert mit Wasser"
+        }
+      ]
+    },
+    "Particles": {
+      "Particle_Size": [
+        {
+          "Status": "not_applicable",
+          "Assessment": "Produkt ist eine Flüssigkeit"
+        }
+      ]
+    },
+    "Density": {
+      "Density": [
+        {
+          "Conditions": "20 °C (68 °F)",
+          "Unit": "g/cm3",
+          "Value": "1,1",
+          "Assessment": "keine Methode / Methode unbekannt"
+        }
+      ],
+      "Relative_Vapor_Density": [
+        {
+          "Assessment": "> 1 (20 °C)"
+        }
+      ]
+    },
+    "Viscosity": {
+      "Kinematic_Viscosity": [
+        {
+          "Unit": "mm2/s",
+          "Value": "15 - 20",
+          "Other_Information": "(40 °C (104 °F))"
+        }
+      ],
+      "Dynamic_Viscosity": [
+        {
+          "Unit": "mPa.s",
+          "Value": "12,0 - 22,0",
+          "Other_Information": "(Kegel - Platte; 25 °C (77 °F); Schergefälle: 3.000 s-1); LCT STM 740; Kegel- und Plattenviskosität"
+        },
+        {
+          "Unit": "mPa.s",
+          "Value": "15,0 - 25,0",
+          "Other_Information": "(Brookfield; Gerät: LVF; 25 °C (77 °F); Rot.freq.: 30 min-1; Spindel Nr.: 1); Viskosität n. Brookfield"
+        },
+        {
+          "Unit": "cP",
+          "Value": "15 - 25",
+          "Other_Information": "(Brookfield; Gerät: LVT; Rot.freq.: 60 min-1; Spindel Nr.: 1); Viskosität n. Brookfield"
+        }
+      ]
+    }
+  }
+}

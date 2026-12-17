@@ -1,0 +1,155 @@
+{
+  "World_GHS_Labeling": {
+    "Signal_Words": [
+      "Danger"
+    ],
+    "Hazard_Statements": [
+      {
+        "Text": "Highly flammable liquid and vapor."
+      },
+      {
+        "Text": "Causes serious eye irritation."
+      },
+      {
+        "Text": "Causes skin irritation."
+      },
+      {
+        "Text": "Suspected of causing cancer."
+      },
+      {
+        "Text": "May cause drowsiness or dizziness."
+      }
+    ],
+    "Pictograms": [
+      "GHS02",
+      "GHS08",
+      "GHS07"
+    ],
+    "Precautionary_Statements": [
+      {
+        "Category": "prevention",
+        "Text": "Obtain special instructions before use."
+      },
+      {
+        "Category": "prevention",
+        "Text": "Do not handle until all safety precautions have been read and understood."
+      },
+      {
+        "Category": "prevention",
+        "Text": "Wear protective gloves."
+      },
+      {
+        "Category": "prevention",
+        "Text": "Wear eye or face protection."
+      },
+      {
+        "Category": "prevention",
+        "Text": "Wear protective clothing."
+      },
+      {
+        "Category": "prevention",
+        "Text": "Keep away from heat, hot surfaces, sparks, open flames and other ignition sources."
+      },
+      {
+        "Category": "prevention",
+        "Text": "No smoking."
+      },
+      {
+        "Category": "prevention",
+        "Text": "Use explosion-proof electrical, ventilating, lighting and all material-handling equipment."
+      },
+      {
+        "Category": "prevention",
+        "Text": "Use only non-sparking tools."
+      },
+      {
+        "Category": "prevention",
+        "Text": "Take precautionary measures against static discharge."
+      },
+      {
+        "Category": "prevention",
+        "Text": "Ground/bond container and receiving equipment."
+      },
+      {
+        "Category": "prevention",
+        "Text": "Keep container tightly closed."
+      },
+      {
+        "Category": "prevention",
+        "Text": "Use only outdoors or in a well-ventilated area."
+      },
+      {
+        "Category": "prevention",
+        "Text": "Avoid breathing vapor."
+      },
+      {
+        "Category": "prevention",
+        "Text": "Wash hands thoroughly after handling."
+      },
+      {
+        "Category": "response",
+        "Text": "IF exposed or concerned: Get medical attention."
+      },
+      {
+        "Category": "response",
+        "Text": "IF INHALED: Remove person to fresh air and keep comfortable for breathing."
+      },
+      {
+        "Category": "response",
+        "Text": "Call a POISON CENTER or physician if you feel unwell."
+      },
+      {
+        "Category": "response",
+        "Text": "IF ON SKIN (or hair): Take off immediately all contaminated clothing."
+      },
+      {
+        "Category": "response",
+        "Text": "Rinse skin with water or shower."
+      },
+      {
+        "Category": "response",
+        "Text": "IF ON SKIN: Wash with plenty of soap and water."
+      },
+      {
+        "Category": "response",
+        "Text": "Take off contaminated clothing and wash it before reuse."
+      },
+      {
+        "Category": "response",
+        "Text": "If skin irritation occurs: Get medical attention."
+      },
+      {
+        "Category": "response",
+        "Text": "IF IN EYES: Rinse cautiously with water for several minutes."
+      },
+      {
+        "Category": "response",
+        "Text": "Remove contact lenses, if present and easy to do."
+      },
+      {
+        "Category": "response",
+        "Text": "Continue rinsing."
+      },
+      {
+        "Category": "response",
+        "Text": "If eye irritation persists: Get medical attention."
+      },
+      {
+        "Category": "storage",
+        "Text": "Store locked up."
+      },
+      {
+        "Category": "storage",
+        "Text": "Store in a well-ventilated place."
+      },
+      {
+        "Category": "storage",
+        "Text": "Keep cool."
+      },
+      {
+        "Category": "disposal",
+        "Text": "Dispose of contents and container in accordance with all local, regional, national and international regulations."
+      }
+    ]
+  }
+}

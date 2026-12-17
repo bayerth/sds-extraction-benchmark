@@ -1,0 +1,7 @@
+{
+  "paper_experiments/thematic_r2_r5_scorer_v8_20261217/cases.csv": "4ba27b9bd3f90c91ff6a08a5fec968a101b677598477ae141a5c0cf4ad262c93",
+  "paper_experiments/thematic_paired_20261215/cases.csv": "b016bb677d0bf12849866969bcef80474ef16983ca13886acc6111e44761b20e",
+  "paper_experiments/thematic_matrix_r4_20261213/qwen4-reasoning-paired-20261216/cases.csv": "c0bbbd978b38af39173bdcb1b0d1fe74363d08535c416129d98de63a2229e706",
+  "paper_experiments/thematic_e4b_mlx_reasoning_20261215/results/cases.csv": "fef1f5edffae0e73631374345a96dfe06413cc57016db3e652f4b0934d5c31dd",
+  "paper_experiments/thematic_matrix_r4_20261213/sol-results/contrasts.csv": "2527d5a98dabf69e2897de3a80216664fb49ae7d49a76c85a698a071f83bef57"
+}

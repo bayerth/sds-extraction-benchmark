@@ -1,0 +1,67 @@
+{
+  "World_Personal_Protection_Measures": {
+    "Eye_and_Face_Protection": [
+      {
+        "Text": [
+          "The use of eye protection that meets or exceeds ANSI Z.87.1 is recommended to protect against potential eye contact, irritation, or injury.",
+          "Depending on conditions of use, a face shield may be necessary."
+        ]
+      }
+    ],
+    "Hand_Protection": [
+      {
+        "Source_Headings": [
+          "Skin/Hand Protection"
+        ],
+        "Text": [
+          "The use of gloves impervious to the specific material handled is advised to prevent skin contact.",
+          "Users should check with manufacturers to confirm the breakthrough performance of their products."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Skin/Hand Protection",
+          "Suggested protective materials"
+        ],
+        "Protection_Detail": "material",
+        "Text": [
+          "Nitrile rubber"
+        ]
+      }
+    ],
+    "Skin_and_Body_Protection": [
+      {
+        "Text": [
+          "Depending on exposure and use conditions, additional protection may be necessary to prevent skin contact including use of items such as chemical resistant boots, aprons, arm covers, hoods, coveralls, or encapsulated suits."
+        ]
+      }
+    ],
+    "Respiratory_Protection": [
+      {
+        "Text": [
+          "Where there is potential for airborne exposure above the exposure limit a NIOSH certified air purifying respirator equipped with organic vapor cartridges/canisters may be used.",
+          "A respiratory protection program that meets or is equivalent to OSHA 29 CFR 1910.134 and ANSI Z88.2 should be followed whenever workplace conditions warrant a respirator's use.",
+          "Air purifying respirators provide limited protection and cannot be used in atmospheres that exceed the maximum use concentration (as directed by regulation or the manufacturer's instructions), in oxygen deficient (less than 19.5 percent oxygen) situations, or under conditions that are immediately dangerous to life and health (IDLH).",
+          "If benzene concentrations equal or exceed applicable exposure limits, OSHA requirements for personal protective equipment, exposure monitoring, and training may apply (29CFR1910.1028 - Benzene)."
+        ]
+      }
+    ],
+    "General_Protective_and_Hygiene_Measures": [
+      {
+        "Text": [
+          "Eye wash and quick-drench shower facilities should be available in the work area.",
+          "Thoroughly clean shoes and wash contaminated clothing before reuse."
+        ]
+      }
+    ],
+    "Other_Information": [
+      {
+        "Text": [
+          "Suggestions provided in this section for exposure control and specific types of protective equipment are based on readily available information.",
+          "Users should consult with the specific manufacturer to confirm the performance of their protective equipment.",
+          "Specific situations may require consultation with industrial hygiene, safety, or engineering professionals."
+        ]
+      }
+    ]
+  }
+}

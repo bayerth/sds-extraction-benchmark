@@ -1,0 +1,115 @@
+{
+  "World_GHS_Labeling": {
+    "Pictograms": [
+      "GHS08",
+      "GHS07"
+    ],
+    "Signal_Words": [
+      "Warning"
+    ],
+    "Hazard_Statements": [
+      {
+        "Code": "H317",
+        "Text": "May cause an allergic skin reaction."
+      },
+      {
+        "Code": "H319",
+        "Text": "Causes serious eye irritation."
+      },
+      {
+        "Code": "H332",
+        "Text": "Harmful if inhaled."
+      },
+      {
+        "Code": "H361fd",
+        "Text": "Suspected of damaging fertility. Suspected of damaging the unborn child."
+      },
+      {
+        "Code": "H373",
+        "Text": "May cause damage to organs (Central nervous system) through prolonged or repeated exposure."
+      }
+    ],
+    "Precautionary_Statements": [
+      {
+        "Category": "prevention",
+        "Code": "P201",
+        "Text": "Obtain special instructions before use."
+      },
+      {
+        "Category": "prevention",
+        "Code": "P202",
+        "Text": "Do not handle until all safety precautions have been read and understood."
+      },
+      {
+        "Category": "prevention",
+        "Code": "P260",
+        "Text": "Do not breathe mist or vapors."
+      },
+      {
+        "Category": "prevention",
+        "Code": "P264",
+        "Text": "Wash skin thoroughly after handling."
+      },
+      {
+        "Category": "prevention",
+        "Code": "P271",
+        "Text": "Use only outdoors or in a well-ventilated area."
+      },
+      {
+        "Category": "prevention",
+        "Code": "P272",
+        "Text": "Contaminated work clothing must not be allowed out of the workplace."
+      },
+      {
+        "Category": "prevention",
+        "Code": "P280",
+        "Text": "Wear protective gloves, protective clothing, eye protection and face protection."
+      },
+      {
+        "Category": "response",
+        "Code": "P302+P352",
+        "Text": "IF ON SKIN: Wash with plenty of soap and water."
+      },
+      {
+        "Category": "response",
+        "Code": "P304+P340+P312",
+        "Text": "IF INHALED: Remove person to fresh air and keep comfortable for breathing. Call a doctor if you feel unwell."
+      },
+      {
+        "Category": "response",
+        "Code": "P305+P351+P338",
+        "Text": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing."
+      },
+      {
+        "Category": "response",
+        "Code": "P308+P313",
+        "Text": "IF exposed or concerned: Get medical attention."
+      },
+      {
+        "Category": "response",
+        "Code": "P333+P313",
+        "Text": "If skin irritation or rash occurs: Get medical attention."
+      },
+      {
+        "Category": "response",
+        "Code": "P337+P313",
+        "Text": "If eye irritation persists: Get medical attention."
+      },
+      {
+        "Category": "response",
+        "Code": "P363",
+        "Text": "Wash contaminated clothing before reuse."
+      },
+      {
+        "Category": "storage",
+        "Code": "P405",
+        "Text": "Store locked up."
+      },
+      {
+        "Category": "disposal",
+        "Code": "P501",
+        "Text": "Dispose of contents and container to an approved waste disposal plant."
+      }
+    ]
+  }
+}

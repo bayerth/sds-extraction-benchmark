@@ -1,0 +1,69 @@
+{
+  "World_First_Aid_Measures": {
+    "Following_Inhalation": [
+      {
+        "Source_Headings": [
+          "Description of first aid measures",
+          "First-aid measures after inhalation"
+        ],
+        "Text": [
+          "Remove victim to uncontaminated area wearing self contained breathing apparatus. Keep victim warm and rested. Call a doctor. Perform cardiopulmonary resuscitation if breathing stopped."
+        ]
+      }
+    ],
+    "Following_Skin_Contact": [
+      {
+        "Source_Headings": [
+          "Description of first aid measures",
+          "First-aid measures after skin contact"
+        ],
+        "Text": [
+          "In case of frostbite spray with water for at least 15 minutes. Apply a sterile dressing. Obtain medical assistance."
+        ]
+      }
+    ],
+    "Following_Eye_Contact": [
+      {
+        "Source_Headings": [
+          "Description of first aid measures",
+          "First-aid measures after eye contact"
+        ],
+        "Text": [
+          "Immediately flush eyes thoroughly with water for at least 15 minutes."
+        ]
+      }
+    ],
+    "Following_Ingestion": [
+      {
+        "Source_Headings": [
+          "Description of first aid measures",
+          "First-aid measures after ingestion"
+        ],
+        "Text": [
+          "Ingestion is not considered a potential route of exposure."
+        ]
+      }
+    ],
+    "Symptoms": [
+      {
+        "Source_Headings": [
+          "Most important symptoms and effects, both acute and delayed",
+          "Most important symptoms and effects, both acute and delayed"
+        ],
+        "Text": [
+          "Low concentrations of CO2 cause increased respiration and headache. In high concentrations may cause asphyxiation. Symptoms may include loss of mobility/consciousness. Victim may not be aware of asphyxiation. See section 11."
+        ]
+      }
+    ],
+    "Treatment": [
+      {
+        "Source_Headings": [
+          "Indication of any immediate medical attention and special treatment needed"
+        ],
+        "Text": [
+          "None."
+        ]
+      }
+    ]
+  }
+}

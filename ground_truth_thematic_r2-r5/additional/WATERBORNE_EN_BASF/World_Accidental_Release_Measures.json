@@ -1,0 +1,38 @@
+{
+  "World_Accidental_Release_Measures": {
+    "Personal_Precautions": [
+      {
+        "Text": [
+          "Extinguish sources of ignition nearby and downwind.",
+          "Wear suitable personal protective clothing and equipment.",
+          "Ensure adequate ventilation.",
+          "Avoid prolonged inhalation.",
+          "Avoid contact with skin and eyes."
+        ]
+      }
+    ],
+    "Environmental_Precautions": [
+      {
+        "Text": [
+          "Do not discharge into drains/surface waters/groundwater.",
+          "A spill of or in excess of the reportable quantity requires notification to state, local and national emergency authorities."
+        ]
+      }
+    ],
+    "Containment": [
+      {
+        "Text": [
+          "Dike spillage."
+        ]
+      }
+    ],
+    "Cleaning_Up": [
+      {
+        "Text": [
+          "Place into appropriately labeled waste containers.",
+          "Spills should be contained, solidified, and placed in suitable containers for disposal."
+        ]
+      }
+    ]
+  }
+}

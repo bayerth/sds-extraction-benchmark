@@ -1,0 +1,44 @@
+{
+  "Safety_Related_Properties": {
+    "Flammability": {
+      "Flammability_of_Liquids": [
+        {
+          "Assessment": "Das Produkt ist nicht brennbar."
+        }
+      ],
+      "Upper_Explosion_Limit": [
+        {
+          "Status": "not_applicable"
+        }
+      ],
+      "Lower_Explosion_Limit": [
+        {
+          "Status": "not_applicable",
+          "Assessment": "Das Produkt ist nicht brennbar."
+        }
+      ],
+      "Flash_Point": [
+        {
+          "Unit": "°C",
+          "Value": "80 - 93"
+        },
+        {
+          "Unit": "°F",
+          "Value": "176 - 199.4"
+        }
+      ],
+      "Auto_Ignition_Temperature": [
+        {
+          "Status": "not_applicable"
+        }
+      ]
+    },
+    "Reaction_and_Stability": {
+      "Thermal_Decomposition_Temperature": [
+        {
+          "Status": "not_applicable"
+        }
+      ]
+    }
+  }
+}

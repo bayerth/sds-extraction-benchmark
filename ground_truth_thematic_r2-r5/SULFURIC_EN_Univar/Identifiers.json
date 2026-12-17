@@ -1,0 +1,24 @@
+{
+  "Identifiers": {
+    "Names": [
+      {
+        "Type": "Product_Name",
+        "Name": "SULFURIC ACID (> 51%)",
+        "Language": "en",
+        "Sequence": 1
+      }
+    ],
+    "Numbers": [
+      {
+        "Type": "Version",
+        "Number": "1.1",
+        "Sequence": 1
+      },
+      {
+        "Type": "SDS_Number",
+        "Number": "100000039359",
+        "Sequence": 2
+      }
+    ]
+  }
+}

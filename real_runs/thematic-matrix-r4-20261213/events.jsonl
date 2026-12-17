@@ -1,0 +1,20 @@
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"API failure saved; repeat the same command to resume missing/API-failed cases","retry_in_s":15}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"API failure saved; repeat the same command to resume missing/API-failed cases","retry_in_s":30}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"Waiting for loaded gemma-4-31b-gguf instance","retry_in_s":60}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"API failure saved; repeat the same command to resume missing/API-failed cases","retry_in_s":15}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"Waiting for loaded gemma-4-31b-gguf instance","retry_in_s":30}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"API failure saved; repeat the same command to resume missing/API-failed cases","retry_in_s":15}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"API failure saved; repeat the same command to resume missing/API-failed cases","retry_in_s":30}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"API failure saved; repeat the same command to resume missing/API-failed cases","retry_in_s":15}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"Waiting for loaded gemma-4-31b-gguf instance","retry_in_s":30}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"Waiting for loaded gemma-4-31b-gguf instance","retry_in_s":60}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"API failure saved; repeat the same command to resume missing/API-failed cases","retry_in_s":15}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"Waiting for loaded gemma-4-31b-gguf instance","retry_in_s":30}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"Waiting for loaded gemma-4-31b-gguf instance","retry_in_s":60}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"API failure saved; repeat the same command to resume missing/API-failed cases","retry_in_s":15}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"Waiting for loaded gemma-4-31b-gguf instance","retry_in_s":30}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"timed out","retry_in_s":60}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"Waiting for loaded gemma-4-31b-gguf instance","retry_in_s":60}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"Waiting for loaded gemma-4-31b-gguf instance","retry_in_s":60}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"API failure saved; repeat the same command to resume missing/API-failed cases","retry_in_s":15}
+{"time":"2026-12-14","model":"31b-text","event":"transient_retry","section_31b_active":false,"detail":"API failure saved; repeat the same command to resume missing/API-failed cases","retry_in_s":15}

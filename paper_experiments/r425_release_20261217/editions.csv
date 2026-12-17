@@ -1,0 +1,11 @@
+product,supplier,language,pages,source_file,source_sha256,source_url,s01_page,s02_page,s03_page,s04_page,s05_page,s06_page,s07_page,s08_page,s09_page,s10_page
+LOCTITE 406,Henkel,DE,13,data/sds_paper/SDS_Loctite406_DE_Henkel.pdf,2c1d535af34056e22f836fefec3ec0f15116e6e4d1701195ba4507a13ac7b158,https://static.mercateo.com/ae/981ac8cd164a4588a09e5e23ea8ebfc3/pdf/sdb_loctite_406.pdf?v=35,1,1,2,3,3,3,4,4,6,6
+ecovio PS1606,BASF,DE,15,data/sds_paper/SDS_ecovio_PS1606_DE_BASF.pdf,72d567118a7fa1109856b8c5db1ab120589f6b4d59ea5d6678eaf8af66e8166d,https://download.basf.com/p1/000000000030605083_SDS_GEN_DE/de_DE/ecovio_PS1606_30605083_SDS_GEN_DE_de_7-0.pdf,1,1,2,2,3,3,4,5,6,8
+Acetone ROTISOLV T906,Carl Roth,EN,20,data/sds_paper/SDS_Acetone_DE-EN_Roth_T906.pdf,4dde56fb806326dcfc0e34bfa94cbd2e4d8b1a13acb0cd8d8bfeb00a834f0cea,https://www.carlroth.com/medias/SDB-T906-DE-EN.pdf,1,1,3,3,4,4,5,5,7,9
+Carbon dioxide,Linde,EN,17,data/sds_paper/SDS_CarbonDioxide_EN_Linde.pdf,f2179177fac1924de01a6d8216ceaae8e380c20afd7d9fd1e537e664b332c641,,1,2,3,3,4,4,5,6,8,9
+Sodium hydroxide 0.0200 M,Ricca,EN,9,data/sds_paper/SDS_Sodium_EN_Ricca.pdf,0a54e1881969f64f0c1e8dff6858c6c3c691c56b7cb336176d1434d08eaf8582,,1,1,2,2,2,3,3,3,4,4
+"Chlorine (Free) Buffer Solution, F/CL17",Hach,EN,15,data/sds_paper/SDS_Chlorine_EN_Hach.pdf,bacc3317bec67d9c07ec527af758c7a87229a135e03d30f2dd3eb75cde3b8b85,,1,1,2,3,3,3,4,4,4,6
+Ethanol Bio,Roche,EN,21,data/sds_paper/SDS_EthanolBio_EN_Roche.pdf,6d9dc88836ee21cd565b1987fcbe045c3e4308e5a40db8667695a3403d0acf82,,1,1,1,2,2,3,3,3,4,7
+Gasoline Reformulated with Ethanol,Phillips 66,EN,11,data/sds_paper/SDS_Gasoline_EN_Phillips.pdf,987cc5c8a5009217e2e555e237495a2ee1008d50a8fd1fc105b63d4700211212,,1,1,2,2,3,3,4,5,6,7
+1K BC Piryt Silber VW Murakami,AkzoNobel,EN,16,data/sds_paper/SDS_Piryt_EN_AkzoNobel.pdf,6bd0c63af5c3b75b44acf1b1e831d434f31b296628a945a6cd59c4a19f1f0c95,,1,1,2,3,4,5,5,6,8,9
+Sulfuric acid (> 51%),Univar,EN,11,data/sds_paper/SDS_SULFURIC_EN_Univar.pdf,694d5ee9758fe1747249807d86fd2770c25aeabcf1295e16f468e2e25f3bed17,,1,1,2,2,2,3,3,4,4,5

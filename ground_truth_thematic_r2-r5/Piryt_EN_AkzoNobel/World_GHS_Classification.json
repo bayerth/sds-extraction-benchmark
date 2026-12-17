@@ -1,0 +1,55 @@
+{
+  "World_GHS_Classification": {
+    "Regulatory_Framework": [
+      "the OSHA Hazard Communication Standard (29 CFR 1910.1200)"
+    ],
+    "Classification": [
+      {
+        "Hazard_Class": "FLAMMABLE LIQUIDS",
+        "Hazard_Category": "2",
+        "Hazard_Statements": "Highly flammable liquid and vapor."
+      },
+      {
+        "Hazard_Class": "SKIN IRRITATION",
+        "Hazard_Category": "2",
+        "Hazard_Statements": "Causes skin irritation."
+      },
+      {
+        "Hazard_Class": "EYE IRRITATION",
+        "Hazard_Category": "2A",
+        "Hazard_Statements": "Causes serious eye irritation."
+      },
+      {
+        "Hazard_Class": "CARCINOGENICITY",
+        "Hazard_Category": "2",
+        "Hazard_Statements": "Suspected of causing cancer."
+      },
+      {
+        "Hazard_Class": "SPECIFIC TARGET ORGAN TOXICITY (SINGLE EXPOSURE)",
+        "Hazard_Category": "3",
+        "Hazard_Statements": "May cause drowsiness or dizziness.",
+        "Additional_Statement": "Narcotic effects"
+      }
+    ],
+    "Product_Verdict": [
+      "This material is considered hazardous by the OSHA Hazard Communication Standard (29 CFR 1910.1200)."
+    ]
+  },
+  "Acute_Toxicity_Estimation": {
+    "Oral": [
+      {
+        "Unit": "mg/kg",
+        "Value": "9496.6"
+      }
+    ],
+    "Dermal": [
+      {
+        "Unit": "mg/kg",
+        "Value": "34528"
+      }
+    ]
+  },
+  "Notes": {
+    "Comments": "WARNING: This product contains less than 1% of a chemical known to the State of California to cause birth defects or other reproductive harm."
+  }
+}

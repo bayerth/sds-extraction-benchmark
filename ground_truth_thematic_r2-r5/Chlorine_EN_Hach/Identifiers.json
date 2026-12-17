@@ -1,0 +1,34 @@
+{
+  "Identifiers": {
+    "Names": [
+      {
+        "Type": "Product_Name",
+        "Name": "Chlorine (Free) Buffer Solution, F/CL17",
+        "Language": "en",
+        "Sequence": 1
+      }
+    ],
+    "Numbers": [
+      {
+        "Type": "Version",
+        "Number": "1",
+        "Sequence": 1
+      },
+      {
+        "Type": "Product_Number",
+        "Number": "8867700",
+        "Sequence": 2
+      },
+      {
+        "Type": "SDS_Number",
+        "Number": "M00470",
+        "Sequence": 3
+      },
+      {
+        "Type": "UN_Number",
+        "Number": "UN1824",
+        "Sequence": 4
+      }
+    ]
+  }
+}

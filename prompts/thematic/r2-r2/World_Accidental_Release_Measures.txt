@@ -1,0 +1,1 @@
+Use section 6 only. Keep personal/environmental precautions, containment, cleanup and printed cross-references in their own topics. Preserve non-emergency versus emergency-responder and small versus large spill scopes. Do not relocate a reference from an environmental paragraph to the separate cross-reference field unless printed there.

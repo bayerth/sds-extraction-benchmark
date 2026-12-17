@@ -1,0 +1,73 @@
+{
+  "World_Firefighting_Measures": {
+    "Suitable_Media": [
+      {
+        "Source_Headings": [
+          "Extinguishing media",
+          "Suitable extinguishing media"
+        ],
+        "Text": [
+          "Use dry chemical, CO₂, water spray (fog) or foam."
+        ]
+      }
+    ],
+    "Unsuitable_Media": [
+      {
+        "Source_Headings": [
+          "Extinguishing media",
+          "Unsuitable extinguishing media"
+        ],
+        "Text": [
+          "Do not use water jet."
+        ]
+      }
+    ],
+    "Specific_Hazards": [
+      {
+        "Source_Headings": [
+          "Specific hazards arising from the chemical"
+        ],
+        "Text": [
+          "Highly flammable liquid and vapor. In a fire or if heated, a pressure increase will occur and the container may burst, with the risk of a subsequent explosion. Runoff to sewer may create fire or explosion hazard."
+        ]
+      }
+    ],
+    "Hazardous_Combustion_Products": [
+      {
+        "Source_Headings": [
+          "Specific hazards arising from the chemical",
+          "Hazardous thermal decomposition products",
+          "Decomposition products may include the following materials"
+        ],
+        "Text": [
+          "carbon dioxide",
+          "carbon monoxide",
+          "metal oxide/oxides"
+        ],
+        "Context": [
+          "Decomposition products may include the following materials"
+        ]
+      }
+    ],
+    "Firefighting_Procedures": [
+      {
+        "Source_Headings": [
+          "Special protective actions for fire-fighters"
+        ],
+        "Text": [
+          "Promptly isolate the scene by removing all persons from the vicinity of the incident if there is a fire. No action shall be taken involving any personal risk or without suitable training. Move containers from fire area if this can be done without risk. Use water spray to keep fire-exposed containers cool."
+        ]
+      }
+    ],
+    "Protective_Equipment": [
+      {
+        "Source_Headings": [
+          "Special protective equipment for fire-fighters"
+        ],
+        "Text": [
+          "Fire-fighters should wear appropriate protective equipment and self-contained breathing apparatus (SCBA) with a full face-piece operated in positive pressure mode."
+        ]
+      }
+    ]
+  }
+}

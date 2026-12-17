@@ -1,0 +1,148 @@
+{
+  "World_Personal_Protection_Measures": {
+    "Eye_and_Face_Protection": [
+      {
+        "Text": [
+          "Zum Schutz gegen mögliche Spritzer sollte eine Schutzbrille mit Seitenschildern oder eine dichtschließende Chemikalien-Schutzbrille.",
+          "Der Augenschutz sollte konform zur EN 166 sein."
+        ]
+      }
+    ],
+    "Hand_Protection": [
+      {
+        "Source_Headings": [
+          "Handschutz"
+        ],
+        "Text": [
+          "Chemikalienbeständige Schutzhandschuhe (EN 374)."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Handschutz",
+          "Geeignete Materialen bei kurzfristigem Kontakt bzw. Spritzern (Empfohlen: Mindestens Schutzindex 2, entsprechend > 30 Minuten Permeationszeit nach EN 374):"
+        ],
+        "Conditions": "Geeignete Materialen bei kurzfristigem Kontakt bzw. Spritzern(Empfohlen:Mindestens Schutzindex 2,entsprechend > 30 Minuten Permeationszeit nach EN 374)",
+        "Text": [
+          "Nitrilkautschuk (NBR; >= 0,4 mm Schichtdicke)"
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Handschutz",
+          "Geeignete Materialien auch bei längerem, direktem Kontakt (Empfohlen: Schutzindex 6, entsprechend > 480 Minuten Permeationszeit nach EN 374):"
+        ],
+        "Conditions": "Geeignete Materialien auch bei längerem,direktem Kontakt(Empfohlen:Schutzindex 6,entsprechend > 480 Minuten Permeationszeit nach EN 374)",
+        "Text": [
+          "Nitrilkautschuk (NBR; >= 0,4 mm Schichtdicke)"
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Handschutz"
+        ],
+        "Text": [
+          "Die Angaben basieren auf Literaturangaben und Informationen von Handschuhherstellern oder sind durch Analogieschluß von ähnlichen Stoffen abgeleitet."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Handschutz"
+        ],
+        "Text": [
+          "Es ist zu beachten, dass die Gebrauchsdauer eines Chemikalienschutzhandschuhs in der Praxis auf Grund der vielen Einflußfaktoren (z.B. Temperatur) deutlich kürzer als die nach EN 374 ermittelte Permeationszeit sein kann."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Handschutz"
+        ],
+        "Text": [
+          "Bei Abnutzungserscheinungen ist der Handschuh zu wechseln."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Handschutz"
+        ],
+        "Text": [
+          "Polyethylen- oder Polypropylenhandschuhe werden empfohlen, wenn große Mengen eingesetzt werden."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Handschutz"
+        ],
+        "Text": [
+          "Nicht PVC-, Gummi - oder Nylonhandschuhe verwenden."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Handschutz"
+        ],
+        "Text": [
+          "Augenschutz sollte verwendet werden, wenn Spritzgefahr besteht."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Handschutz"
+        ],
+        "Text": [
+          "Keine PVC-, Gummi- oder Nylon-Handschuhe verwenden."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Handschutz"
+        ],
+        "Text": [
+          "Bitte beachten Sie, dass die Verwendbarkeit chemikalienresistenter Handschuhe aufgrund zahlreicher Einflussfaktoren (wie z. B. Temperatur) deutlich verkuerzt sein kann."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Handschutz"
+        ],
+        "Text": [
+          "Entsprechende Evaluierung des Risikopotenzials sollte von den Benutzern durchgefuehrt werden."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Handschutz"
+        ],
+        "Text": [
+          "Bei sichtbaren Rissen oder Anzeichen von Verschleiss sollten die Handschuhe ausgetauscht werden."
+        ]
+      }
+    ],
+    "Skin_and_Body_Protection": [
+      {
+        "Text": [
+          "Bei der Arbeit geeignete Schutzkleidung tragen.",
+          "Die Schutzkleidung sollte konform zur EN 14605 für Flüssigkeitsspritzer oder zur EN 13982 für Stäube sein."
+        ]
+      }
+    ],
+    "Respiratory_Protection": [
+      {
+        "Text": [
+          "Für ausreichende Be- und Entlüftung sorgen.",
+          "Eine zugelassene Atemschutzmaske bzwAtemschutzgerät mit geeigneter Kartusche für organische Dämpfe sollte getragen werden, wenn das Produkt in einer schlecht belüfteten Umgebung verwendet wird",
+          "Filtertyp: A (EN 14387)"
+        ]
+      }
+    ],
+    "Other_Information": [
+      {
+        "Text": [
+          "Die Informationen zur vorgeschlagenen persönlichen Schutzausrüstungen haben nur eine beratende Funktion.",
+          "Eine vollständige Risikoabschätzung sollte vor der Verwendung des Produktes durchgeführt werden, um einzuschätzen, ob sich die angezeigten persönlichen Schutzausrüstungen für die örtlichen Gegebenheiten eignen.",
+          "Die persönliche Schutzausrüstung sollte konform zu den maßgeblichen EU-Standards sein."
+        ]
+      }
+    ]
+  }
+}

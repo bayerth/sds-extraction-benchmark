@@ -1,0 +1,133 @@
+SAFETY DATA SHEET
+according to the OSHA Hazard Communication Standard
+
+Abamectin (0.6%) Liquid Formulation
+
+
+Version     Revision Date:     SDS Number:       Date of last issue: 09/30/2023
+1.3         11/27/2023         10852650-00004    Date of first issue: 09/15/2022
+
+                             Use appropriate degowning techniques to remove potentially
+                                   contaminated clothing.
+    Hygiene measures                    :    If exposure to chemical is likely during typical use, provide
+                                eye flushing systems and safety showers close to the
+                                   working place.
+                           When using do not eat, drink or smoke.
+                                 Contaminated work clothing should not be allowed out of the
+                                    workplace.
+                           Wash contaminated clothing before re-use.
+                              The effective operation of a facility should include review of
+                                     engineering controls, proper personal protective equipment,
+                                      appropriate degowning and decontamination procedures,
+                                           industrial hygiene monitoring, medical surveillance and the
+                                use of administrative controls.
+
+SECTION 9. PHYSICAL AND CHEMICAL PROPERTIES
+
+    Appearance                                :   liquid
+
+    Color                                          :   clear
+
+                                    dark blue
+
+    Odor                                           :  No data available
+
+    Odor Threshold                          :  No data available
+
+   pH                                              :  No data available
+
+     Melting point/freezing point        :  No data available
+
+      Initial boiling point and boiling    :  No data available
+    range
+
+    Flash point                                 :  No data available
+
+    Evaporation rate                         :  No data available
+
+     Flammability (solid, gas)            :  Not applicable
+
+     Flammability (liquids)                 :  No data available
+
+    Upper explosion limit / Upper     :  No data available
+     flammability limit
+
+    Lower explosion limit / Lower     :  No data available
+     flammability limit
+
+    Vapor pressure                          :  No data available
+
+     Relative vapor density                :  No data available
+
+     Relative density                          :  No data available
+
+
+
+                                      6 / 21
+
+SAFETY DATA SHEET
+according to the OSHA Hazard Communication Standard
+
+Abamectin (0.6%) Liquid Formulation
+
+
+Version     Revision Date:     SDS Number:       Date of last issue: 09/30/2023
+1.3         11/27/2023         10852650-00004    Date of first issue: 09/15/2022
+
+    Density                                       :  No data available
+
+     Solubility(ies)
+       Water solubility                     :  No data available
+
+     Partition coefficient: n-               :  Not applicable
+     octanol/water
+     Autoignition temperature            :  No data available
+
+    Decomposition temperature       :  No data available
+
+     Viscosity
+        Viscosity, kinematic              :  No data available
+
+    Explosive properties                   :  Not explosive
+
+
+     Oxidizing properties                   :  The substance or mixture is not classified as oxidizing.
+
+    Molecular weight                        :  No data available
+
+     Particle size                                :  Not applicable
+
+
+
+SECTION 10. STABILITY AND REACTIVITY
+
+     Reactivity                                   :  Not classified as a reactivity hazard.
+    Chemical stability                       :  Stable under normal conditions.
+     Possibility of hazardous reac-    :  Can react with strong oxidizing agents.
+     tions
+    Conditions to avoid                    :  None known.
+    Incompatible materials               :  Oxidizing agents
+    Hazardous decomposition         :  No hazardous decomposition products are known.
+    products
+
+SECTION 11. TOXICOLOGICAL INFORMATION
+
+
+    Information on likely routes of exposure
+     Inhalation
+    Skin contact
+     Ingestion
+    Eye contact
+
+    Acute toxicity
+    Harmful if inhaled.
+
+    Product:
+    Acute oral toxicity                     :  Acute toxicity estimate: 4,000 mg/kg
+                                  Method: Calculation method
+
+    Acute inhalation toxicity            :  Acute toxicity estimate: 3.83 mg/l
+                                 Exposure time: 4 h
+                                    Test atmosphere: dust/mist
+
+                                      7 / 21

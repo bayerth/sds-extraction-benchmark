@@ -1,0 +1,217 @@
+{
+  "type": "object",
+  "properties": {
+    "Safety_Related_Properties": {
+      "type": "object",
+      "properties": {
+        "Flammability": {
+          "type": "object",
+          "properties": {
+            "Flammability_of_Liquids": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Assessment": {"type": ["string", "null"]}
+              }
+            },
+            "Flammability_of_Gases_Solids": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Assessment": {"type": ["string", "null"]}
+              }
+            },
+            "Flash_Point": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Closed_Cup": {"type": ["string", "null"]},
+                "Closed_Cup_Unit": {"type": ["string", "null"]},
+                "Method_for_Closed_Cup": {"type": ["string", "null"]},
+                "Open_Cup": {"type": ["string", "null"]},
+                "Open_Cup_Unit": {"type": ["string", "null"]},
+                "Method_for_Open_Cup": {"type": ["string", "null"]},
+                "Assessment": {"type": ["string", "null"]},
+                "Additional_Statement": {"type": ["string", "null"]}
+              }
+            },
+            "Auto_Ignition_Temperature": {
+              "type": "object",
+              "properties": {
+                "Not_applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Temperature": {"type": ["string", "null"]},
+                "Temperature_Unit": {"type": ["string", "null"]}
+              }
+            },
+            "Fire_Point": {
+              "type": "object",
+              "properties": {
+                "Not_applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Temperature": {"type": ["string", "null"]},
+                "Temperature_Unit": {"type": ["string", "null"]},
+                "Assessment": {"type": ["string", "null"]}
+              }
+            },
+            "Lower_Explosion_Limit": {
+              "type": "object",
+              "properties": {
+                "Not_applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Type": {"type": ["string", "null"]},
+                "Lower_Limit_Value": {"type": ["string", "null"]},
+                "Assessment": {"type": ["string", "null"]}
+              }
+            },
+            "Upper_Explosion_Limit": {
+              "type": "object",
+              "properties": {
+                "Not_applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Type": {"type": ["string", "null"]}
+              }
+            },
+            "Heat_of_Combustion": {
+              "type": "object",
+              "properties": {
+                "Not_applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Heat_Value": {"type": ["string", "null"]},
+                "Check": {"type": ["string", "null"]}
+              }
+            },
+            "Burning_Rate": {
+              "type": "object",
+              "properties": {
+                "Not_applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Rate_mm_per_s": {"type": ["string", "null"]},
+                "Time_seconds": {"type": ["string", "null"]}
+              }
+            },
+            "Minimum_Ignition_Energy": {
+              "type": "object",
+              "properties": {
+                "Not_applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Energy": {"type": ["string", "null"]},
+                "Unit": {"type": ["string", "null"]},
+                "Method": {"type": ["string", "null"]}
+              }
+            },
+            "Self_Ignition": {
+              "type": "object",
+              "properties": {
+                "Not_applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Temperature": {"type": ["string", "null"]},
+                "Temperature_Unit": {"type": ["string", "null"]},
+                "Method": {"type": ["string", "null"]},
+                "Assessment": {"type": ["string", "null"]}
+              }
+            },
+            "Self_Heating": {
+              "type": "object",
+              "properties": {
+                "Not_applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Assessment": {"type": ["string", "null"]}
+              }
+            }
+          }
+        },
+        "Reaction_and_Stability": {
+          "type": "object",
+          "properties": {
+            "Thermal_Decomposition_Temperature": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Temperature": {"type": ["string", "null"]},
+                "Unit": {"type": ["string", "null"]},
+                "Decomposition_Energy_Mass": {"type": ["string", "null"]},
+                "Decomposition_Energy_Unit": {"type": ["string", "null"]}
+              }
+            },
+            "Oxidizing": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Ci": {"type": ["string", "null"]},
+                "Method": {"type": ["string", "null"]},
+                "Assessment": {"type": ["string", "null"]}
+              }
+            },
+            "Corrosion_of_Metals": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Corrosion_Rate_nm_per_a": {"type": ["string", "null"]},
+                "Assessment": {"type": ["string", "null"]}
+              }
+            },
+            "Peroxides": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Assessment": {"type": ["string", "null"]},
+                "Additional_Statement": {"type": ["string", "null"]}
+              }
+            },
+            "Solvent_Separation_Test": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Emanation": {"type": ["boolean", "null"]},
+                "Value_in_percent": {"type": ["string", "null"]}
+              }
+            }
+          }
+        },
+        "Explosiveness": {
+          "type": "object",
+          "properties": {
+            "Explosiveness": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Assessment": {"type": ["string", "null"]}
+              }
+            },
+            "Dust_Explosion_Class": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Dust_Explosion_Class": {"type": ["string", "null"]}
+              }
+            }
+          }
+        },
+        "Other_Hazards": {
+          "type": "object",
+          "properties": {
+            "Asphyxiation_Hazard": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Assessment": {"type": ["string", "null"]}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

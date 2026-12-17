@@ -1,0 +1,58 @@
+{
+  "theme": "Physical_Chemical_Properties",
+  "document": "SDS_AceticAcid_EN_PanReac.pdf",
+  "source_section": "09_PHYSICAL_AND_CHEMICAL_PROPERTIES",
+  "source_pages": [
+    6,
+    7
+  ],
+  "source_pdf": "prompts/v3-r4/all-sections/few-shot/sds/SDS_AceticAcid_EN_PanReac.pdf",
+  "source_pdf_sha256": "c062cd22531cb9a6004a77c0e56c2326cee56e61c2064de1308b733219fb3571",
+  "source_excerpt_path": "prompts/v3-r4/all-sections/few-shot/sections/AceticAcid_EN_PanReac/09_PHYSICAL_AND_CHEMICAL_PROPERTIES.txt",
+  "source_excerpt_sha256": "3edbde1c9f05dd1c61ec6603e65734ff321181d7edaa2a611c3d4a2814d44e64",
+  "reference_basis": "Manual transcription of this source excerpt",
+  "target_schema": "schemas_thematic_r2-r2/Physical_Chemical_Properties.json",
+  "target_schema_sha256": "a6feca8005bfd470dd5dd4eb712c53fdd27a1a4550746cadf5008a4cef01afd0",
+  "source": "· Physical state\nLiquid\n· Colour:\nColourless\n· Odour:\nPungent\n· Odour threshold:\nNot determined.\n· Melting point/freezing point:\n17 °C\n· Boiling point or initial boiling point and boiling\nrange\n118 °C",
+  "output": {
+    "Physical_Chemical_Properties": {
+      "General": {
+        "Physical_State": [
+          {
+            "Value": "Liquid"
+          }
+        ],
+        "Color": [
+          {
+            "Value": "Colourless"
+          }
+        ],
+        "Odor": [
+          {
+            "Value": "Pungent"
+          }
+        ],
+        "Odor_Threshold": [
+          {
+            "Status": "not_determined",
+            "Status_Text": "Not determined."
+          }
+        ]
+      },
+      "Phase_Transitions": {
+        "Melting_Point": [
+          {
+            "Value": "17",
+            "Unit": "°C"
+          }
+        ],
+        "Boiling_Point": [
+          {
+            "Value": "118",
+            "Unit": "°C"
+          }
+        ]
+      }
+    }
+  }
+}

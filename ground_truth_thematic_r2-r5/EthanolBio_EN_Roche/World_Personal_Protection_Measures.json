@@ -1,0 +1,98 @@
+{
+  "World_Personal_Protection_Measures": {
+    "Eye_and_Face_Protection": [
+      {
+        "Text": [
+          "Safety glasses"
+        ]
+      }
+    ],
+    "Hand_Protection": [
+      {
+        "Text": "Nitrile rubber",
+        "Source_Headings": [
+          "In case of contact through splashing",
+          "Material"
+        ],
+        "Conditions": "In case of contact through splashing",
+        "Protection_Detail": "material"
+      },
+      {
+        "Text": "> 30 min",
+        "Source_Headings": [
+          "In case of contact through splashing",
+          "Break through time"
+        ],
+        "Conditions": "In case of contact through splashing",
+        "Protection_Detail": "breakthrough_time"
+      },
+      {
+        "Text": "> 0.11 mm",
+        "Source_Headings": [
+          "In case of contact through splashing",
+          "Glove thickness"
+        ],
+        "Conditions": "In case of contact through splashing",
+        "Protection_Detail": "thickness"
+      },
+      {
+        "Text": "butyl-rubber",
+        "Source_Headings": [
+          "In case of full contact",
+          "Material"
+        ],
+        "Conditions": "In case of full contact",
+        "Protection_Detail": "material"
+      },
+      {
+        "Text": "> 480 min",
+        "Source_Headings": [
+          "In case of full contact",
+          "Break through time"
+        ],
+        "Conditions": "In case of full contact",
+        "Protection_Detail": "breakthrough_time"
+      },
+      {
+        "Text": "> 0.4 mm",
+        "Source_Headings": [
+          "In case of full contact",
+          "Glove thickness"
+        ],
+        "Conditions": "In case of full contact",
+        "Protection_Detail": "thickness"
+      },
+      {
+        "Source_Headings": [
+          "Hand protection",
+          "Remarks"
+        ],
+        "Text": [
+          "Wear appropriate protective gloves to prevent skin contact.",
+          "Replace torn or punctured gloves promptly."
+        ]
+      }
+    ],
+    "Skin_and_Body_Protection": [
+      {
+        "Text": [
+          "Protective suit"
+        ]
+      }
+    ],
+    "Respiratory_Protection": [
+      {
+        "Text": [
+          "No personal respiratory protective equipment normally required."
+        ]
+      }
+    ],
+    "General_Protective_and_Hygiene_Measures": [
+      {
+        "Text": [
+          "Handle in accordance with good industrial hygiene and safety practice."
+        ]
+      }
+    ]
+  }
+}

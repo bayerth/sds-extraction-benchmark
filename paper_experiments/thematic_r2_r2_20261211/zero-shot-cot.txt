@@ -1,0 +1,1 @@
+Before answering, work step by step internally: locate the relevant source passages, match each fact to its material and schema field, and verify the resulting records against the source. Return only the final JSON object.

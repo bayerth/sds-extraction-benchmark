@@ -1,0 +1,52 @@
+{
+  "World_GHS_Classification": {
+    "Regulatory_Framework": [
+      "the 2012 OSHA Hazard Communication Standard (29 CFR 1910.1200)"
+    ],
+    "Classification": [
+      {
+        "Hazard_Class": "Skin corrosion/irritation",
+        "Hazard_Category": "1",
+        "Hazard_Statements": "H314 Causes severe skin burns and eye damage"
+      },
+      {
+        "Hazard_Class": "Serious eye damage/eye irritation",
+        "Hazard_Category": "1"
+      }
+    ],
+    "Product_Verdict": [
+      "This chemical is considered hazardous by the 2012 OSHA Hazard Communication Standard (29 CFR 1910.1200)"
+    ]
+  },
+  "Acute_Toxicity_Estimation": {
+    "Oral": [
+      {
+        "Status_Text": "No information available",
+        "Status": "no_data"
+      }
+    ],
+    "Dermal": [
+      {
+        "Status_Text": "No information available",
+        "Status": "no_data"
+      }
+    ],
+    "Inhalation": [
+      {
+        "Conditions": "dust/mist",
+        "Status_Text": "No information available",
+        "Status": "no_data"
+      },
+      {
+        "Conditions": "vapor",
+        "Status_Text": "No information available",
+        "Status": "no_data"
+      },
+      {
+        "Conditions": "gas",
+        "Status_Text": "No information available",
+        "Status": "no_data"
+      }
+    ]
+  }
+}

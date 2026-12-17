@@ -1,0 +1,55 @@
+{
+  "theme": "Safety_Related_Properties",
+  "document": "SDS_AceticAcid_EN_PanReac.pdf",
+  "source_section": "09_PHYSICAL_AND_CHEMICAL_PROPERTIES",
+  "source_pages": [
+    6,
+    7
+  ],
+  "source_pdf": "prompts/v3-r4/all-sections/few-shot/sds/SDS_AceticAcid_EN_PanReac.pdf",
+  "source_pdf_sha256": "c062cd22531cb9a6004a77c0e56c2326cee56e61c2064de1308b733219fb3571",
+  "source_excerpt_path": "prompts/v3-r4/all-sections/few-shot/sections/AceticAcid_EN_PanReac/09_PHYSICAL_AND_CHEMICAL_PROPERTIES.txt",
+  "source_excerpt_sha256": "3edbde1c9f05dd1c61ec6603e65734ff321181d7edaa2a611c3d4a2814d44e64",
+  "reference_basis": "Manual transcription of this source excerpt",
+  "target_schema": "schemas_thematic_r2-r2/Safety_Related_Properties.json",
+  "target_schema_sha256": "20fc1d3cad27970dd16d8b5f7a5e581b7b8dd0b82d960101a1ebaa8a7ff9d790",
+  "source": "· Lower and upper explosion limit\n· Lower:\n4 Vol %\n· Upper:\n16 Vol %\n· Flash point:\n39 °C\n· Auto-ignition temperature:\n463 °C\n· Decomposition temperature:\nNot determined.",
+  "output": {
+    "Safety_Related_Properties": {
+      "Flammability": {
+        "Lower_Explosion_Limit": [
+          {
+            "Value": "4",
+            "Unit": "Vol %"
+          }
+        ],
+        "Upper_Explosion_Limit": [
+          {
+            "Value": "16",
+            "Unit": "Vol %"
+          }
+        ],
+        "Flash_Point": [
+          {
+            "Value": "39",
+            "Unit": "°C"
+          }
+        ],
+        "Auto_Ignition_Temperature": [
+          {
+            "Value": "463",
+            "Unit": "°C"
+          }
+        ]
+      },
+      "Reaction_and_Stability": {
+        "Thermal_Decomposition_Temperature": [
+          {
+            "Status": "not_determined",
+            "Status_Text": "Not determined."
+          }
+        ]
+      }
+    }
+  }
+}

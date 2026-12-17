@@ -1,0 +1,65 @@
+{
+  "theme": "World_Accidental_Release_Measures",
+  "document": "SDS_desderman_DE_Schuelke.pdf",
+  "source_section": "06_ACCIDENTAL_RELEASE_MEASURES",
+  "source_pages": [
+    4
+  ],
+  "source_pdf": "prompts/v3-r4/all-sections/few-shot/sds/SDS_desderman_DE_Schuelke.pdf",
+  "source_pdf_sha256": "a5c155ecbaba77f754af772cab7be6a805c7324370843d2b56a37a77f4f480e5",
+  "source_excerpt_path": "prompts/v3-r4/all-sections/few-shot/sections/desderman_DE_Schuelke/06_ACCIDENTAL_RELEASE_MEASURES.txt",
+  "source_excerpt_sha256": "9ba5b51340d8ec1ba1314412bb0f59a713a16dd57f0ce342fce01270b8c10943",
+  "reference_basis": "configs/real-v3-r4-s01/few-shot/ground_truth/desderman_DE_Schuelke/06_ACCIDENTAL_RELEASE_MEASURES.json",
+  "target_schema": "schemas_thematic_r2-r2/World_Accidental_Release_Measures.json",
+  "target_schema_sha256": "634e783418870d348b7a5b9c7a4da6ab671a42cb66c32e5b25a9ea836aa61746",
+  "source": "ABSCHNITT 6: Maßnahmen bei unbeabsichtigter Freisetzung \n6.1 Personenbezogene Vorsichtsmaßnahmen, Schutzausrüstungen und in Notfällen \nanzuwendende Verfahren \nPersonenbezogene \nVorsichtsmaßnahmen \n \n:  Für angemessene Lüftung sorgen. \nAlle Zündquellen entfernen. \n \n \n6.2 Umweltschutzmaßnahmen \nUmweltschutzmaßnahmen \n \n:  Eindringen in den Untergrund vermeiden. \n \n6.3 Methoden und Material für Rückhaltung und Reinigung \nReinigungsverfahren \n \n:  Mit saugfähigem Material (z.B. Lappen, Vlies) aufwischen. \nMit inertem flüssigkeitsbindendem Material aufnehmen (z.B. \nSand, Silikagel, Säurebindemittel, Universalbindemittel, \nSägemehl). \n \n6.4 Verweis auf andere Abschnitte \nsiehe Abschnitt 8 + 13",
+  "output": {
+    "World_Accidental_Release_Measures": {
+      "Personal_Precautions": [
+        {
+          "Source_Headings": [
+            "Personenbezogene Vorsichtsmaßnahmen, Schutzausrüstungen und in Notfällen anzuwendende Verfahren",
+            "Personenbezogene Vorsichtsmaßnahmen"
+          ],
+          "Text": [
+            "Für angemessene Lüftung sorgen.",
+            "Alle Zündquellen entfernen."
+          ]
+        }
+      ],
+      "Environmental_Precautions": [
+        {
+          "Source_Headings": [
+            "Umweltschutzmaßnahmen",
+            "Umweltschutzmaßnahmen"
+          ],
+          "Text": [
+            "Eindringen in den Untergrund vermeiden."
+          ]
+        }
+      ],
+      "Cleaning_Up": [
+        {
+          "Source_Headings": [
+            "Methoden und Material für Rückhaltung und Reinigung",
+            "Reinigungsverfahren"
+          ],
+          "Text": [
+            "Mit saugfähigem Material (z.B. Lappen, Vlies) aufwischen.",
+            "Mit inertem flüssigkeitsbindendem Material aufnehmen (z.B. Sand, Silikagel, Säurebindemittel, Universalbindemittel, Sägemehl)."
+          ]
+        }
+      ],
+      "References_to_Other_Sections": [
+        {
+          "Source_Headings": [
+            "Verweis auf andere Abschnitte"
+          ],
+          "Text": [
+            "siehe Abschnitt 8 + 13"
+          ]
+        }
+      ]
+    }
+  }
+}

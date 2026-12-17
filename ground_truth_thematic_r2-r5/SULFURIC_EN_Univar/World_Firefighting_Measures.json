@@ -1,0 +1,66 @@
+{
+  "World_Firefighting_Measures": {
+    "Suitable_Media": [
+      {
+        "Source_Headings": [
+          "Suitable extinguishing media"
+        ],
+        "Text": [
+          "Use water spray, alcohol-resistant foam, dry chemical or carbon dioxide."
+        ]
+      }
+    ],
+    "Unsuitable_Media": [
+      {
+        "Source_Headings": [
+          "Unsuitable extinguishing media"
+        ],
+        "Text": [
+          "High volume water jet"
+        ]
+      }
+    ],
+    "Specific_Hazards": [
+      {
+        "Source_Headings": [
+          "Specific hazards during firefighting"
+        ],
+        "Text": [
+          "Do not allow run-off from fire fighting to enter drains or water courses."
+        ]
+      }
+    ],
+    "Hazardous_Combustion_Products": [
+      {
+        "Source_Headings": [
+          "Hazardous combustion products"
+        ],
+        "Text": [
+          "sulfur oxides",
+          "Gases hazardous to health may be formed.",
+          "Sulphuric acid"
+        ]
+      }
+    ],
+    "Other_Information": [
+      {
+        "Source_Headings": [
+          "Further information"
+        ],
+        "Text": [
+          "Collect contaminated fire extinguishing water separately. This must not be discharged into drains. Fire residues and contaminated fire extinguishing water must be disposed of in accordance with local regulations."
+        ]
+      }
+    ],
+    "Protective_Equipment": [
+      {
+        "Source_Headings": [
+          "Special protective equipment for firefighters"
+        ],
+        "Text": [
+          "Wear self-contained breathing apparatus for firefighting if necessary."
+        ]
+      }
+    ]
+  }
+}

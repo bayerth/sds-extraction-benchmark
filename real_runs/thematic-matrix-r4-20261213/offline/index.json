@@ -1,0 +1,89 @@
+{
+  "submitted": false,
+  "files": {
+    "carbon-images-cot-01.jsonl": {
+      "arm": "carbon-images-cot",
+      "count": 27,
+      "sha256": "b17827e4dbf6d9d086e50ffbcd20048aa1f4a92ac3d900494780e2d1c920b512",
+      "size": 142825898
+    },
+    "carbon-images-cot-02.jsonl": {
+      "arm": "carbon-images-cot",
+      "count": 13,
+      "sha256": "8a7d13fbc6598e13ef43f0d4be153398e5a8b00195f026f26c16a0b636ef7d23",
+      "size": 47239764
+    },
+    "carbon-images-ss-03.jsonl": {
+      "arm": "carbon-images-ss",
+      "count": 24,
+      "sha256": "fde0037490dc6c211c61fd1931c356365211e2dd5708b7d9c9fa861b62567f9d",
+      "size": 144055166
+    },
+    "carbon-images-ss-04.jsonl": {
+      "arm": "carbon-images-ss",
+      "count": 27,
+      "sha256": "6d7403acb0626a124c0ed0feae4b5d3e90df4f407fa4a4720a8497b6fcb683b1",
+      "size": 143158597
+    },
+    "carbon-images-ss-05.jsonl": {
+      "arm": "carbon-images-ss",
+      "count": 33,
+      "sha256": "65bcf66c4c74e86bd782a8c9e37a25915b82fe28321260ded24510e2b252fe09",
+      "size": 142763316
+    },
+    "carbon-images-ss-06.jsonl": {
+      "arm": "carbon-images-ss",
+      "count": 26,
+      "sha256": "1b0d36d8056ac370d39a15ba95e113663b19da365c06073bfc6e350fe6ff6050",
+      "size": 92579089
+    },
+    "carbon-images-zs-07.jsonl": {
+      "arm": "carbon-images-zs",
+      "count": 27,
+      "sha256": "1bbe587c1fac39d43724eefcec9ef7dfefeadddd20dddf730ac070de31812e6d",
+      "size": 142819769
+    },
+    "carbon-images-zs-08.jsonl": {
+      "arm": "carbon-images-zs",
+      "count": 13,
+      "sha256": "f4aecb138349ad7c2bacbbe43666bf92f24dfaaa70d09dc2a3b4862e45f4a843",
+      "size": 47236813
+    },
+    "carbon-text-cot-09.jsonl": {
+      "arm": "carbon-text-cot",
+      "count": 40,
+      "sha256": "52fdf3c44fb17a293ed7f7831c39b8841e8ae62993a1046b154d311a4b93735f",
+      "size": 1857194
+    },
+    "carbon-text-ss-10.jsonl": {
+      "arm": "carbon-text-ss",
+      "count": 110,
+      "sha256": "71b173001dd2e8ef1503e30572921dbdba52d2a29ec1f9f09dc7131b9eb322ec",
+      "size": 4982881
+    },
+    "carbon-text-zs-11.jsonl": {
+      "arm": "carbon-text-zs",
+      "count": 40,
+      "sha256": "3bfc8579f3488371f8b00672b82bc3765349325a8ca6ab16f9518d82a9aa175b",
+      "size": 1848114
+    },
+    "sol-images-cot-12.jsonl": {
+      "arm": "sol-images-cot",
+      "count": 27,
+      "sha256": "a491342763fbfffa12159f406395f9d3ced17700a78d51a6316e0691f1dc98a4",
+      "size": 142824926
+    },
+    "sol-images-cot-13.jsonl": {
+      "arm": "sol-images-cot",
+      "count": 13,
+      "sha256": "7bf86d872e22862ab1b1115416d043af30ade2b1d15f92eb8f7b156b85a9d12d",
+      "size": 47239296
+    },
+    "sol-text-cot-14.jsonl": {
+      "arm": "sol-text-cot",
+      "count": 40,
+      "sha256": "676bce1b55d83e987cb8b529f01d886445137c4f8d7a2e03f7627b7b3dd31ac3",
+      "size": 1855754
+    }
+  }
+}

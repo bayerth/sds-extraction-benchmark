@@ -1,0 +1,122 @@
+{
+  "Physical_Chemical_Properties": {
+    "General": {
+      "Physical_State": [
+        {
+          "Value": "fest"
+        }
+      ],
+      "Color": [
+        {
+          "Value": "natur"
+        }
+      ],
+      "Odor": [
+        {
+          "Value": "schwacher Eigengeruch, produktspezifisch"
+        }
+      ],
+      "Form": [
+        {
+          "Value": "Granulat"
+        }
+      ],
+      "Odor_Threshold": [
+        {
+          "Status": "not_applicable"
+        }
+      ]
+    },
+    "Phase_Transitions": {
+      "Melting_Point": [
+        {
+          "Unit": "°C",
+          "Value": "100 - 120",
+          "Method": "DIN 53736"
+        }
+      ],
+      "Boiling_Point": [
+        {
+          "Assessment": "Nicht bestimmbar. Stoff/Produkt zersetzt sich."
+        }
+      ],
+      "Vapor_Pressure": [
+        {
+          "Assessment": "Das Produkt ist ein nichtflüchtiger Feststoff."
+        }
+      ],
+      "Partition_Coefficient_n-Octanol/Water": [
+        {
+          "Status": "not_applicable",
+          "Status_Text": "nicht anwendbar"
+        }
+      ],
+      "Evaporation_Rate": [
+        {
+          "Assessment": "nicht anwendbar, Das Produkt ist ein nichtflüchtiger Feststoff."
+        }
+      ]
+    },
+    "Solutions": {
+      "Solubility_in_Water": [
+        {
+          "Assessment": [
+            "nicht löslich",
+            "20 °C, 1.013 hPa"
+          ]
+        }
+      ],
+      "pH": [
+        {
+          "Assessment": "Stoff/Gemisch ist nicht löslich (in Wasser)"
+        }
+      ]
+    },
+    "Particles": {
+      "Particle_Size_Distribution": [
+        {
+          "Assessment": "Studie ist nicht erforderlich."
+        }
+      ]
+    },
+    "Density": {
+      "Density": [
+        {
+          "Conditions": "20 °C",
+          "Value": "ca. 0,8 - 1,4",
+          "Assessment": "1.013 hPa",
+          "Unit": "g/cm3"
+        }
+      ],
+      "Relative_Density": [
+        {
+          "Conditions": "20 °C",
+          "Value": "ca. 0,8 - 1,4",
+          "Assessment": "1.013 hPa"
+        }
+      ],
+      "Relative_Vapor_Density": [
+        {
+          "Assessment": "nicht anwendbar, Das Produkt ist ein nichtflüchtiger Feststoff."
+        }
+      ],
+      "Bulk_Density": [
+        {
+          "Assessment": "ca. 500 - 1.000 kg/m3 (DIN 53466) (20 °C, 1.013 hPa)"
+        }
+      ]
+    },
+    "Viscosity": {
+      "Kinematic_Viscosity": [
+        {
+          "Assessment": "nicht anwendbar, das Produkt ist ein Feststoff"
+        }
+      ],
+      "Dynamic_Viscosity": [
+        {
+          "Assessment": "nicht anwendbar, das Produkt ist ein Feststoff"
+        }
+      ]
+    }
+  }
+}

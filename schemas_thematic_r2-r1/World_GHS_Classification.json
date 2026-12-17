@@ -1,0 +1,378 @@
+{
+  "type": "object",
+  "properties": {
+    "World_GHS_Classification": {
+      "type": "object",
+      "properties": {
+        "Regulatory_Framework": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Printed classification framework/citation, excluding the product hazardous/non-hazardous verdict itself."
+        },
+        "Product_Verdict": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Explicit overall product/mixture hazardous or non-hazardous classification verdict only; not endpoint-specific Section 11 negatives, transport verdicts or constituent claims."
+        },
+        "Classification": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "Hazard_Class": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                ]
+              },
+              "Hazard_Category": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                ]
+              },
+              "Route_of_Exposure": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                ]
+              },
+              "Hazard_Statements": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                ]
+              },
+              "Target_Organs": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                ]
+              },
+              "Classification_Procedure": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                ]
+              },
+              "Regulatory_Additional_Information": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                ]
+              },
+              "Additional_Statement": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                ]
+              }
+            },
+            "required": [
+              "Hazard_Class"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "Acute_Toxicity_Estimation": {
+      "type": "object",
+      "properties": {
+        "Oral": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Measurement"
+          },
+          "minItems": 1
+        },
+        "Dermal": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Measurement"
+          },
+          "minItems": 1
+        },
+        "Inhalation": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Measurement"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "Notes": {
+      "type": "object",
+      "properties": {
+        "Comments": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          ]
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "description": "Only a product-specific regulatory reproductive-hazard warning; preserve the complete warning, related final sentence and URL. Omit unrelated notes."
+    }
+  },
+  "required": [
+    "World_GHS_Classification"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "Measurement": {
+      "type": "object",
+      "properties": {
+        "Value": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          ],
+          "description": "Printed numeric/comparator result without a separable unit. Physical_State, Color, Odor and Form also retain their literal descriptive values here."
+        },
+        "Unit": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          ]
+        },
+        "Method": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          ],
+          "description": "Explicit measurement or calculation method, including printed cup type; do not infer a method."
+        },
+        "Conditions": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          ],
+          "description": "Explicit temperature, pressure, concentration or reference basis belonging to this result."
+        },
+        "Assessment": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          ],
+          "description": "Qualitative source assertion or residual explanation; use Value for a numeric result."
+        },
+        "Other_Information": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          ]
+        },
+        "Material": {
+          "type": "string",
+          "minLength": 1
+        },
+        "Status": {
+          "type": "string",
+          "enum": [
+            "no_data",
+            "not_applicable",
+            "not_determined"
+          ]
+        },
+        "Status_Text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "Source": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            }
+          ],
+          "description": "Explicit bibliographic/database citation attached to this result; not a test method or assessment."
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "minProperties": 1,
+      "anyOf": [
+        {
+          "required": [
+            "Value"
+          ]
+        },
+        {
+          "required": [
+            "Assessment"
+          ]
+        },
+        {
+          "required": [
+            "Status"
+          ]
+        },
+        {
+          "required": [
+            "Other_Information"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": "1.0.1",
+  "schema_family": "thematic",
+  "schema_revision": "thematic-r2-r1-20261211",
+  "description": "Extract source-supported facts for this theme only. Omit absent fields and defaults. Preserve Unicode, source digits, explicit availability and material/result ownership. Follow the coordinated thematic R2-r1 prompt."
+}

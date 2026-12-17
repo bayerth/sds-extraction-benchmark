@@ -1,0 +1,45 @@
+{
+  "World_Handling_and_Storage": {
+    "Safe_Handling": [
+      {
+        "Text": [
+          "See Engineering measures under EXPOSURE CONTROLS/PERSONAL PROTECTION section.",
+          "If sufficient ventilation is unavailable, use with local exhaust ventilation.",
+          "Do not get on skin or clothing.",
+          "Do not breathe mist or vapors.",
+          "Do not swallow.",
+          "Do not get in eyes.",
+          "Keep container tightly closed.",
+          "Take care to prevent spills, waste and minimize release to the environment."
+        ]
+      }
+    ],
+    "Hygiene_Measures": [
+      {
+        "Text": [
+          "Wash skin thoroughly after handling.",
+          "Handle in accordance with good industrial hygiene and safety practice, based on the results of the workplace exposure assessment"
+        ]
+      }
+    ],
+    "Storage_Conditions": [
+      {
+        "Text": [
+          "Keep in properly labeled containers.",
+          "Keep tightly closed.",
+          "Keep in a cool, well-ventilated place.",
+          "Store in accordance with the particular national regulations."
+        ]
+      }
+    ],
+    "Storage_Incompatibilities": [
+      {
+        "Text": [
+          "Do not store with the following product types:",
+          "Strong oxidizing agents",
+          "Gases"
+        ]
+      }
+    ]
+  }
+}

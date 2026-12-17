@@ -1,0 +1,203 @@
+[
+  {
+    "arm": "sol",
+    "config": "configs/thematic-r2-r2-seven/gpt-6.2-sol-seven-real-low.yaml",
+    "source": "configs/thematic-r2/gpt-6.2-sol-real-low.yaml",
+    "source_sha256": "c3181e2d48bf8a7715d6c701fc5f6e7d24db2748f36ab3c1a8062a2caee5727b",
+    "original_generation_settings": {
+      "models": [
+        {
+          "provider": "openai",
+          "protocol": "openai",
+          "model": "gpt-6.2-sol",
+          "max_output_tokens": 32768,
+          "client_kwargs": {
+            "pdf_mode": "images",
+            "image_dpi": 150
+          }
+        }
+      ],
+      "reasoning": "low",
+      "temperature": null,
+      "timeout": 1800,
+      "context_length": null,
+      "modes": [
+        "pymupdf",
+        "multimodal"
+      ],
+      "strategies": [
+        "zero-shot",
+        "zero-shot-cot"
+      ],
+      "documents": [
+        "SDS_Acetone_DE-EN_Roth_T906",
+        "SDS_CarbonDioxide_EN_Linde",
+        "SDS_Chlorine_EN_Hach",
+        "SDS_EthanolBio_EN_Roche",
+        "SDS_Gasoline_EN_Phillips",
+        "SDS_Loctite406_DE_Henkel",
+        "SDS_Piryt_EN_AkzoNobel",
+        "SDS_SULFURIC_EN_Univar",
+        "SDS_Sodium_EN_Ricca",
+        "SDS_ecovio_PS1606_DE_BASF"
+      ],
+      "repetitions": 1,
+      "structured_output": false,
+      "prompt_layout": "system-v1"
+    },
+    "planned_cases": 280,
+    "output_root": "real_runs/thematic-r2-r2-seven-20261211/gpt-6.2-sol/real-low"
+  },
+  {
+    "arm": "e4b",
+    "config": "configs/thematic-r2-r2-seven/gemma-e4b-4bit-seven-real-low.yaml",
+    "source": "configs/thematic-r2/gemma-e4b-4bit-real-low.yaml",
+    "source_sha256": "38435062894f40a00621a77e7191d4847fc21302255f8543dfa45bda09767640",
+    "original_generation_settings": {
+      "models": [
+        {
+          "provider": "lmstudio",
+          "protocol": "openai",
+          "model": "gemma-e4b-4bit",
+          "max_output_tokens": 32768,
+          "client_kwargs": {
+            "pdf_mode": "images",
+            "image_dpi": 150
+          }
+        }
+      ],
+      "reasoning": "low",
+      "temperature": 0.0,
+      "timeout": 1800,
+      "context_length": 131072,
+      "modes": [
+        "pymupdf",
+        "multimodal"
+      ],
+      "strategies": [
+        "zero-shot",
+        "zero-shot-cot"
+      ],
+      "documents": [
+        "SDS_Acetone_DE-EN_Roth_T906",
+        "SDS_CarbonDioxide_EN_Linde",
+        "SDS_Chlorine_EN_Hach",
+        "SDS_EthanolBio_EN_Roche",
+        "SDS_Gasoline_EN_Phillips",
+        "SDS_Loctite406_DE_Henkel",
+        "SDS_Piryt_EN_AkzoNobel",
+        "SDS_SULFURIC_EN_Univar",
+        "SDS_Sodium_EN_Ricca",
+        "SDS_ecovio_PS1606_DE_BASF"
+      ],
+      "repetitions": 1,
+      "structured_output": false,
+      "prompt_layout": "system-v1"
+    },
+    "planned_cases": 280,
+    "output_root": "real_runs/thematic-r2-r2-seven-20261211/gemma-e4b-4bit/real-low"
+  },
+  {
+    "arm": "31b",
+    "config": "configs/thematic-r2-r2-seven/gemma-4-31b-seven-real-low.yaml",
+    "source": "paper_experiments/thematic_v31_paper_low_20261209/zs_zscot/31b.yaml",
+    "source_sha256": "a3d6f90ae9a86e48924c69898f9c7a1e57b9dbaf45cb5a7a18bd828dec37840b",
+    "original_generation_settings": {
+      "models": [
+        {
+          "provider": "lmstudio",
+          "protocol": "openai",
+          "model": "google/gemma-4-31b@q4_k_m",
+          "max_output_tokens": 32768,
+          "client_kwargs": {
+            "pdf_mode": "images",
+            "image_dpi": 150
+          }
+        }
+      ],
+      "reasoning": "low",
+      "temperature": 0.0,
+      "timeout": 1800,
+      "context_length": 131072,
+      "modes": [
+        "pymupdf",
+        "multimodal"
+      ],
+      "strategies": [
+        "zero-shot",
+        "zero-shot-cot"
+      ],
+      "documents": [
+        "SDS_Acetone_DE-EN_Roth_T906",
+        "SDS_CarbonDioxide_EN_Linde",
+        "SDS_Chlorine_EN_Hach",
+        "SDS_EthanolBio_EN_Roche",
+        "SDS_Gasoline_EN_Phillips",
+        "SDS_Loctite406_DE_Henkel",
+        "SDS_Piryt_EN_AkzoNobel",
+        "SDS_SULFURIC_EN_Univar",
+        "SDS_Sodium_EN_Ricca",
+        "SDS_ecovio_PS1606_DE_BASF"
+      ],
+      "repetitions": 1,
+      "structured_output": false,
+      "prompt_layout": "system-v1"
+    },
+    "planned_cases": 280,
+    "output_root": "real_runs/thematic-r2-r2-seven-20261211/gemma-4-31b/real-low"
+  },
+  {
+    "arm": "carbon",
+    "config": "configs/thematic-r2-r2-seven/gemini-4-carbon-seven-real-low.yaml",
+    "source": "paper_experiments/thematic_v31_paper_low_20261209/openrouter_low/carbon.yaml",
+    "source_sha256": "0aaf434551dab4864c9402fcd931dfbf8c196e4dcad98e63b1cab2156b756661",
+    "original_generation_settings": {
+      "models": [
+        {
+          "provider": "openrouter",
+          "protocol": "openai",
+          "model": "google/gemini-4-carbon",
+          "max_output_tokens": 32768,
+          "client_kwargs": {
+            "pdf_mode": "images",
+            "image_dpi": 150,
+            "extra_body": {
+              "provider": {
+                "require_parameters": true
+              }
+            }
+          }
+        }
+      ],
+      "reasoning": "low",
+      "temperature": 0.0,
+      "timeout": 1800,
+      "context_length": 131072,
+      "modes": [
+        "pymupdf",
+        "multimodal"
+      ],
+      "strategies": [
+        "zero-shot",
+        "zero-shot-cot"
+      ],
+      "documents": [
+        "SDS_Acetone_DE-EN_Roth_T906",
+        "SDS_CarbonDioxide_EN_Linde",
+        "SDS_Chlorine_EN_Hach",
+        "SDS_EthanolBio_EN_Roche",
+        "SDS_Gasoline_EN_Phillips",
+        "SDS_Loctite406_DE_Henkel",
+        "SDS_Piryt_EN_AkzoNobel",
+        "SDS_SULFURIC_EN_Univar",
+        "SDS_Sodium_EN_Ricca",
+        "SDS_ecovio_PS1606_DE_BASF"
+      ],
+      "repetitions": 1,
+      "structured_output": false,
+      "prompt_layout": "system-v1"
+    },
+    "planned_cases": 280,
+    "output_root": "real_runs/thematic-r2-r2-seven-20261211/gemini-4-carbon/real-low"
+  }
+]

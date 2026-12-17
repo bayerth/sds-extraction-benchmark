@@ -1,0 +1,23 @@
+{
+  "original": "public-record-000383",
+  "shards": [
+    {
+      "path": "sol-batch/sol-images-cot-phillips-identifiers-503.jsonl",
+      "sha256": "883e7c07c84cde4eabb44759840b834b770d66ecb2dc4107e2d611de258d0fdc",
+      "ids": [
+        "sol-images-cot.SDS_Gasoline_EN_Phillips.Identifiers"
+      ],
+      "file": "public-record-002981",
+      "creating": true,
+      "batch": "public-record-000384",
+      "status": "completed",
+      "counts": {
+        "completed": 1,
+        "failed": 0,
+        "total": 1
+      },
+      "output_file": "public-record-002982",
+      "error_file": null
+    }
+  ]
+}

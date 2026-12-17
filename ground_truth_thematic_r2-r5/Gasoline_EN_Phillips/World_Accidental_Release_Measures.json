@@ -1,0 +1,35 @@
+{
+  "World_Accidental_Release_Measures": {
+    "Personal_Precautions": [
+      {
+        "Source_Headings": [
+          "Personal precautions, protective equipment and emergency procedures"
+        ],
+        "Text": [
+          "Extremely flammable. Spillages of liquid product will create a fire hazard and may form an explosive atmosphere. Keep all sources of ignition and hot metal surfaces away from spill/release if safe to do so. The use of explosion-proof electrical equipment is recommended. Stay upwind and away from spill/release. Avoid direct contact with material. For large spillages, notify persons down wind of the spill/release, isolate immediate hazard area and keep unauthorized personnel out. Wear appropriate protective equipment, including respiratory protection, as conditions warrant (see Section 8). See Sections 2 and 7 for additional information on hazards and precautionary measures."
+        ]
+      }
+    ],
+    "Environmental_Precautions": [
+      {
+        "Source_Headings": [
+          "Environmental Precautions"
+        ],
+        "Text": [
+          "Stop and contain spill/release if it can be done safely. Prevent spilled material from entering sewers, storm drains, other unauthorized drainage systems, and natural waterways. Use foam on spills to minimize vapors Use water sparingly to minimize environmental contamination and reduce disposal requirements. If spill occurs on water notify appropriate authorities and advise shipping of any hazard. Spills into or upon navigable waters, the contiguous zone, or adjoining shorelines that cause a sheen or discoloration on the surface of the water, may require notification of the National Response Center (phone number 800-424-8802)."
+        ]
+      }
+    ],
+    "Cleaning_Up": [
+      {
+        "Source_Headings": [
+          "Methods and material for containment and cleaning up"
+        ],
+        "Text": [
+          "Notify relevant authorities in accordance with all applicable regulations. Immediate cleanup of any spill is recommended. Dike far ahead of spill for later recovery or disposal. Absorb spill with inert material such as sand or vermiculite, and place in suitable container for disposal. If spilled on water remove with appropriate methods (e.g. skimming, booms or absorbents). In case of soil contamination, remove contaminated soil for remediation or disposal, in accordance with local regulations.",
+          "Recommended measures are based on the most likely spillage scenarios for this material; however local conditions and regulations may influence or limit the choice of appropriate actions to be taken. See Section 13 for information on appropriate disposal."
+        ]
+      }
+    ]
+  }
+}

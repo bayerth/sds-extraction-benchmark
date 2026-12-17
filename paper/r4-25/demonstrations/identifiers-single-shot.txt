@@ -1,0 +1,54 @@
+# Demonstration
+The source excerpt and reference answer below belong to the named EXAMPLE SDS. The example uses the same theme and JSON schema shown above. Extract only the TARGET SDS and preserve its own facts, wording, and associations.
+
+EXAMPLE DOCUMENT: SDS_AceticAcid_EN_PanReac.pdf
+EXAMPLE THEME: Identifiers
+BEGIN EXAMPLE SOURCE
+1.1 Product identifier
+· Trade name: Acetic acid
+· Article number: 1008
+· CAS Number:
+64-19-7
+· EC number:
+200-580-7
+· Index number:
+607-002-00-6
+· Registration number 01-2119475328-30-XXXX
+END EXAMPLE SOURCE
+
+BEGIN EXAMPLE ANSWER
+{
+  "Identifiers": {
+    "Names": [
+      {
+        "Type": "Product_Name",
+        "Name": "Acetic acid"
+      }
+    ],
+    "Numbers": [
+      {
+        "Type": "Article_Number",
+        "Number": "1008"
+      },
+      {
+        "Type": "CAS_Number",
+        "Number": "64-19-7"
+      },
+      {
+        "Type": "EC_Number",
+        "Number": "200-580-7"
+      },
+      {
+        "Type": "CLP_Index_Number",
+        "Number": "607-002-00-6"
+      },
+      {
+        "Type": "REACH_Registration_Number",
+        "Number": "01-2119475328-30-XXXX"
+      }
+    ]
+  }
+}
+END EXAMPLE ANSWER
+
+Return only the JSON for the TARGET SDS.

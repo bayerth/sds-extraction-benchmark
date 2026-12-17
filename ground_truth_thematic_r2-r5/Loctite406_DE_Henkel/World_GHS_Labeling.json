@@ -1,0 +1,61 @@
+{
+  "World_GHS_Labeling": {
+    "Signal_Words": [
+      "Achtung"
+    ],
+    "Supplementary_Hazard_Statements": [
+      "Cyanacrylat. Gefahr. Klebt innerhalb von Sekunden Haut und Augenlider zusammen.",
+      "Darf nicht in die Hände von Kindern gelangen."
+    ],
+    "Hazard_Inducing_Components": [
+      "Ethyl-2-cyanacrylat"
+    ],
+    "Hazard_Statements": [
+      {
+        "Code": "H315",
+        "Text": "Verursacht Hautreizungen."
+      },
+      {
+        "Code": "H319",
+        "Text": "Verursacht schwere Augenreizung."
+      },
+      {
+        "Code": "H335",
+        "Text": "Kann die Atemwege reizen."
+      }
+    ],
+    "Precautionary_Statements": [
+      {
+        "Category": "prävention",
+        "Code": "P261",
+        "Text": "Einatmen von Dampf vermeiden."
+      },
+      {
+        "Category": "prävention",
+        "Code": "P280",
+        "Text": "Schutzhandschuhe/Augenschutz tragen."
+      },
+      {
+        "Category": "reaktion",
+        "Code": "P337+P313",
+        "Text": "Bei anhaltender Augenreizung: Ärztlichen Rat einholen/ärztliche Hilfe hinzuziehen."
+      },
+      {
+        "Category": "reaktion",
+        "Code": "P305+P351+P338",
+        "Text": "BEI KONTAKT MIT DEN AUGEN: Einige Minuten lang behutsam mit Wasser spülen. Eventuell vorhandene Kontaktlinsen nach Möglichkeit entfernen. Weiter spülen."
+      },
+      {
+        "Category": "entsorgung",
+        "Code": "P501",
+        "Text": "Inhalt/Behälter gemäß nationalen Vorschriften der Entsorgung zuführen."
+      }
+    ],
+    "Pictograms": [
+      "GHS07"
+    ],
+    "Regulatory_Framework": [
+      "Kennzeichnungselemente (CLP):"
+    ]
+  }
+}

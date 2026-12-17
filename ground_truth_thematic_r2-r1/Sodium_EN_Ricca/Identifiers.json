@@ -1,0 +1,24 @@
+{
+  "Identifiers": {
+    "Names": [
+      {
+        "Type": "Product_Name",
+        "Name": "Sodium Hydroxide 0.0200 Molar (M/50)",
+        "Language": "en",
+        "Sequence": 1
+      }
+    ],
+    "Numbers": [
+      {
+        "Type": "Product_Number",
+        "Number": "BS0256M",
+        "Sequence": 1
+      },
+      {
+        "Type": "Other_Product_Number",
+        "Number": "BS0256M-20",
+        "Sequence": 2
+      }
+    ]
+  }
+}

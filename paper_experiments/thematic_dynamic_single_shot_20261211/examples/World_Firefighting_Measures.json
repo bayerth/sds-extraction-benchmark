@@ -1,0 +1,64 @@
+{
+  "theme": "World_Firefighting_Measures",
+  "document": "SDS_AceticAcid_EN_PanReac.pdf",
+  "source_section": "05_FIREFIGHTING_MEASURES",
+  "source_pages": [
+    3,
+    4
+  ],
+  "source_pdf": "prompts/v3-r4/all-sections/few-shot/sds/SDS_AceticAcid_EN_PanReac.pdf",
+  "source_pdf_sha256": "c062cd22531cb9a6004a77c0e56c2326cee56e61c2064de1308b733219fb3571",
+  "source_excerpt_path": "prompts/v3-r4/all-sections/few-shot/sections/AceticAcid_EN_PanReac/05_FIREFIGHTING_MEASURES.txt",
+  "source_excerpt_sha256": "6544da08d6eff5079b11b0810feb1533d9b0c311ea465ba13dfe0632419f8b56",
+  "reference_basis": "prompts/v3-r4/all-sections/few-shot/ground_truth/AceticAcid_EN_PanReac/05_FIREFIGHTING_MEASURES.json",
+  "target_schema": "schemas_thematic_r2-r2/World_Firefighting_Measures.json",
+  "target_schema_sha256": "108dd06e5d5c0f9f0913779e858971b6be900060fcf0504686c2247a44775cb8",
+  "source": "SECTION 5: Firefighting measures\n· 5.1 Extinguishing media\n· Suitable extinguishing agents:\nCO2, powder or water spray. Fight larger fires with water spray or alcohol resistant foam.\n· 5.2 Special hazards arising from the substance or mixture\nIn case of fire, the following can be released:\nCarbon monoxide and carbon dioxide\nCombustible.\nForms explosive mixtures with air at ambient temperatures.\nVapours ara heavier than air and may spread along floors.\nBeware of backfiring.\nForms explosive mixtures with air on intense heating.\n· 5.3 Advice for firefighters\n· Protective equipment: Wear self-contained respiratory protective device.\n· Additional information\nCool endangered receptacles with water spray.\nDispose of fire debris and contaminated fire fighting water in accordance with official regulations.\n(Contd. on page 4)\n EU \n\nPage 4/12\nPrinting date 03.07.2025\nRevision: 03.07.2025\nVersion number 10.05 (replaces version 10.04)\nSafety data sheet\naccording to Regulation (EC) No 1907/2006, Article 31\nTrade name: Acetic acid\n(Contd. of page 3)\n60.1.12\nContain escaping vapours with water.",
+  "output": {
+    "World_Firefighting_Measures": {
+      "Suitable_Media": [
+        {
+          "Text": [
+            "CO2, powder or water spray.",
+            "Fight larger fires with water spray or alcohol resistant foam."
+          ]
+        }
+      ],
+      "Specific_Hazards": [
+        {
+          "Text": [
+            "Combustible.",
+            "Forms explosive mixtures with air at ambient temperatures.",
+            "Vapours ara heavier than air and may spread along floors.",
+            "Beware of backfiring.",
+            "Forms explosive mixtures with air on intense heating."
+          ]
+        }
+      ],
+      "Hazardous_Combustion_Products": [
+        {
+          "Text": [
+            "In case of fire, the following can be released:",
+            "Carbon monoxide and carbon dioxide"
+          ]
+        }
+      ],
+      "Protective_Equipment": [
+        {
+          "Text": [
+            "Wear self-contained respiratory protective device."
+          ]
+        }
+      ],
+      "Firefighting_Procedures": [
+        {
+          "Text": [
+            "Cool endangered receptacles with water spray.",
+            "Dispose of fire debris and contaminated fire fighting water in accordance with official regulations.",
+            "Contain escaping vapours with water."
+          ]
+        }
+      ]
+    }
+  }
+}

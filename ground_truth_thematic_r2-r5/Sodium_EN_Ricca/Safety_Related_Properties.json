@@ -1,0 +1,52 @@
+{
+  "Safety_Related_Properties": {
+    "Flammability": {
+      "Flammability_of_Liquids": [
+        {
+          "Status": "no_data",
+          "Assessment": "Non-flammable"
+        }
+      ],
+      "Flash_Point": [
+        {
+          "Status": "no_data"
+        }
+      ],
+      "Upper_Explosion_Limit": [
+        {
+          "Status": "no_data"
+        }
+      ],
+      "Lower_Explosion_Limit": [
+        {
+          "Status": "no_data"
+        }
+      ],
+      "Auto_Ignition_Temperature": [
+        {
+          "Status": "no_data"
+        }
+      ]
+    },
+    "Reaction_and_Stability": {
+      "Thermal_Decomposition_Temperature": [
+        {
+          "Status": "no_data"
+        }
+      ],
+      "Oxidizing": [
+        {
+          "Status": "no_data"
+        }
+      ]
+    },
+    "Explosiveness": {
+      "Explosiveness": [
+        {
+          "Status": "no_data",
+          "Assessment": "Not considered to be a fire or explosion hazard."
+        }
+      ]
+    }
+  }
+}

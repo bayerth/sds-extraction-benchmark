@@ -1,0 +1,42 @@
+{
+  "World_Accidental_Release_Measures": {
+    "Personal_Precautions": [
+      {
+        "Text": [
+          "Use personal protective equipment.",
+          "Follow safe handling advice (see section 7) and personal protective equipment recommendations (see section 8)."
+        ]
+      }
+    ],
+    "Environmental_Precautions": [
+      {
+        "Text": [
+          "Avoid release to the environment.",
+          "Prevent further leakage or spillage if safe to do so.",
+          "Prevent spreading over a wide area (e.g., by containment or oil barriers).",
+          "Retain and dispose of contaminated wash water.",
+          "Local authorities should be advised if significant spillages cannot be contained."
+        ]
+      }
+    ],
+    "Cleaning_Up": [
+      {
+        "Text": [
+          "Soak up with inert absorbent material.",
+          "For large spills, provide diking or other appropriate containment to keep material from spreading.",
+          "If diked material can be pumped, store recovered material in appropriate container.",
+          "Clean up remaining materials from spill with suitable absorbent.",
+          "Local or national regulations may apply to releases and disposal of this material, as well as those materials and items employed in the cleanup of releases.",
+          "You will need to determine which regulations are applicable."
+        ]
+      }
+    ],
+    "References_to_Other_Sections": [
+      {
+        "Text": [
+          "Sections 13 and 15 of this SDS provide information regarding certain local or national requirements."
+        ]
+      }
+    ]
+  }
+}

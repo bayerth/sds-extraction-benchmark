@@ -1,0 +1,856 @@
+% Manuscript R4 is a major revision of manuscript R2.
+\documentclass[pdflatex,sn-mathphys-num]{sn-jnl}
+\usepackage{graphicx,tikz,booktabs,tabularx,amsmath,amssymb,textcomp}
+\usepackage{listings,tcolorbox,colortbl}
+\newtcolorbox{paperlisting}[1]{colback=black!5,colframe=darkgray,
+  boxrule=.5pt,arc=2mm,boxsep=0pt,left=3pt,right=3pt,top=3pt,bottom=3pt,
+fonttitle=\small\bfseries,title={\strut#1}}
+\lstdefinestyle{firstaidjson}{basicstyle=\scriptsize\ttfamily,columns=fullflexible,
+  keepspaces=true,breaklines=true,breakatwhitespace=true,breakindent=0pt,
+showstringspaces=false,aboveskip=3pt,belowskip=3pt}
+% Figures 2 and 3 share field colours. The JSON remains verbatim.
+\definecolor{referenceField}{HTML}{9CDED3}
+\definecolor{extractedField}{HTML}{FFCC8F}
+\definecolor{categoryValue}{HTML}{D6C6FA}
+\definecolor{eyeClassValue}{HTML}{A9D6FF}
+\definecolor{eyeCategoryValue}{HTML}{FFE480}
+\newcommand{\aidmark}[2]{\begingroup\setlength{\fboxsep}{0.3pt}%
+\smash{\colorbox{#1}{\rule[-1.2pt]{0pt}{6.1pt}#2}}\endgroup}
+% Keep inline field names at their original width and baseline.
+\newcommand{\aidfield}[2]{\begingroup
+  \setlength{\fboxsep}{0.8pt}\kern-\fboxsep
+  \smash{\colorbox{#1}{\rule[-.22em]{0pt}{.98em}\texttt{#2}}}%
+\kern-\fboxsep\endgroup}
+\lstdefinestyle{eyeSchema}{literate=
+  {Following_Eye_Contact}{{\aidmark{referenceField}{\bfseries Following\char95 Eye\char95 Contact}}}{21}
+{Symptoms}{{\aidmark{extractedField}{\bfseries Symptoms}}}8}
+\raggedbottom
+\hypersetup{bookmarksdepth=2}
+\newcommand{\llm}{\textsc{LLM}}
+\newcommand{\sdsexample}{SULFURIC ACID (> 51\%)}
+\newcommand{\GemmaSmall}{Gemma~4 E4B}
+\newcommand{\GemmaLarge}{Gemma~4 31B}
+\newcommand{\GPTSol}{GPT-6.2 Sol}
+\newcommand{\GeminiCarbon}{Gemini~4 Carbon}
+\newcommand{\ZS}{ZS}
+\newcommand{\ZSCoT}{ZS+CoT}
+\newcommand{\FS}{FS}
+\begin{document}
+
+\title[Thematic extraction from safety data sheets]{Benchmarking Large Language Models for Safety Data Extraction}
+\author*[1]{\fnm{Thomas} \sur{Bayer}}\email{thomas.bayer@rwu.de}
+\author[1]{\fnm{Sören} \sur{Berlinger}}\email{soeren.berlinger@sap.com}
+\author[1]{\fnm{Jonas} \sur{Grill}}\email{jonas.grill@sap.com}
+
+\affil[1]{\orgname{Institute for Digital Transformation, Ravensburg-Weingarten University}}
+\affil*{\texttt{orcid: 0009-0007-4373-7933}}
+
+\abstract{We developed a standardized benchmark to assess how reliably large language models extract structured information from safety data sheets (SDSs) that vary in layout and terminology. Researchers can use the same JSON schemas, prompts and scoring rules to compare new models or extend the test set with additional SDSs and matching ground-truth annotations. We evaluated two commercial models (Gemini~4 Carbon and \mbox{GPT-6.2 Sol}) and three locally deployed open-weight models (Gemma~4 E4B, Gemma~4 31B and Qwen4 35B A3B) across eleven themes in eight English and two German SDSs. Each model processed the same 110 document--theme pairs using native PDF text and page images with zero-shot, single-shot and zero-shot chain-of-thought prompting. Across 3,300 responses containing 49,069 fact instances, we assessed schema validity, agreement on individual facts and exact agreement on complete responses after normalization. Carbon achieved the highest mean fact F1 with zero-shot prompting on page images (90.85\% across the 104 pairs with reference facts). Yet only 53 of the 110 responses (48.18\%) matched the reference in both content and structure after normalization. Even when assessing individual facts independently of sentence order within fields, none of the 30 configurations achieved full agreement across all eleven themes for any of the ten SDSs. We recommend evaluating models, prompts and input formats together on representative SDSs and retaining human review to detect omissions and misplaced warnings.}
+\keywords{Large language models, Safety data sheets, Information extraction, Benchmarking, Prompt engineering, Multimodal document processing}
+\maketitle
+
+\section{Introduction}
+
+Safety data sheets (SDSs) describe chemical hazards and protective measures. They support compliance with the European REACH and CLP regulations~\cite{EuropeanCommission2020,EuropeanParliamentCouncil2008CLP} and the U.S. Hazard Communication Standard, which aligns with the Globally Harmonized System (GHS)~\cite{OccupationalSafetyHealth2012}. Despite common reporting requirements, layout, terminology and completeness vary across suppliers. Extracting information manually is time-consuming and prone to error~\cite{khan2025indexing}. Figure~\ref{fig:Univar-Solutions-SDS} illustrates one challenge. An extraction system must preserve the link between each hazard class and its category.
+
+\begin{figure}[htbp]
+  \centering
+  \newcommand{\solvalue}[2]{\begingroup
+    \setlength{\fboxsep}{0.45pt}\kern-\fboxsep
+  \colorbox{#1}{\rule[-1.6pt]{0pt}{7.3pt}#2}\kern-\fboxsep\endgroup}
+  \begin{tikzpicture}
+    \node[anchor=south west,inner sep=0] (page) at (0,0)
+    {\includegraphics[height=1.104\linewidth]{fig-univar-page.png}};
+    \begin{scope}[x={(page.south east)},y={(page.north west)},
+        field/.style={draw=blue!55!black,line width=0.65pt},
+        tag/.style={anchor=east,fill=blue!55!black,text=white,
+      font=\sffamily\bfseries\scriptsize,inner sep=2pt}]
+      \tikzset{
+        inset/.style={draw=blue!55!black,fill=white,inner sep=3pt,
+        text width=171pt,align=left,font=\fontencoding{T1}\ttfamily\scriptsize},
+        example/.style={inset,anchor=north west}
+      }
+      % Multiply over the source glyphs to preserve their contrast.
+      \fill[referenceField,blend mode=multiply] (0.342,0.779) rectangle (0.569,0.795);
+      \fill[extractedField,blend mode=multiply] (0.056,0.4955) rectangle (0.185,0.5105);
+      \fill[categoryValue,blend mode=multiply] (0.342,0.4955) rectangle (0.458,0.5105);
+      \fill[eyeClassValue,blend mode=multiply] (0.056,0.4682) rectangle (0.239,0.4832);
+      \fill[eyeCategoryValue,blend mode=multiply] (0.342,0.4682) rectangle (0.445,0.4832);
+      \draw[field] (0.053,0.775) rectangle (0.576,0.799);
+      \node[tag] at (0.053,0.787) {A};
+      \draw[field] (0.576,0.787) -- (0.742,0.787);
+      \node[inset,anchor=west] (names) at (0.742,0.787)
+      {\textnormal{\scriptsize\bfseries \texttt{Names} item (schema excerpt)}\\
+        "Type": \textnormal{\{}"type":"string"\textnormal{\}},\\
+      "Name": \textnormal{\{}"type":"string"\textnormal{\}}};
+      \node[example] at (names.south west)
+      {\textnormal{\scriptsize\bfseries Product name (Sol excerpt)}\\
+        "Type": "Product\char95 Name",\\
+      "Name": "\solvalue{referenceField}{\sdsexample{}}"};
+      \draw[field] (0.053,0.4655) rectangle (0.465,0.513);
+      \node[tag] at (0.053,0.48925) {B};
+      \draw[field] (0.465,0.48925) -- (0.59,0.48925) -- (0.65,0.524) -- (0.742,0.524);
+      \node[inset,anchor=west] (classes) at (0.742,0.524)
+      {\textnormal{\scriptsize\bfseries \texttt{Classification} item (schema excerpt)}\\
+        "Hazard\char95 Class": \textnormal{\{}"type":"string"\textnormal{\}},\\
+      "Hazard\char95 Category": \textnormal{\{}"type":"string"\textnormal{\}}};
+      \node[example] at (classes.south west)
+      {\textnormal{\scriptsize\bfseries \texttt{Classification} items (Sol excerpt)}\\
+        "Hazard\char95 Class": "\solvalue{extractedField}{Skin corrosion}",\\[1pt]
+        "Hazard\char95 Category": "\solvalue{categoryValue}{Category 1A}"\par
+        \vspace{2pt}\hrule height .35pt\vspace{2pt}
+        "Hazard\char95 Class": "\solvalue{eyeClassValue}{Serious eye damage}",\\[1pt]
+      "Hazard\char95 Category": "\solvalue{eyeCategoryValue}{Category 1}"};
+    \end{scope}
+  \end{tikzpicture}
+  \caption{Two zero-shot extractions from the Univar sulfuric acid ($>51\%$) evaluation SDS (Table~\ref{tab:evaluation_sds}). GPT-6.2 Sol received the text of all eleven pages extracted with PyMuPDF. Each inset shows a schema excerpt (Table~\ref{tab:thematic-schemas}) above the corresponding response fields, with matching colours linking each extracted value to its source on page~1. (\textbf{A}) \texttt{Identifiers} gives the product name from Section~1. (\textbf{B}) \texttt{World\_GHS\_Classification} pairs both hazard classes in Section~2 with their respective categories.}
+  \label{fig:Univar-Solutions-SDS}
+\end{figure}
+
+Transformer-based large language models (LLMs)~\cite{10.5555/3295222.3295349} can extract structured information from scientific text~\cite{Dagdelen2024} and adapt to new tasks through in-context examples. How reliably LLMs preserve these links across SDSs from different suppliers remains unclear. Comparing models, input formats and prompting strategies requires a common set of extraction tasks and consistent rules for deciding which differences count as errors. We make three contributions.
+
+\noindent\textbf{A standardized benchmark.} We define eleven extraction tasks using one JSON schema per theme (Table~\ref{tab:thematic-schemas}). Each task covers the full SDS, so a theme can draw on several sections. Applying all eleven schemas to ten English and German SDSs yields 110 document--theme pairs with 1,527 annotated facts. Researchers can evaluate new models on these pairs or add SDSs with corresponding ground-truth annotations while keeping the schemas, prompts and scoring rules fixed.
+
+\noindent\textbf{Scoring at multiple levels.} We check schema validity and measure agreement with the reference separately for complete responses, content units and individual facts. For example, a response can satisfy the schema yet assign a hazard category to the wrong class. The archived responses and versioned scoring rules allow researchers to reassess the same outputs as the rules evolve.
+
+\noindent\textbf{A controlled comparison.} We evaluate two commercial models (\GeminiCarbon{} and \GPTSol{}) and three locally deployed open-weight models on the same tasks. The dense \GemmaSmall{} and \GemmaLarge{} models apply the same feed-forward network to every token within a layer~\cite{gemma4Card}. Qwen4 35B A3B uses a sparse mixture-of-experts (MoE) architecture that activates 3 billion of the core model's 35 billion parameters per token~\cite{qwen4Card}.
+
+For each model, we compare native PDF text and page images using zero-shot (ZS), single-shot (SS) and zero-shot chain-of-thought (ZS+CoT) prompting. SS is a form of few-shot (FS) prompting that adds one worked example from another supplier. ZS+CoT adds a stepwise check to the ZS prompt. We use general-purpose LLMs without domain-specific training or external retrieval from technical standards or multimodal knowledge graphs~\cite{lewis2020rag,zhang2025powerstandards,how2025visgraphrag}.
+
+Counting repeated occurrences separately, we identified 49,069 fact instances across 3,300 responses, including 37,289 reference matches (Table~\ref{tab:five-means}). The main benchmark used 64.1 million tokens in total (Table~\ref{tab:benchmark-tokens}).
+
+Section~\ref{section:related_work} reviews related work. Sections~\ref{sec:documents}--\ref{sec:evaluation} describe the benchmark and evaluation. Sections~\ref{sec:results} and~\ref{sec:discussion} present and interpret the results. Section~\ref{sec:conclusion} outlines practical implications and future work.
+
+\section{Related Work}\label{section:related_work}
+
+The automatic extraction of structured information from safety data sheets has been addressed using rule-based, machine learning and hybrid approaches. Fenton and Simske~\cite{fenton2021compliance} combined optical character recognition and neural networks for SDS processing, and Fenton et al.~\cite{fenton2023reporting} later examined how automated processing supports chemical reporting. Khan et al.~\cite{khan2025indexing} combined machine learning with expert rules to extract product identifiers and manufacturer and supplier details. Suman et al.~\cite{suman2024indexing} focused on composition, linking ingredient names to Chemical Abstracts Service (CAS) numbers and weight percentages.
+
+With the emergence of LLMs, researchers have explored generative approaches to SDS and technical document processing. Pekel et al.~\cite{pekel2026inventories} used LLMs to transfer SDS data into online chemical inventories, while Moreira-Filho et al.~\cite{moreira2025knime} combined PDF processing and LLMs in a KNIME workflow for toxicology. Schilling-Wilhelmi et al.~\cite{schilling2025chemical} reviewed methods for adapting and validating LLMs for chemical data extraction. Shiraee Kasmaee et al.~\cite{shiraeeKasmaee2024chemteb} introduced ChemTEB, a benchmark for chemical text embeddings that includes tasks based on SDSs. Lu et al.~\cite{lu2025pharmaceutical} proposed a representation of SDS information using SHACL and SKOS for semantic validation and integration.
+
+Many SDS extraction systems focus on a limited set of predefined fields or specific downstream applications, such as regulatory indexing or chemical inventory management~\cite{khan2025indexing,pekel2026inventories}. Our benchmark spans multiple SDS sections and includes measurements with their conditions and instructions whose scope depends on a heading.
+
+Beyond SDS-specific extraction, retrieval-augmented generation (RAG) provides a way to incorporate external domain knowledge. Lewis et al.~\cite{lewis2020rag} introduced a framework that retrieves passages to guide generation. Zhang et al.~\cite{zhang2025powerstandards} retrieved subgraphs from a knowledge graph of electrical standards to answer technical questions. How et al.~\cite{how2025visgraphrag} explored retrieval with multimodal knowledge graphs. An external source could help interpret an SDS term, but evaluators would still need to distinguish retrieved information from what the supplier actually wrote.
+
+Multi-document summarization offers methods for selecting information at different levels of detail. Zhang et al.~\cite{zhang2024coarsetofine} model relationships among documents, paragraphs and sentences. A later study groups training examples by difficulty and combines specialized summarization models in a mixture-of-experts framework~\cite{zhang2026curriculummds}. Within a single SDS, the difficulty of selecting evidence can depend on how far its context extends. In a kit SDS, for example, copying several rows without their shared heading can obscure which reagent they describe.
+
+ROUGE-SEM~\cite{zhang2024rougesem} combines lexical overlap with semantic similarity, whereas BERTScore~\cite{bert-score} compares contextual token embeddings. High similarity can mask an incorrect value, unit, negation or record assignment. We omit BERTScore because similarity alone establishes neither a projected exact match nor a true positive (Table~\ref{tab:thematic-scoring}).
+
+\paragraph{Position of this work.}
+We compare five LLMs and three prompting strategies on eleven themes using both text and page images from each SDS. The schema defines which facts belong together, while the input representation determines what evidence the model sees for those associations. We score both complete content units and individual facts. We retain the inputs and responses together with versioned evaluation rules so that we can measure how a change in scoring affects the same answers.
+
+\section{Documents and extraction themes}\label{sec:documents}
+
+We propose a single pipeline for extracting structured information from SDSs. Each request pairs the complete SDS, supplied as native PDF text or page images, with a JSON schema for one of eleven themes. We use the same documents and schemas across all five models and three prompting strategies.
+
+\subsection{Development and evaluation documents}
+
+We selected ten SDSs from ten suppliers for evaluation (Table~\ref{tab:evaluation_sds}). The eight English and two German documents span 148 pages and range from a nine-page SDS for a single solution to a 21-page kit SDS in which different headings assign similar instructions to different reagents. Five documents use numbered subsections. This purposive sample cannot separate the effects of language, supplier, product and layout.
+
+\begingroup
+\setlength{\intextsep}{9pt plus 2pt minus 4pt}
+\begin{table}[htbp]
+  \caption{The ten evaluation SDSs. Page counts and language refer to the archived editions. We count only subsections with printed decimal headings such as 2.1 or 12.3.}
+  \label{tab:evaluation_sds}
+  \small
+  \begin{tabularx}{\linewidth}{@{}Xccc@{}}
+    \toprule
+    Document (supplier) & Language & \shortstack{Numbered\\subsections} & Pages \\
+    \midrule
+    Acetone ROTISOLV, T906 (Carl Roth)~\cite{sdsRoth2025Acetone} & English & Yes & 20 \\
+    Carbon dioxide (Linde)~\cite{sdsLinde2024CarbonDioxide} & English & Yes & 17 \\
+    Chlorine (Free) Buffer Solution, F/CL17 (Hach)~\cite{sdsHach2018ChlorineBuffer} & English & No & 15 \\
+    LOCTITE 406 (Henkel)~\cite{sdsHenkel2024Loctite406} & German & Yes & 13 \\
+    Ethanol Bio (Roche Diagnostics)~\cite{sdsRoche2022EthanolBio} & English & No & 21 \\
+    Gasoline Reformulated with Ethanol (Phillips 66)~\cite{sdsPhillips2024Gasoline} & English & No & 11 \\
+    1K BC Piryt Silber VW Murakami (Akzo Nobel)~\cite{sdsAkzoNobel2020Piryt} & English & No & 16 \\
+    Sulfuric Acid ($>51\%$) (Univar Solutions)~\cite{sdsUnivar2023SulfuricGt51} & English & No & 11 \\
+    Sodium Hydroxide, 0.0200 Molar (Ricca)~\cite{sdsRicca2023SodiumHydroxide} & English & Yes & 9 \\
+    ecovio PS1606 (BASF)~\cite{sdsBasf2025Ecovio} & German & Yes & 15 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+\endgroup
+
+We developed the prototype on the Merck Abamectin and WD-40 Multi-Use SDSs~\cite{sdsMerck2023Abamectin,sdsWd402025MultiUse}. Frequent API failures and low field accuracy in the Abamectin pilot led us to exclude the local NVIDIA Nemotron 3 Nano Omni configuration.\footnote{\label{fn:development-pilots}See Supplement~S5 (p.~S--11) and \nolinkurl{SDS_EXTRACTION_SUPPLEMENT.md}, Sections~1--5.}
+
+For \GemmaLarge{}, 8-bit quantization outperformed 4-bit on mean field F1 (72.18\% vs.\ 69.51\% across 22 pairs), but we retained 4-bit weights because omitting one Roche case reversed the ranking. API-enforced structured output raised pooled field accuracy for GPT-6.1 Sol and Claude Opus 5.5 but lowered it for Qwen 3.8 27B, so we supplied the schema in the prompt and validated each parsed response.
+
+We chose native PyMuPDF text, which gave higher first-aid field accuracy than Docling and similar or higher fact F1 than PyMuPDF4LLM Markdown on WD-40.\textsuperscript{\ref{fn:development-pilots}}
+
+The examples for SS came from the SDSs for PanReac acetic acid~\cite{panreacAcetic2025} and desderman by Sch\"ulke \& Mayr~\cite{sdsSchuelke2024Desderman}. Neither product nor supplier appears in the evaluation set. For each theme, we used the same annotated excerpt across all evaluation documents and both input modes.
+
+\subsection{Thematic extraction schemas}
+
+For each theme, we include the same JSON \emph{generation schema} in every model's prompt and use it to validate field names, types and hierarchy. We fixed the prompts and thematic schemas at release~2, revision~2 (R2-r2), for scoring, we used release~2, revision~5 (R2-r5) of the reference annotations, with corrected passage boundaries and field assignments.\footnote{Release 1 was used in the original submission. Release 2 was developed in response to the reviewers’ comments during a major revision of the manuscript. For the development history, see Supplement~S2.1 and S3.1 (pp.~S--2 and S--4). Sections~S2 and~S3 of \nolinkurl{supplementary-thematic-R4.md} link to the inputs and revision history.} Figure~\ref{fig:first-aid-schema} shows the schema for \emph{First Aid Measures}.
+
+The eleven themes (Table~\ref{tab:thematic-schemas}) can span several SDS sections, and one section can cover several themes. \emph{GHS Classification} and \emph{GHS Labelling} are separate themes even though both appear in Section~2. For an explicit German storage class assignment, we search the entire SDS.
+
+\enlargethispage{6pt}
+We use the same $10\times11=110$  document–theme pairs under all six experimental conditions, defined by two input modalities and three prompting strategies. Of the 110 reference objects, 104 contain information (94.5\%) and the six empty objects (5.5\%) all concern \emph{German Storage Class}. Fields for which the SDS provides no information must be omitted. Explicit statements such as “no data available”, “not determined” or “not applicable” must be preserved. The schema imposes no fixed list length, hence, if an SDS reports two measurements, there is no basis for counting a third or fourth as absent.
+
+\begingroup\setlength{\intextsep}{7pt plus 2pt minus 2pt}
+\begin{table}[htbp]
+  \caption{Extraction themes and reference facts across ten SDSs (1,527 total). Single-shot sources are PanReac acetic acid (P) and desderman (D), with section numbers.}
+  \label{tab:thematic-schemas}
+  \renewcommand{\arraystretch}{0.96}
+  \small
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabularx}{\linewidth}{@{}lXrc@{}}
+    \toprule
+    Theme & Example of the required association & Facts & Source\\
+    \midrule
+    \emph{Identifiers} & Number and product or document role & 44 & P, 1.1\\
+    \emph{GHS Classification} & Hazard class, category and statement & 106 & P, 2.1\\
+    \emph{GHS Labelling} & Code, complete wording and package limit & 175 & P, 2.2\\
+    \emph{Physicochemical Properties} & Measurement, unit, condition and method & 273 & P, 9.1\\
+    \emph{Safety-Related Properties} & Flash point, scale and test method & 125 & P, 9.1\\
+    \emph{First Aid Measures} & Instruction and exposure route & 205 & D, 4\\
+    \emph{Firefighting Measures} & Extinguishing medium and suitability & 118 & P, 5\\
+    \emph{Accidental Release Measures} & Procedure and spill size & 126 & D, 6\\
+    \emph{Handling and Storage} & Storage condition and material & 198 & P, 7\\
+    \emph{Personal Protection Measures} & Glove material and exposure condition & 150 & D, 8.2\\
+    \emph{German Storage Class} & Explicit product class and description & 7 & D, 7\\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+\endgroup
+
+\begin{figure}[!htbp]
+  \centering
+  \begin{paperlisting}{\texttt{World\_First\_Aid\_Measures} schema}
+\begin{lstlisting}[style=firstaidjson,style=eyeSchema]
+{"$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:sds-extraction:thematic-r2-r2-20261211:World_First_Aid_Measures",
+  "title": "World_First_Aid_Measures",
+  "type": "object",
+  "properties": {"World_First_Aid_Measures": {"type": "object",
+      "properties": {"Following_Eye_Contact": {"$ref": "#/$defs/Passages"},
+        "Following_Ingestion": {"$ref": "#/$defs/Passages"},
+        "Following_Inhalation": {"$ref": "#/$defs/Passages"},
+        "Following_Skin_Contact": {"$ref": "#/$defs/Passages"},
+        "General_Information": {"$ref": "#/$defs/Passages"},
+        "Other_Information": {"$ref": "#/$defs/Passages"},
+        "Protection_of_First_Aid_Responders": {"$ref": "#/$defs/Passages"},
+        "Symptoms": {"$ref": "#/$defs/Passages"},
+        "Treatment": {"$ref": "#/$defs/Passages"}},
+      "additionalProperties": false}},
+  "additionalProperties": false,
+  "required": ["World_First_Aid_Measures"],
+  "$defs": {"Passage": {"type": "object",
+      "properties": {"Source_Headings": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1},
+        "Text": {"$ref": "#/$defs/TextValue"},
+        "Exposure_Route": {"type": "string", "enum": ["inhalation", "skin_contact", "eye_contact", "ingestion"]},
+        "Effect_Type": {"type": "string", "enum": ["acute_effects", "overexposure_signs"]},
+        "Audience": {"type": "string", "enum": ["non_emergency_personnel", "emergency_responders"]},
+        "Spill_Size": {"type": "string", "enum": ["small", "large"]},
+        "Protection_Detail": {"type": "string", "enum": ["material", "thickness", "breakthrough_time"]},
+        "Rating_Dimension": {"type": "string", "enum": ["health", "flammability", "instability"]},
+        "Context": {"$ref": "#/$defs/TextValue"},
+        "Material": {"$ref": "#/$defs/TextValue"},
+        "Conditions": {"$ref": "#/$defs/TextValue"}},
+      "additionalProperties": false,
+      "required": ["Text"]},
+    "Passages": {"type": "array", "items": {"$ref": "#/$defs/Passage"}, "minItems": 1},
+    "TextValue": {"oneOf": [{"type": "string", "minLength": 1},
+        {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1}]}}}
+\end{lstlisting}
+  \end{paperlisting}
+  \caption{The \texttt{World\_First\_Aid\_Measures} generation schema (R2-r2). The figure shows all fields and validation constraints but omits descriptions and version metadata. Local references replace repeated definitions. Shading identifies the two fields compared in Fig.~\ref{fig:first-aid-univar}.}
+  \label{fig:first-aid-schema}
+\end{figure}
+
+\paragraph{Identifiers and tabular data.}
+The extraction schemas cover a range of structural patterns, from simple key--value pairs to nested lists of measurements. Even when a product number and an SDS number appear on the same line, the model must preserve the role of each identifier. In a property table, a single cell may combine a value, a unit and a qualifier, while a column heading supplies the material or test condition. Each measurement record can retain these details together with the method and source. If the SDS prints two temperature scales, the model should copy both readings without converting either. A qualitative assessment and an explicit statement that a value is unavailable each carry information that an omitted field would lose.
+
+\paragraph{Classification, labelling and storage.}
+\emph{GHS Classification} links each hazard class to its category and statements under the stated regulatory framework. \emph{GHS Labelling} records signal words, pictograms by GHS identifier, and statement codes with their full wording and any package limits. \emph{German Storage Class} requires an explicit assignment to the product, which a general compatibility table alone cannot establish.
+
+\paragraph{Free-text instructions.}
+The five themes from \emph{First Aid Measures} through \emph{Personal Protection Measures} include long procedural instructions, embedded lists and conditional clauses. The schema allows a passage to contain a string or a list of strings. When a subheading applies to several sentences, the model can retain the printed heading path or record its meaning in a dedicated field, such as exposure route or spill size. Instructions for large spills must remain distinguishable from those for small spills.
+
+\enlargethispage{6pt}
+Figure~\ref{fig:first-aid-univar} compares the \emph{First Aid Measures} reference with the ZS response from GPT-6.2 Sol for the same Univar SDS and text input as in Fig.~\ref{fig:Univar-Solutions-SDS}. The reference places the warning about irreversible tissue damage and blindness under \aidfield{referenceField}{Following\_Eye\_Contact}. Sol preserves the wording and exposure route but assigns the warning to \aidfield{extractedField}{Symptoms}. Despite this difference, both objects satisfy the schema.
+
+\begin{figure}[!htbp]
+  \centering
+  % Keep the JSON verbatim. Shade each warning line behind the listing text.
+  \newcommand{\aidline}[2]{\rlap{\aidmark{warningTint}{\phantom{#1}}}#2}
+  \lstdefinestyle{eyeReference}{literate=
+    {Following_Eye_Contact}{{\aidmark{referenceField}{\bfseries Following\char95 Eye\char95 Contact}}}{21}
+    {Small}{{\aidline{Small amounts splashed into eyes can}{Small}}}5
+  {cause}{{\aidline{cause irreversible tissue damage and blindness.}{cause}}}5}
+  \lstdefinestyle{eyeExtraction}{literate=
+    {Symptoms}{{\aidmark{extractedField}{\bfseries Symptoms}}}8
+    {Small}{{\aidline{Small amounts splashed into eyes can}{Small}}}5
+    {cause}{{\rlap{\smash{\raisebox{-\baselineskip}{%
+        \aidmark{warningTint}{\phantom{blindness.}}}}}%
+  \aidline{cause irreversible tissue damage and}{cause}}}5}
+
+  \begin{minipage}[t]{.485\linewidth}
+    \vspace{0pt}
+    \colorlet{warningTint}{referenceField!58}
+    \begin{paperlisting}{(a) Reference annotation}
+\begin{lstlisting}[style=firstaidjson,basicstyle=\fontsize{6.5}{7.3}\selectfont\ttfamily,breakautoindent=false,style=eyeReference]
+{"World_First_Aid_Measures": {
+ "General_Information": [{
+  "Source_Headings": ["General advice"],
+  "Text": ["Move out of dangerous area. Consult a physician. Show this safety data sheet to the doctor in attendance. Do not leave the victim unattended."]}],
+ "Following_Inhalation": [{
+  "Source_Headings": ["If inhaled"],
+  "Text": ["If unconscious, place in recovery position and seek medical advice. If symptoms persist, call a physician."]}],
+ "Following_Skin_Contact": [{
+  "Source_Headings": ["In case of skin contact"],
+  "Text": ["Immediate medical treatment is necessary as untreated wounds from corrosion of the skin heal slowly and with difficulty. If on skin, rinse well with water. If on clothes, remove clothes."]}],
+ "Following_Eye_Contact": [{
+  "Source_Headings": ["In case of eye contact"],
+  "Text": ["Small amounts splashed into eyes can cause irreversible tissue damage and blindness. In the case of contact with eyes, rinse immediately with plenty of water and seek medical advice. Continue rinsing eyes during transport to hospital. Remove contact lenses. Protect unharmed eye. Keep eye wide open while rinsing. If eye irritation persists, consult a specialist."]}],
+ "Following_Ingestion": [{
+  "Source_Headings": ["If swallowed"],
+  "Text": ["Keep respiratory tract clear. Do NOT induce vomiting. Do not give milk or alcoholic beverages. Never give anything by mouth to an unconscious person. If symptoms persist, call a physician. Take victim immediately to hospital."]}]}}
+\end{lstlisting}
+    \end{paperlisting}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{.485\linewidth}
+    \vspace{0pt}
+    \colorlet{warningTint}{extractedField!58}
+    \begin{paperlisting}{(b) GPT-6.2 Sol extraction}
+\begin{lstlisting}[style=firstaidjson,basicstyle=\fontsize{6.5}{7.3}\selectfont\ttfamily,breakautoindent=false,style=eyeExtraction]
+{"World_First_Aid_Measures": {
+ "General_Information": [{
+  "Source_Headings": ["General advice"],
+  "Text": ["Move out of dangerous area.", "Consult a physician.", "Show this safety data sheet to the doctor in attendance.", "Do not leave the victim unattended."]}],
+ "Following_Inhalation": [{
+  "Source_Headings": ["If inhaled"],
+  "Exposure_Route": "inhalation",
+  "Text": ["If unconscious, place in recovery position and seek medical advice.", "If symptoms persist, call a physician."]}],
+ "Following_Skin_Contact": [{
+  "Source_Headings": ["In case of skin contact"],
+  "Exposure_Route": "skin_contact",
+  "Text": ["Immediate medical treatment is necessary as untreated wounds from corrosion of the skin heal slowly and with difficulty.", "If on skin, rinse well with water.", "If on clothes, remove clothes."]}],
+ "Following_Eye_Contact": [{
+  "Source_Headings": ["In case of eye contact"],
+  "Exposure_Route": "eye_contact",
+  "Text": ["In the case of contact with eyes, rinse immediately with plenty of water and seek medical advice.", "Continue rinsing eyes during transport to hospital.", "Remove contact lenses.", "Protect unharmed eye.", "Keep eye wide open while rinsing.", "If eye irritation persists, consult a specialist."]}],
+ "Following_Ingestion": [{
+  "Source_Headings": ["If swallowed"],
+  "Exposure_Route": "ingestion",
+  "Text": ["Keep respiratory tract clear.", "Do NOT induce vomiting.", "Do not give milk or alcoholic beverages.", "Never give anything by mouth to an unconscious person.", "If symptoms persist, call a physician.", "Take victim immediately to hospital."]}],
+ "Symptoms": [{
+  "Source_Headings": ["In case of eye contact"],
+  "Exposure_Route": "eye_contact",
+  "Text": "Small amounts splashed into eyes can cause irreversible tissue damage and blindness."}]}}
+\end{lstlisting}
+    \end{paperlisting}
+  \end{minipage}
+  \caption{\emph{First Aid Measures} in the Univar sulfuric acid ($>51\%$) evaluation SDS~\cite{sdsUnivar2023SulfuricGt51}. The complete R2-r5 reference (a) and the saved zero-shot response to full-document PyMuPDF text (b) retain the printed eye-contact heading. Shading pairs the warning with its field in each panel.}
+  \label{fig:first-aid-univar}
+\end{figure}
+
+\subsection{Reference construction and revision}\label{subsec:reference-construction}
+
+We transferred the archived annotations to the R2-r2 thematic schemas, validated the resulting objects and spot-checked values against the source PDFs. We compared the text and its multiplicity within each field before and after transfer. All 591 entries in the five narrative themes were preserved, including 374 across 50 evaluation objects and 217 across 15 development objects.\footnote{\label{fn:reference-revisions}See the supplement, Section~S3.1 (p.~S--4), for migration counts by document and reference corrections.}
+
+We set the basic scoring rules before the main comparisons. Disagreements between predictions and references led us to recheck the original PDFs, revealing that some annotations included an issue date in safety instructions or assigned a passage to the wrong field. We documented the corrections in R2-r3 through R2-r5 and rescored all five models against R2-r5.\textsuperscript{\ref{fn:reference-revisions}}
+
+Without an independent review by a second annotator, we could not assess inter-annotator agreement. Generalization to unseen suppliers also remains untested. Where SDS headings, layout or cross-references support several field assignments, scores measure agreement with our interpretation.
+
+We used OpenAI Codex to help refine the extraction schemas, draft and revise reference annotations, implement the extraction and scoring code, and prepare analyses and manuscript text.
+
+\section{Extraction pipeline}\label{sec:pipeline}
+
+For each experimental condition, the pipeline processes one complete SDS and one theme in five stages (Fig.~\ref{fig:pipeline}). It prepares the input and prompt, queries the model, parses and validates the JSON response, and scores it against the reference.
+
+\begin{enumerate}
+    \setlength{\itemsep}{0pt}
+  \item \textbf{Input and preprocessing.} For text input, PyMuPDF~\cite{pymupdf} extracts native text with \texttt{get\_text("text", sort=False)}. We concatenate pages in document order without OCR or Markdown conversion. For image input, we render each page as a JPEG at 150 dpi and submit the images in document order to all five models, setting the image detail parameter to \texttt{high}.
+  \item \textbf{Prompt generation.} The ZS system prompt specifies the theme schema and requests literal values, qualifiers, units and explicit statements of unavailability. For each theme (Table~\ref{tab:thematic-schemas}), SS appends the corresponding text excerpt from either the German SDS for desderman~\cite{sdsSchuelke2024Desderman} or the English SDS for PanReac acetic acid~\cite{panreacAcetic2025}, followed by the annotated JSON answer.\footnote{See Supplement~S14 (pp.~S--28 to S--31) for the complete SS prompt for \emph{Identifiers}.} ZS+CoT adds Listing~\ref{lst:firstaid-cot} to the prompt excerpted in Listing~\ref{lst:firstaid-zs}. The user message supplies the full target SDS as text or images. Its reference is used only for scoring.
+  \item \textbf{LLM inference.} We submit the prompt and SDS input via an OpenAI-compatible Chat Completions API without enabling schema enforcement. The prompt requests a single JSON~object. For each request, we record the model identifier, prompt fingerprint, input mode, raw completion and reported token counts.
+  \item \textbf{Output handling and post-processing.} We log whether the parser reads plain JSON, removes Markdown fences, repairs the payload or fails. We validate each object against the schema before scoring.
+  \item \textbf{Evaluation.} We score each parsed object against its versioned document--theme reference using projected exact match, content F1 and fact F1.\footnote{For case ledgers linking scores to responses, see \nolinkurl{supplementary-thematic-R4.md}, Sections~S1, S2 and~S4.}
+\end{enumerate}
+
+\begin{paperlisting}{Zero-shot prompt}
+\begin{lstlisting}[style=firstaidjson,caption={Zero-shot system prompt for \emph{First Aid Measures} (excerpt). Ellipses mark the embedded schema (Fig.~\ref{fig:first-aid-schema}) and omitted shared instructions.},label={lst:firstaid-zs}]
+Extract only the requested THEME from the entire TARGET SDS. Return one JSON object conforming to this schema:
+[...]
+Use section 4 first-aid instructions only. Keep exposure-route instructions separate from symptoms, treatment and responder protection. For symptom subheadings retain acute-effect versus over-exposure scope and the exposure route. Do not invent treatment or symptoms.
+[...]
+\end{lstlisting}
+\end{paperlisting}
+\begin{paperlisting}{Stepwise checking instruction}
+\begin{lstlisting}[style=firstaidjson,caption={Complete instruction appended to the same system prompt for zero-shot stepwise checking.},label={lst:firstaid-cot}]
+Before answering, work step by step internally: locate the relevant source passages, match each fact to its material and schema field, and verify the resulting records against the source. Return only the final JSON object.
+\end{lstlisting}
+\end{paperlisting}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\small,align=center},
+      box/.style={draw=black!55,rounded corners=2pt,fill=blue!4,minimum height=0.85cm,text width=3.0cm},
+    line/.style={->,thick,black!65}]
+    \node[box] (a) at (0,0) {Full SDS\\text or images};
+    \node[box] (b) at (4,0) {Theme schema\\and prompt};
+    \node[box] (c) at (8,0) {Model response\\and usage log};
+    \node[box] (d) at (8,-1.7) {Parse JSON\\record repairs};
+    \node[box] (e) at (4,-1.7) {Check original\\schema validity};
+    \node[box] (f) at (4,-3.4) {Match content\\and facts};
+    \node[box] (g) at (0,-3.4) {Versioned\\reference};
+    \draw[line] (a)--(b); \draw[line] (b)--(c); \draw[line] (c)--(d);
+    \draw[line] (d)--(e); \draw[line] (d.south)|-(f.east); \draw[line] (g)--(f);
+  \end{tikzpicture}
+  \caption{Data flow for one document and theme. The reference enters only during evaluation, when the matcher scores both valid and invalid parsed objects.}
+  \label{fig:pipeline}
+\end{figure}
+
+\section{Evaluation protocol}\label{sec:evaluation}
+\subsection{Experimental design}\label{sec:experimental-design}
+
+We used one serving configuration per model and retained one response per document--theme pair, input mode and prompt (Table~\ref{tab:design}). For example, each model produced six responses for \emph{First Aid Measures} on the Phillips SDS. Across 110 pairs, this gave 660 responses per model and 3,300 in total.
+
+\begin{table}[htbp]
+  \caption{Full factorial design with one retained response per combination.}
+  \label{tab:design}
+  \small
+  \begin{tabularx}{\linewidth}{@{}lrX@{}}
+    \toprule
+    Factor & Levels & Values\\
+    \midrule
+    Document & 10 & Supplier SDSs in Table~\ref{tab:evaluation_sds}\\
+    Extraction theme & 11 & Themes in Table~\ref{tab:thematic-schemas}\\
+    Model & 5 & E4B, 31B, Qwen4 (local), Carbon and Sol\\
+    Input & 2 & Native PyMuPDF text or page images at 150\,dpi\\
+    Prompt & 3 & ZS, SS or ZS+CoT\\
+    \midrule
+    Responses & \multicolumn{2}{l}{$10\times11\times5\times2\times3=3{,}300$ (660 per model)}\\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\smallskip\noindent\textbf{Matched comparisons.} We compared models at fixed document, theme, input and prompt. We compared SS and ZS+CoT separately with ZS for the same model, document, theme and input. We likewise compared images with text while holding the model, document, theme and prompt fixed.
+
+For each theme and strategy, R2-r2 system prompt hashes matched across models and input modes. Our evaluation software (scorer v8)~\cite{sdsPipeline} matches normalized passages and facts to the R2-r5 references (Section~\ref{sec:reference-agreement}). We counted compatible archived responses once. Sol used both direct and batch requests, so scheduling and prompt strategy partly overlap.\footnote{See Supplement~S1--S2 for data collection, retries and the earlier study, and S3.3 (p.~S--4) for scorer revisions.}
+
+% We developed the prompts and JSON schemas using Gemma on the Abamectin and WD-40 SDSs. We selected \GemmaSmall{} and \GemmaLarge{} to compare two dense models in the same family~\cite{gemma4Card} at 4-bit precision. \GPTSol{} and \GeminiCarbon{} provided hosted multimodal services.\footnote{For model selection, see the supplement, Section~S5 (p.~S--11), and \nolinkurl{SDS_EXTRACTION_SUPPLEMENT.md}, Section~2.}
+\smallskip\noindent\textbf{Model selection.} We compared \GemmaSmall{} and \GemmaLarge{} at 4-bit precision and used both to develop prompts and JSON schemas on the Abamectin and WD-40 SDSs. \GPTSol{} and \GeminiCarbon{} provided commercial multimodal services.\footnote{\label{fn:pilot-reasoning}For model selection and the Qwen~3.8 pilot, see Supplement~S5 (p.~S--11) and \nolinkurl{SDS_EXTRACTION_SUPPLEMENT.md}, Section~2.}
+
+We introduced Qwen4 only at evaluation to test whether the prompts and schemas transferred unchanged. We chose local inference after comparing it with the API at reasoning effort \texttt{none}, then selected \texttt{low} in a paired local comparison.\footnote{See the supplement, Sections~S7 and~S8, for the deployment comparison and the local reasoning ablation.}
+
+\smallskip\noindent\textbf{Serving conditions.} We ran both Gemma models and Qwen4 in a local installation of LM Studio at temperature zero. For Gemma we used GGUF Q4\_K\_M weights and requested a context of 131,072 tokens, while for Qwen4 we used Unsloth GGUF Q4\_K\_S weights with llama.cpp, seed 42 and a context of 132,096 tokens. We verified the load-time chat template for \texttt{low} and used no assistant prefill. We accessed Carbon via OpenRouter at temperature zero and Sol via the OpenAI API with default sampling settings. All five configurations used low reasoning effort and allowed up to 32,768 completion tokens.\footnote{See the supplement, Sections~S6 and~S8, for the separate local reasoning ablations.} We varied the ZS+CoT instruction independently of the reasoning setting.
+
+\smallskip\noindent\textbf{Computational resources and token usage.} The main benchmark used 64.1 million of the 115.5 million tokens recorded for thematic evaluation (109.9 million input, 5.6 million output). Table~\ref{tab:benchmark-tokens} gives the benchmark totals by model. Development and testing added an estimated 927.0 million tokens (905.8 million input, 21.2 million output), bringing the total to roughly 1.04 billion.\footnote{For E4B, mean request times for ZS and SS were 51.85 and 83.79\,s on text and 72.32 and 111.99\,s on images. Other inference overlapped all 140 new image requests. Sol batch jobs lacked comparable timings.} We count cached tokens as input and reported reasoning tokens as output.
+
+\smallskip\noindent\textbf{Response parsing.} All 3,300 responses were successfully parsed. Of these, 1,200 were directly parseable as JSON, including all 660 Sol responses, 525 from Qwen4 and 15 from Carbon. Removing Markdown code fences sufficed for another 2,096 responses (645 Carbon, 135 Qwen4, 660 Gemma 31B and 656 Gemma E4B). The remaining four E4B responses required automatic repair of missing or mismatched closing brackets using \texttt{json\_repair}. Only one of the four subsequently satisfied the schema.\footnote{See Supplement~S10.2 (p.~S--18) for the four JSON repairs.}
+
+\subsection{Measuring reference agreement}\label{sec:reference-agreement}
+
+We use projected exact match (EM), content F1 and fact F1 to assess agreement between the extracted information and the reference data. Projected EM equals 1 if the complete prediction and reference agree after both have been mapped to a common normalized representation, and 0 otherwise. Table~\ref{tab:thematic-scoring} defines the three metrics and illustrates how true positives (TP), false positives (FP), false negatives (FN) and true negatives (TN) are treated.
+The normalization rules are designed to prevent differences in document structure or typography from affecting extraction scores when the information and its semantic scope remain unchanged.
+
+For projected EM and fact F1, we split strings and lists of strings at sentence-final punctuation, accounting for common abbreviations and initials. Projected EM preserves sentence order, whereas fact F1 ignores order within the same field and scope. Content F1 retains string boundaries, so a paragraph break that splits a passage into two strings can prevent a match even when all facts agree.
+
+Scorer v8 applies the same rules to predictions and references. It ignores structural section labels, normalizes unit typography and treats optional null metadata as absent. When a decimal number precedes text without an explicit section marker, v8 removes the number only if it recognizes the heading. For example, it removes 8.2 from \emph{8.2 Exposure controls} but retains it in $8.2\,\mu\mathrm{m}$. We developed these rules after investigating cases in which v7 assigned a fact F1 score of zero to responses from the main benchmark.\footnote{\label{fn:scorer-v8}See Supplement~S15 (p.~S--32) for the paired sensitivity analysis and source review.}
+
+\newpage
+\begingroup\setlength{\intextsep}{7pt plus 2pt minus 2pt}
+\begin{table}[htbp]
+  \centering\fontsize{8}{9}\selectfont
+  \caption{Scoring rules illustrated with the two sentences under \emph{If inhaled} in Fig.~\ref{fig:first-aid-univar}. The reference stores $A$ and $B$ in one string $[AB]$. Commas separate strings. F1 and fact counts refer only to this passage, while EM assumes all other fields match.}
+  \label{tab:thematic-scoring}
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{.35\linewidth}@{}}
+    \toprule
+    Measure or outcome & Rule & Example or implication \\
+    \midrule
+    Projected EM & Score 1 if the complete projections agree and 0 otherwise. Within a text value, compare sentences in order across strings. &
+    $[A,B]$ scores 1, but reversing the sentences to $[B,A]$ gives 0. \\[2pt]
+    Content F1 & Match whole strings, qualified measurements or codes with their wording after normalization. &
+    $[A,B]$ scores 0\% because neither string matches the full passage $AB$. \\[2pt]
+    Fact F1 & Match sentences or scalars. If segmentation differs, count all reference facts when the full text agrees in order within the same field and scope. &
+    $[A,B]$ and $[B,A]$ both score 100\% because each sentence matches once. \\
+    \midrule
+    True positive (TP) & Match units one to one within the same field and scope. &
+    $[A]$ matches $A$ (1 TP). \\[2pt]
+    False positive (FP) & A predicted unit lacks a match. &
+    $[A,A,B]$ repeats $A$ (1 FP). \\[2pt]
+    False negative (FN) & A reference unit lacks a match. &
+    $[A]$ omits $B$ (1 FN). \\[2pt]
+    True negative (TN) & Open lists have no fixed set of absent values to count. &
+    An empty field earns no TN credit. Binary accuracy is undefined. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+\endgroup
+
+\begingroup
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+In Fig.~\ref{fig:first-aid-univar}, the misplaced warning counts as one FP in \aidfield{extractedField}{Symptoms} and one FN in \aidfield{referenceField}{Following\_Eye\_Contact}. With 21 of 22 sentences correctly assigned, fact F1 is 95.45\% ($21/22$) and EM is 0. Restoring the warning to its original position would raise fact F1 to 100\% and EM to 1. Content F1 would remain at zero because none of the 22 predicted strings matches a complete reference passage in its field.
+
+\smallskip\noindent\textbf{Scoring and aggregation.} Open-ended lists of measurements, statements and instructions have no fixed set of absent values. We therefore cannot count TNs or compute conventional accuracy. Alongside response-level EM, we report precision ($P$), recall ($R$) and their harmonic mean ($F_1$) for each unit type.
+\[
+  P=\frac{\mathrm{TP}}{\mathrm{TP}+\mathrm{FP}},\qquad
+  R=\frac{\mathrm{TP}}{\mathrm{TP}+\mathrm{FN}},\qquad
+  F_1=\frac{2\mathrm{TP}}{2\mathrm{TP}+\mathrm{FP}+\mathrm{FN}}.
+\]
+F1 is undefined when both sides are empty, so the six empty \emph{German Storage Class} targets leave 104 defined scores per condition. Schema validity and EM cover all 110 responses, and even empty structures must agree after projection for EM to equal 1.
+
+Mean F1 gives each defined document--theme pair equal weight, whereas pooling counts before calculating $P$, $R$ and $F_1$ gives more weight to records with more units. Each condition uses the same 1,527 reference facts per model.
+
+\subsection{Paired uncertainty estimates}
+
+For single-factor comparisons, we match responses by SDS and theme and hold all other design factors fixed. For schema validity, we code valid responses as 1 and invalid responses as 0 and express paired differences in percentage points.
+
+\looseness=-1
+To illustrate the calculation, we return to the Phillips gasoline SDS introduced in Section~\ref{sec:experimental-design}. For \emph{First Aid Measures}, E4B achieved a fact F1 of 64.29\% with ZS and 76.60\% with SS on text, a paired difference of $+12.31$ percentage points. Across all 104 document--theme pairs with both scores defined, the mean difference was $+3.65$ points.
+
+To assess how sensitive the mean difference is to the choice of documents, we use a paired cluster bootstrap. Because scores for different themes within the same SDS may be correlated, we resample entire documents. Using NumPy's default random number generator (seed 20261213), we draw 20,000 bootstrap samples of ten SDSs each with replacement. If the Phillips SDS is selected twice, for example, all ten of its defined pairs contribute twice to the sample mean.
+
+\enlargethispage{11pt}
+For each SDS $d$, let $n_d$ be the number of defined pairs, $s_d$ the sum of their differences in percentage points and $w_d$ the number of times the SDS appears in the sample. The mean difference across all pairs in the sample is
+\[
+  \widehat{\Delta}^{*}=\frac{\sum_d w_d s_d}{\sum_d w_d n_d}.
+\]
+The 2.5th and 97.5th percentiles of the 20,000 means give a 95\% interval for each comparison. For fact F1 in the E4B text example, the interval spans $-0.27$ to $+8.21$ percentage points.\footnote{\label{fn:e4b-sol}See the supplement, Section~S1, Table~S1 (p.~S--1).} It includes zero, so the observed gain can disappear when the mix of documents changes.
+
+When comparing models across all six conditions, we match responses by document, theme, prompt and input mode. Each sampled SDS contributes all its defined pairs across those conditions. For comparisons that change both prompt and input, we match the two specified conditions within a model. To assess whether the prompt effect varies by input, we subtract the prompt difference on images from the same difference on text for each SDS and theme, then bootstrap these paired differences in the same way.
+
+We calculate prompt and input effects within each document--theme pair.\footnote{\label{fn:prompt-input}See Supplement~S4, Tables~S8 and~S9 (pp.~S--7 and S--8), for average effects. Tables~S6 and~S9 (pp.~S--6 and S--8) give pointwise 95\% intervals for Table~\ref{tab:changes}.} We subtract ZS from SS or ZS+CoT at fixed input, or text from images at fixed prompt. Averages give equal weight to the five models and to the modes or prompts being combined. To compare changes, we subtract them within each target before resampling. Each draw retains all five fixed models, prompts and input modes.
+
+\smallskip\noindent\textbf{Simultaneous intervals for differences between models.} Each of three changes in mean fact F1 defines a post hoc family of ten model pairs, all evaluated on the same 20,000 document draws. We centre each bootstrap contrast on its observed estimate and divide by its bootstrap standard deviation. For each family and draw, we take the largest absolute standardized deviation. Its 95th percentile is 2.616 for SS minus ZS on text, 2.593 for images minus text across prompts and 2.632 for ZS+CoT minus ZS across modes. We add and subtract this multiple of each contrast's bootstrap standard deviation (Table~\ref{tab:combined}).\footnote{\label{fn:adjusted-p}Supplement~S4 explains how we adjusted the $p$-values (p.~S--8) and reports them in Tables~S10--S12 (pp.~S--9 and S--10).}
+
+The approximate simultaneous 95\% intervals apply separately to each family, and all other intervals are pointwise. With only ten SDSs, individual documents can strongly influence the endpoints. The estimates remain exploratory and omit variation across repeated runs and uncertainty in the annotations.
+
+\endgroup
+\newpage
+\section{Results}\label{sec:results}
+
+\subsection{Five models across eleven themes}\label{sec:five-models}
+
+\enlargethispage{8pt}
+Commercial models led open-weight models by 13.30 percentage points in pooled fact F1 (86.38\% vs.\ 73.08\%). Against 31B, the best open-weight model, the lead was 4.56 points. The gap was larger for recall (92.90\% vs.\ 84.18\%) than in precision (80.71\% vs.\ 79.58\%).\footnote{\label{fn:models}We pooled counts by group and selected the best open-weight model per subset. These post hoc comparisons are descriptive (Supplement~S16--S17, Tables~S41--S42, pp.~S--33 to S--34). See S4 for pairwise intervals (Table~S5, p.~S--5) and themes (p.~S--10).}
+
+\begingroup\setlength{\intextsep}{5pt plus 2pt minus 2pt}
+\begin{table}[!htbp]
+  \caption{Valid counts schema-valid responses. EM covers 660 responses per model (110 per condition) and mean F1 covers 624 (104). P, R and pooled F1 use summed counts. Bold marks the highest percentage per group, including ties. Scores in \%.}
+  \label{tab:five-means}
+  \centering\footnotesize\setlength{\tabcolsep}{1.2pt}
+  \renewcommand{\arraystretch}{0.93}
+  \setlength{\aboverulesep}{0.5pt}\setlength{\belowrulesep}{0.8pt}
+  \setlength{\lightrulewidth}{0.75pt}
+  \newcommand{\modeldivider}{\arrayrulecolor{black!45}\cmidrule[0.2pt]{3-13}\arrayrulecolor{black}}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllrrrrrrrrrr@{}}
+    \toprule
+    & & & & & \multicolumn{2}{c}{Mean F1} & \multicolumn{3}{c}{Fact counts} & \multicolumn{3}{c}{Pooled facts}\\
+    \cmidrule(lr){6-7}\cmidrule(lr){8-10}\cmidrule(l){11-13}
+    Input & Prompt & Model & Valid & EM & Content & Fact & TP & FP & FN & P & R & F1\\
+    \midrule
+    % Begin Table 5 rows
+All & All & Carbon & 660 & \textbf{41.67} & \textbf{78.24} & \textbf{89.14} & 8618 & 1740 & 544 & \textbf{83.20} & \textbf{94.06} & \textbf{88.30} \\
+ &  & Sol & 659 & 33.33 & 74.57 & 86.86 & 8405 & 2328 & 757 & 78.31 & 91.74 & 84.49 \\
+\modeldivider
+ &  & 31B & 658 & 22.42 & \textbf{71.43} & \textbf{83.43} & 7713 & 1979 & 1449 & \textbf{79.58} & \textbf{84.18} & \textbf{81.82} \\
+ &  & Qwen4 & 647 & \textbf{25.00} & 70.68 & 82.00 & 7570 & 2450 & 1592 & 75.55 & 82.62 & 78.93 \\
+ &  & E4B & 305 & 9.24 & 49.96 & 61.50 & 4983 & 3283 & 4179 & 60.28 & 54.39 & 57.18 \\
+\midrule
+Text & ZS & Carbon & 110 & \textbf{39.09} & \textbf{78.25} & \textbf{89.44} & 1448 & 286 & 79 & \textbf{83.51} & \textbf{94.83} & \textbf{88.81} \\
+ &  & Sol & 110 & 32.73 & 73.20 & 86.19 & 1394 & 420 & 133 & 76.85 & 91.29 & 83.45 \\
+\modeldivider
+ &  & 31B & 110 & \textbf{24.55} & \textbf{72.32} & \textbf{83.68} & 1295 & 337 & 232 & \textbf{79.35} & \textbf{84.81} & \textbf{81.99} \\
+ &  & Qwen4 & 109 & 21.82 & 68.67 & 79.69 & 1269 & 468 & 258 & 73.06 & 83.10 & 77.76 \\
+ &  & E4B & 41 & 10.00 & 50.31 & 62.35 & 836 & 586 & 691 & 58.79 & 54.75 & 56.70 \\
+\midrule
+Text & SS & Carbon & 110 & \textbf{32.73} & \textbf{75.19} & 85.77 & 1396 & 342 & 131 & \textbf{80.32} & \textbf{91.42} & \textbf{85.51} \\
+ &  & Sol & 110 & 30.91 & 74.31 & \textbf{86.14} & 1389 & 386 & 138 & 78.25 & 90.96 & 84.13 \\
+\modeldivider
+ &  & 31B & 110 & 20.91 & 69.73 & 83.18 & 1267 & 311 & 260 & \textbf{80.29} & 82.97 & 81.61 \\
+ &  & Qwen4 & 107 & \textbf{26.36} & \textbf{70.92} & \textbf{83.90} & 1300 & 335 & 227 & 79.51 & \textbf{85.13} & \textbf{82.23} \\
+ &  & E4B & 74 & 12.73 & 51.65 & 66.00 & 923 & 406 & 604 & 69.45 & 60.45 & 64.64 \\
+\midrule
+Text & ZS+CoT & Carbon & 110 & \textbf{41.82} & \textbf{78.88} & \textbf{90.14} & 1448 & 288 & 79 & \textbf{83.41} & \textbf{94.83} & \textbf{88.75} \\
+ &  & Sol & 110 & 29.09 & 75.29 & 87.85 & 1410 & 355 & 117 & 79.89 & 92.34 & 85.66 \\
+\modeldivider
+ &  & 31B & 109 & \textbf{22.73} & \textbf{72.33} & \textbf{83.84} & 1286 & 336 & 241 & \textbf{79.28} & \textbf{84.22} & \textbf{81.68} \\
+ &  & Qwen4 & 106 & \textbf{22.73} & 68.49 & 80.22 & 1217 & 569 & 310 & 68.14 & 79.70 & 73.47 \\
+ &  & E4B & 40 & 9.09 & 50.88 & 59.77 & 778 & 682 & 749 & 53.29 & 50.95 & 52.09 \\
+\midrule
+Images & ZS & Carbon & 110 & \textbf{48.18} & \textbf{79.57} & \textbf{90.85} & 1456 & 271 & 71 & \textbf{84.31} & \textbf{95.35} & \textbf{89.49} \\
+ &  & Sol & 110 & 35.45 & 75.46 & 87.50 & 1408 & 391 & 119 & 78.27 & 92.21 & 84.67 \\
+\modeldivider
+ &  & 31B & 110 & 20.91 & \textbf{70.55} & \textbf{83.06} & 1313 & 327 & 214 & \textbf{80.06} & \textbf{85.99} & \textbf{82.92} \\
+ &  & Qwen4 & 107 & \textbf{25.45} & 68.78 & 78.27 & 1165 & 469 & 362 & 71.30 & 76.29 & 73.71 \\
+ &  & E4B & 34 & 7.27 & 50.48 & 61.07 & 862 & 611 & 665 & 58.52 & 56.45 & 57.47 \\
+\midrule
+Images & SS & Carbon & 110 & \textbf{40.00} & \textbf{78.06} & \textbf{88.48} & 1424 & 267 & 103 & \textbf{84.21} & \textbf{93.25} & \textbf{88.50} \\
+ &  & Sol & 109 & 37.27 & 74.97 & 86.70 & 1398 & 381 & 129 & 78.58 & 91.55 & 84.57 \\
+\modeldivider
+ &  & 31B & 110 & 23.64 & 72.97 & 84.03 & 1268 & 309 & 259 & \textbf{80.41} & \textbf{83.04} & \textbf{81.70} \\
+ &  & Qwen4 & 109 & \textbf{30.91} & \textbf{74.56} & \textbf{85.71} & 1259 & 312 & 268 & 80.14 & 82.45 & 81.28 \\
+ &  & E4B & 73 & 8.18 & 48.97 & 60.80 & 799 & 488 & 728 & 62.08 & 52.32 & 56.79 \\
+\midrule
+Images & ZS+CoT & Carbon & 110 & \textbf{48.18} & \textbf{79.48} & \textbf{90.14} & 1446 & 286 & 81 & \textbf{83.49} & \textbf{94.70} & \textbf{88.74} \\
+ &  & Sol & 110 & 34.55 & 74.20 & 86.76 & 1406 & 395 & 121 & 78.07 & 92.08 & 84.50 \\
+\modeldivider
+ &  & 31B & 109 & 21.82 & 70.67 & 82.76 & 1284 & 359 & 243 & 78.15 & 84.09 & 81.01 \\
+ &  & Qwen4 & 109 & \textbf{22.73} & \textbf{72.68} & \textbf{84.20} & 1360 & 297 & 167 & \textbf{82.08} & \textbf{89.06} & \textbf{85.43} \\
+ &  & E4B & 43 & 8.18 & 47.49 & 59.01 & 785 & 510 & 742 & 60.62 & 51.41 & 55.63 \\
+    % End Table 5 rows
+    \bottomrule
+  \end{tabular*}
+\end{table}
+\endgroup
+\vspace{-7pt}
+
+Carbon led Sol by 2.28 points in mean fact F1 (95\% interval 0.40 to 4.22, Table~\ref{tab:five-means}). 31B led E4B by 21.93 points and Qwen4 by 1.43 ($-1.02$ to 4.29).\textsuperscript{\ref{fn:models},}\footnote{At 4-bit precision, providers may differ in quantization and inference software. We are investigating this for Qwen4 (reasoning \texttt{none}, Supplement~S7, Table~S14, p.~S--13) and Gemma~4 31B (preliminary results) (T.~Bayer, \emph{Accuracy and Latency in Safety Data Sheet Extraction}, preprint in preparation).} Carbon led in five conditions (peak 90.85\%, image ZS). Sol led on text SS (86.14\%), where all six intervals among the top four included zero.
+
+\paragraph{Schema validity and reference agreement.}
+\enlargethispage{5pt}
+Of 3,300 responses, 371 failed schema validation, including 30 with perfect fact F1. A further 25 responses passed validation but scored zero on fact F1.
+
+Switching from ZS to SS changed schema validity for commercial models by less than one percentage point in either mode. Open-weight models gained 9.39 points on text and 12.42 on images. E4B accounted for 355 of 371 failures (95.69\%) and almost all the gain. Valid responses rose from 41 to 74 on text and 34 to 73 on images, while mean fact F1 changed by $+3.65$ and $-0.26$ points, respectively. E4B's paired 95\% intervals excluded zero for both validity gains but included zero for both F1 changes.\textsuperscript{\ref{fn:e4b-sol}}
+
+Of 660 responses per model, 658 passed validation for 31B and all 660 for Carbon. Carbon achieved 275 projected exact matches (41.67\%), or 239/624 (38.30\%) after excluding empty targets. With ZS on images, 53 of 110 responses matched exactly. Of the other 57, 18 achieved 100\% fact F1 and 39 had at least one FP or FN.\footnote{\label{fn:agreement}See Supplement~S17 (p.~S--34) for Carbon and Table~S43 for the 30 configurations.}
+
+\subsection{Input modality and resource use}
+
+Across 1,560 matched pairs, mean fact F1 was 80.62\% for images and 80.55\% for text (difference $+0.08$ points, 95\% interval $-1.49$ to 1.59). The mean absolute difference was 8.98 points. Images scored higher in 441 pairs and text in 393, with 726 ties.\footnote{\label{fn:resource-supp}See Supplement~S4, Tables~S8--S9 (pp.~S--7 to S--8), and S10.1 (token maxima, p.~S--18).}
+
+In pooled fact F1, commercial models led open-weight models by 13.24 points on text and 13.35 on images. The gaps to 31B were 4.28 and 4.84 points.\textsuperscript{\ref{fn:models}}
+
+Images raised Carbon's mean fact F1 on all ten SDSs ($+1.37$ points overall, 0.79 to 2.00). The intervals for the other four models included zero (Table~\ref{tab:changes}).\textsuperscript{\ref{fn:prompt-input}}
+
+\begingroup\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\begin{table}[htbp]
+  \centering\footnotesize\setlength{\tabcolsep}{2pt}
+  \caption{Token totals for 110 requests per model, prompt and input mode.}
+  \label{tab:usage}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+    \toprule
+    & & \multicolumn{2}{c}{Text} & \multicolumn{2}{c}{Images}\\
+    \cmidrule(lr){3-4}\cmidrule(l){5-6}
+    Model & Prompt & Input & Output & Input & Output\\
+    \midrule
+    % Begin Table 6 rows
+E4B & ZS & 1,321,957 & 174,867 & 1,765,400 & 178,215 \\
+E4B & SS & 1,380,977 & 162,130 & 1,824,420 & 158,372 \\
+Sol & ZS & 1,141,905 & 46,116 & 4,334,688 & 45,930 \\
+Sol & SS & 1,193,935 & 44,925 & 4,386,718 & 44,846 \\
+    % End Table 6 rows
+    \bottomrule
+  \end{tabular*}
+\end{table}
+\endgroup
+
+For Sol, images required 3.80 times as many input tokens as text with ZS and 3.67 times as many with SS (Table~\ref{tab:usage}). Mean fact F1 rose by 1.31 points with ZS (0.34 to 2.20) and 0.55 with SS ($-1.67$ to 2.58). For E4B, both estimates favoured text.\textsuperscript{\ref{fn:e4b-sol}}
+
+For Sol ZS on \emph{First Aid Measures}, CO\textsubscript{2} versus CO2 was the only Linde image mismatch (93.33\% vs.\ 100\% on text). Both Univar responses misplaced the eye-damage warning in \texttt{Symptoms} (95.45\% each, Fig.~\ref{fig:first-aid-univar}).
+
+Images also preserve layout, so we cannot isolate the effect of text recognition (OCR).
+
+\subsection{Differences by theme and document}
+
+\enlargethispage{6pt}
+In pooled fact F1, the commercial group led all open-weight models combined on every SDS and theme, and the best open-weight model on all ten SDSs and seven themes.\textsuperscript{\ref{fn:models}}
+
+Mean fact F1 differed by $-0.68$ points for German vs.\ English and $+1.14$ for numbered vs.\ unnumbered subsections (equal SDS weights, two-sided permutation tests, unadjusted $p=0.756$ and $0.540$).\footnote{See Supplement~S9, Tables~S16--S18 (p.~S--15).}
+
+\begingroup\setlength{\intextsep}{5pt plus 2pt minus 2pt}
+\begin{table}[!htbp]
+  \caption{Mean content (C) and fact (F) F1 (\%) over 60 scores per model and theme (24 for \emph{German Storage Class}). Bold marks group maxima for F, including ties (commercial left, open-weight right).}
+  \label{tab:themes}
+  \centering\footnotesize\setlength{\tabcolsep}{1.3pt}
+  \newcolumntype{V}{!{\hspace{2.8pt}\color{black!45}\vrule width 0.2pt}}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrVrrrrrr@{}}
+    \toprule
+    &\multicolumn{2}{c}{Carbon}&\multicolumn{2}{cV}{Sol}&\multicolumn{2}{c}{31B}&\multicolumn{2}{c}{Qwen4}&\multicolumn{2}{c}{E4B}\\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(l){10-11}
+    Theme & C & F & C & F & C & F & C & F & C & F\\
+    \midrule
+    % Begin Table 7 rows
+\emph{German Storage Class} & 100.00 & \textbf{100.00} & 100.00 & \textbf{100.00} & 100.00 & \textbf{100.00} & 100.00 & \textbf{100.00} & 81.65 & 81.65 \\
+\emph{Identifiers} & 83.00 & 83.00 & 84.55 & \textbf{84.55} & 83.72 & 83.72 & 84.33 & \textbf{84.33} & 70.20 & 70.20 \\
+\emph{Physicochemical Properties} & 68.33 & \textbf{68.96} & 65.57 & 66.11 & 73.76 & \textbf{73.82} & 60.27 & 60.50 & 46.85 & 47.19 \\
+\emph{Safety-Related Properties} & 77.17 & \textbf{76.73} & 67.33 & 66.49 & 78.30 & \textbf{78.38} & 63.24 & 62.72 & 22.77 & 22.85 \\
+\emph{Accidental Release Measures} & 84.13 & \textbf{99.17} & 67.85 & 92.58 & 59.96 & 85.57 & 72.88 & \textbf{92.26} & 50.53 & 74.08 \\
+\emph{Firefighting Measures} & 75.97 & 88.18 & 74.51 & \textbf{88.70} & 61.31 & 78.40 & 63.88 & \textbf{78.99} & 51.70 & 64.80 \\
+\emph{First Aid Measures} & 77.02 & \textbf{100.00} & 72.07 & 96.77 & 68.68 & \textbf{93.73} & 68.56 & 92.64 & 56.88 & 83.24 \\
+\emph{GHS Classification} & 86.12 & \textbf{85.62} & 82.21 & 81.95 & 82.14 & \textbf{82.33} & 74.39 & 73.97 & 52.76 & 52.67 \\
+\emph{GHS Labelling} & 91.91 & \textbf{97.36} & 85.80 & 93.70 & 80.61 & 84.50 & 83.35 & \textbf{89.63} & 58.72 & 63.57 \\
+\emph{Handling and Storage} & 65.68 & 91.34 & 73.18 & \textbf{97.35} & 54.85 & 81.24 & 66.10 & \textbf{92.35} & 31.24 & 58.37 \\
+\emph{Personal Protection Measures} & 64.36 & \textbf{96.67} & 62.45 & 95.12 & 59.53 & \textbf{85.95} & 58.12 & 85.40 & 45.31 & 69.97 \\
+    % End Table 7 rows
+    \bottomrule
+  \end{tabular*}
+\end{table}
+\endgroup
+
+In pooled fact F1, the commercial group tied 31B and Qwen4 on \emph{German Storage Class} and trailed Qwen4 by 0.55 points on \emph{Identifiers}. 31B led by 7.39 points on \emph{Physicochemical Properties} and 9.28 on \emph{Safety-Related Properties}. Across both themes, 31B had higher precision (74.07\% vs.\ 57.87\%) but lower recall (79.77\% vs.\ 85.11\%). Both differences held in each theme under all six conditions.\textsuperscript{\ref{fn:models}}
+
+For 24 of 104 populated pairs, including 16 of 20 property pairs, no configuration achieved 100\% fact F1.\textsuperscript{\ref{fn:agreement}}
+
+By mean fact F1 (Table~\ref{tab:themes}), 31B led on both property themes and Sol on \emph{Identifiers} and \emph{Handling and Storage}. Carbon matched all \emph{First Aid Measures} facts.
+
+Sol's lead over E4B peaked on \emph{Safety-Related Properties} (66.49\% vs.\ 22.85\%). Its \emph{Personal Protection Measures} scores were 62.45\% for content and 95.12\% for facts.
+
+All three Sol image responses for Roche retained \emph{Safety glasses}. With SS and ZS+CoT, the heading \emph{R2 (C)/SR (C)} changed the scope of all twelve protection facts. Removing it restored all matches in diagnostic copies. We kept both zeros.\footnote{See Supplement~S3.2 (p.~S--4) for ZS and SS.}
+
+\subsection{How the choice of themes affects the comparison}
+
+Pooling ZS and ZS+CoT across inputs, commercial models led open-weight models by 17.84 fact F1 points on the five narrative themes plus \emph{GHS Labelling} and \emph{German Storage Class}, and by 11.78 on the other four.\footnote{\label{fn:themes}See Supplement~S16, Table~S41 (p.~S--33), and S2.4, Tables~S3--S4 (p.~S--3). S2.2 reports a separate earlier study for the four themes.} Of the open-weight models, Qwen4 came closest on the seven themes ($-8.96$ points) and 31B led on the other four ($+3.49$).
+
+On the seven themes, Carbon led Sol by 2.52 points in mean fact F1 (95\% interval 0.89 to 4.62). ZS+CoT vs.\ ZS changed Sol's mean by $-0.13$ on text and $-1.07$ on images, compared with $+4.52$ and $-0.21$ on the other four themes.
+
+\subsection{Effects of prompting and input mode}
+
+Across models and inputs, mean fact F1 changed by $+0.86$ points with SS ($-0.24$ to 1.93) and $+0.26$ with ZS+CoT ($-0.84$ to 1.29) relative to ZS.\textsuperscript{\ref{fn:prompt-input}}
+
+In pooled fact F1 across inputs, the commercial group led the open-weight group by 14.49 points with ZS, 10.51 with SS and 14.84 with ZS+CoT. The leads over the best open-weight model were 4.12 (31B), 3.90 (Qwen4) and 5.55 (31B), respectively.\textsuperscript{\ref{fn:models}} Across the six conditions, this gap was smallest with ZS+CoT on images (1.17 points over Qwen4) and largest with ZS+CoT on text (5.52 over 31B).
+
+On text, switching from ZS to SS changed mean fact F1 by $+2.45$ points for open-weight models and $-1.86$ for commercial models (post hoc difference $+4.31$, paired 95\% interval 2.10 to 6.66).\textsuperscript{\ref{fn:prompt-input}}
+
+\begingroup\setlength{\intextsep}{5pt plus 2pt minus 2pt}\setlength{\topsep}{1pt}
+\begin{table}[htbp]
+  \centering\small
+  \caption{Changes in mean fact F1 (percentage points) over 104 defined targets. Prompt contrasts hold input fixed. The final column averages image minus text differences over prompts.}\label{tab:changes}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+    \toprule
+    &\multicolumn{2}{c}{SS $-$ ZS}&\multicolumn{2}{c}{ZS+CoT $-$ ZS}& Images $-$ text\\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-6}
+    Model & Text & Images & Text & Images & All prompts\\
+    \midrule
+    % Begin Table 8 rows
+Carbon & $-3.66$ & $-2.37$ & $+0.70$ & $-0.70$ & $+1.37$ \\
+Sol & $-0.05$ & $-0.80$ & $+1.66$ & $-0.74$ & $+0.26$ \\
+\arrayrulecolor{black!45}\cmidrule[0.2pt]{1-6}\arrayrulecolor{black}
+31B & $-0.50$ & $+0.97$ & $+0.16$ & $-0.30$ & $-0.29$ \\
+Qwen4 & $+4.20$ & $+7.43$ & $+0.52$ & $+5.93$ & $+1.46$ \\
+E4B & $+3.65$ & $-0.26$ & $-2.58$ & $-2.06$ & $-2.42$ \\
+    % End Table 8 rows
+    \bottomrule
+  \end{tabular*}
+\end{table}
+\endgroup
+
+For 31B, mean fact F1 peaked with ZS+CoT on text (83.84\%) and SS on images (84.03\%). All nine intervals for single-factor changes included zero.\textsuperscript{\ref{fn:themes}}
+
+\begingroup\setlength{\intextsep}{5pt plus 2pt minus 2pt}\setlength{\topsep}{1pt}
+\begin{table}[htbp]
+  \centering\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.96}
+  \caption{Differences in effects on mean fact F1 (percentage points) across 104 matched targets. Positive values favour the first model. SS uses text only. Image effects average over prompts and ZS+CoT effects over inputs. Each column gives simultaneous 95\% intervals for ten comparisons. Bold marks intervals excluding zero.}\label{tab:combined}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l
+    *{3}{r@{\extracolsep{0pt}\,$[$}r@{$,\,$}r@{\extracolsep{\fill}$]$}}}
+    \toprule
+    Pair & \multicolumn{3}{c}{SS $-$ ZS, text}
+    & \multicolumn{3}{c}{Images $-$ text}
+    & \multicolumn{3}{c@{}}{ZS+CoT $-$ ZS}\\
+    \midrule
+    % Begin Table 9 rows
+Carbon--Sol & $\mathbf{-3.62}$ & $-7.03$ & $-0.21$ & $+1.11$ & $-1.31$ & $3.54$ & $-0.46$ & $-2.85$ & $1.93$ \\
+Carbon--31B & $-3.16$ & $-10.29$ & $3.96$ & $+1.66$ & $-0.79$ & $4.10$ & $+0.07$ & $-1.77$ & $1.91$ \\
+Carbon--Qwen4 & $\mathbf{-7.87}$ & $-12.04$ & $-3.69$ & $-0.09$ & $-3.63$ & $3.46$ & $\mathbf{-3.23}$ & $-6.20$ & $-0.25$ \\
+Carbon--E4B & $\mathbf{-7.31}$ & $-12.85$ & $-1.77$ & $+3.79$ & $-1.99$ & $9.57$ & $+2.32$ & $-1.49$ & $6.12$ \\
+Sol--31B & $+0.46$ & $-6.12$ & $7.03$ & $+0.54$ & $-2.25$ & $3.34$ & $+0.53$ & $-2.59$ & $3.66$ \\
+Sol--Qwen4 & $\mathbf{-4.25}$ & $-6.38$ & $-2.12$ & $-1.20$ & $-6.63$ & $4.23$ & $\mathbf{-2.76}$ & $-5.46$ & $-0.06$ \\
+Sol--E4B & $-3.69$ & $-8.09$ & $0.70$ & $+2.67$ & $-4.28$ & $9.62$ & $+2.78$ & $-1.93$ & $7.49$ \\
+31B--Qwen4 & $-4.71$ & $-11.44$ & $2.03$ & $-1.74$ & $-6.05$ & $2.56$ & $-3.30$ & $-6.72$ & $0.13$ \\
+31B--E4B & $-4.15$ & $-12.20$ & $3.90$ & $+2.13$ & $-3.20$ & $7.46$ & $+2.25$ & $-1.32$ & $5.82$ \\
+Qwen4--E4B & $+0.56$ & $-4.85$ & $5.96$ & $+3.87$ & $-1.73$ & $9.48$ & $\mathbf{+5.54}$ & $1.82$ & $9.27$ \\
+    % End Table 9 rows
+    \bottomrule
+  \end{tabular*}
+\end{table}
+\endgroup
+
+After adjustment within each family, four intervals excluded zero for SS on text, three for ZS+CoT and none for images versus text (Table~\ref{tab:combined}).\textsuperscript{\ref{fn:adjusted-p}} Qwen4 gained more from ZS+CoT than Carbon, Sol or E4B. The largest difference in the effect of ZS+CoT occurred between Qwen4 and E4B. Averaged across input modes, mean fact F1 increased by 3.22 points for Qwen4 but decreased by 2.32 points for E4B (difference $+5.54$ points, simultaneous 95\% interval 1.82 to 9.27, adjusted $p=0.0012$).
+
+\section{Discussion}\label{sec:discussion}
+Model choice depends on the fields of interest and the consequences of omissions. The commercial models led the open-weight group by 13.30 points in pooled fact F1. Their 4.56-point lead over 31B largely reflected higher recall.\textsuperscript{\ref{fn:models}} On both property themes, 31B led on F1 because of higher precision. If missing a measurement matters more than reviewing extra values, the commercial models may still be preferable.\footnote{For model selection, see Supplement~S4, Tables~S5--S7 (pp.~S--5 to S--7), and S16--S17, Tables~S41--S42 (pp.~S--33 to S--34).}
+
+\smallskip\noindent\textbf{Reliability and human review.} Differences in structure or order can prevent an exact match even when all facts agree. When all configurations diverge from the reference, as often happened for property tables, reviewers should also examine how the schema and scoring rules group values, units and conditions.
+
+A false positive need not indicate an invented value. In Carbon's ZS image responses, the two property themes accounted for 57 of 71 missed facts and 209 of 271 false positives. Across all five models, our AI-assisted audit of 969 false positives in these themes found no wholly unsupported content. Differences in representation accounted for 512 cases and questionable associations for 135.\footnote{See Supplement~S12 (pp.~S--22 to S--24) for the audit of ZS responses to page images.} For example, E4B paired the relative density of 0.947 in the Piryt SDS with the unit lbs/gal from a different measurement. Checking each element in isolation would miss the error.
+
+Reviewers should also check where instructions appear. In Fig.~\ref{fig:first-aid-univar}, Sol scored 95.45\% on fact F1 but filed the warning about blindness under \texttt{Symptoms}. A reader consulting only the eye-contact instructions would miss it. These findings do not support unattended use in safety-critical settings.
+
+\smallskip\noindent\textbf{Prompt transfer and model performance.} The prompts and schemas developed for Gemma provided a useful starting point for local Qwen4. With no changes to either, Qwen4 returned 647 schema-valid responses out of 660 and came within 1.43 points of 31B in mean fact F1.\textsuperscript{\ref{fn:models}} We did not test prompts tailored to Qwen4.
+
+The same demonstration can affect output structure and factual agreement differently. On text, SS gave E4B 33 more valid responses, yet the interval for its fact F1 gain included zero. Qwen4 gained 4.20 points in mean fact F1 despite two fewer valid responses. A choice based on schema validity alone would have missed that gain.\footnote{\label{fn:prompts}See Supplement~S1, Table~S1 (p.~S--1), and S4, Table~S6 and the examples on p.~S--6.}
+
+The largest gain need not identify the strongest model. Qwen4 gained 7.87 points more than Carbon from SS on text (Table~\ref{tab:combined}), yet Carbon still scored higher (85.77\% vs.\ 83.90\%). Selecting these extremes post hoc may exaggerate the contrast, which rests on one example per theme.
+
+The mix of documents can even reverse the estimated benefit of a prompt. Omitting Roche changed the mean effect of ZS+CoT on Sol's image responses from $-0.74$ to $+0.40$ points.\textsuperscript{\ref{fn:prompts}} Prompt selection should therefore include tests across suppliers.
+
+\enlargethispage{2pt}
+ZS+CoT added a checking instruction while reasoning effort remained at \texttt{low}. In the Abamectin pilot with Qwen~3.8 27B, increasing effort from \texttt{low} to \texttt{medium} yielded no gain in mean accuracy per request across 22 matched cases.\textsuperscript{\ref{fn:pilot-reasoning}} The pilot thus suggests diminishing returns beyond \texttt{low}, although this remains to be verified for the five benchmark models.
+
+\smallskip\noindent\textbf{Text versus page images.} Native text is a reasonable starting point for born-digital SDSs. Images raised mean fact F1 by only 0.08 points, but the mean absolute difference was 8.98 points (Section~6.2). Gains and losses largely cancelled out. The overall mean therefore gives little guidance on which input to use for a particular SDS.
+
+For Sol with ZS, images required 3.80 times as many input tokens as text for a gain of 1.31 points (Table~\ref{tab:usage}). To judge whether the extra tokens are worthwhile, a team could compare both inputs on the same SDSs and check which errors each format prevents in the fields of interest.
+
+\smallskip\noindent\textbf{Document characteristics.} Language, layout and supplier varied together. Both German SDSs had numbered subsections, compared with three of eight English SDSs. Even the largest language gap, 4.42 points in favour of English for Carbon, could reflect the products sampled (Holm-adjusted $p=0.667$).\footnote{\label{fn:language}See Supplement~S9, Tables~S16--S18 (p.~S--15), and S9.1, Tables~S19 and~S20 (p.~S--16).}
+
+The mix of themes helps explain why scores were lower in the middle of an SDS. The two property themes accounted for 121 of 144 scores below 50\% in the middle third. After adjustment for SDS and theme within each input mode, the difference in mean fact F1 between the middle and first thirds shifted from $-14.24$ to $+0.61$ points.
+
+The position estimates also depended on how we located sections. Text length and page coordinates placed five of 100 section midpoints in different thirds. Excluding these targets reduced the gap between the image and text estimates of the position effect for SS from 11.28 to 4.76 points. This sensitivity limits any claim that page images mitigate information loss in the middle. No midpoint fell in the final third, precluding a comparison with both ends~\cite{liu2024lost}.\footnote{See Supplement~S11 (pp.~S--19 to S--21) and S13 (pp.~S--25 to S--27) for the position analysis.}
+
+\smallskip\noindent\textbf{Limitations and responsible use.} Five fixed deployments, ten born-digital SDSs and one image resolution provide little evidence about scans or unfamiliar layouts. We used text examples for both inputs and generated one response per cell, leaving run-to-run variation unknown.
+
+Close rankings can depend on the scoring rules. The overall order was stable, but the mean fact F1 difference between 31B and Qwen4 on images changed from $-0.07$ points under v7 to $+0.56$ under v8. Both intervals included zero.\textsuperscript{\ref{fn:scorer-v8}} We revised rules and references after inspecting discrepancies. The intervals reflect variation across documents but omit uncertainty about these choices. The source review cannot establish inter-annotator agreement.
+
+The practical test is whether model assistance saves time while preserving accuracy. A deployment study should compare review of extracted records with manual entry and measure how often reviewers detect consequential errors, such as a warning assigned to the wrong field.
+
+\section{Conclusion and future work}\label{sec:conclusion}
+
+\enlargethispage{6pt}
+We developed a standardized benchmark for structured information extraction from SDSs. Researchers can test new models on the existing SDSs using the same schemas, prompts and scoring rules. They can also extend the test set at any time by adding new SDSs with corresponding ground-truth annotations.
+
+\begin{samepage}
+  Even the best configuration fell far short of 100\% agreement on complete responses. Carbon achieved the highest mean fact F1 with ZS on images (90.85\%), yet only 53 of 110 responses matched the reference in both content and structure after normalization (48.18\%, Table~\ref{tab:five-means}). A further 18 responses achieved full fact-level agreement, which disregards sentence order within fields. Even under this less restrictive criterion, none of the 30 configurations achieved full agreement across all eleven themes for any of the ten SDSs.\par
+\end{samepage}
+
+Neither metric captures the consequences of an error. Teams should test models, prompts and input formats together on representative SDSs. Human reviewers should check each draft record against the SDS for omissions, mismatched values and units, missing conditions and misplaced warnings.
+
+Our next study will cover all 16 SDS sections. Future work could use the benchmark to test whether model-specific prompts reduce field assignment errors. Scoring should credit equivalent representations while penalizing incorrect assignments.
+
+We propose fixing the protocol before testing on SDSs from new suppliers. Two domain experts should independently annotate passages, values, scope and acceptable alternatives, then assess agreement before adjudication. Repeated runs on each SDS would separate variation across runs from differences between documents.
+
+\section*{Declarations}
+\paragraph{Use of generative AI.}
+The authors take responsibility for the methods, results and interpretations reported in this study, including the AI-assisted work described in Section~\ref{subsec:reference-construction}.
+
+\paragraph{Conflict of interest.}
+The authors declare that they have no competing interests.
+
+\paragraph{Data availability and supplementary material.}
+We have released the project in the public \href{https://github.com/bayerth/sds-extraction-benchmark}{SDS Extraction Benchmark repository}~\cite{sdsPipeline}. The supplement documents settings, revisions and analyses, and the case tables give input paths and checksums.\footnote{See \nolinkurl{Supplement-R4-25.pdf} and its index, \nolinkurl{supplementary-thematic-R4.md}.} We exclude supplier PDFs (editions in Table~\ref{tab:evaluation_sds}) and historical scores whose original predictions and scoring scripts were unavailable.
+
+\section*{Acknowledgements}
+We thank the anonymous reviewers for suggestions concerning the evidence base, evaluation measures and reproducibility.
+
+\setlength{\bibsep}{0.50em}
+\bibliography{benchmarking_llm_SDS_Grill,sds-project}
+
+\begin{appendices}
+  \section{Token use by model}
+  \renewcommand{\theHtable}{appendix.\thesection.\arabic{table}}
+
+  \begin{table}[!ht]
+    \centering\small
+    \caption{Recorded token use in millions for 660 extractions per model in the main benchmark. Other output is completion minus reported reasoning, and a zero may reflect missing reasoning details. Totals use unrounded counts.}
+    \label{tab:benchmark-tokens}
+    \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+      \toprule
+      Model & Prompt & Reported reasoning & Other output & Total\\
+      \midrule
+      \GeminiCarbon{} & 10.078 & 0.021 & 0.322 & 10.422\\
+      \GPTSol{} & 16.543 & 0.000 & 0.274 & 16.817\\
+      \GemmaSmall{} & 9.389 & 0.684 & 0.353 & 10.426\\
+      \GemmaLarge{} & 9.389 & 0.943 & 0.337 & 10.669\\
+      Qwen4 35B A3B (Low) & 14.914 & 0.540 & 0.339 & 15.793\\
+      \midrule
+      Total & 60.314 & 2.189 & 1.625 & 64.128\\
+      \bottomrule
+    \end{tabular*}
+  \end{table}
+\end{appendices}
+
+\end{document}

@@ -1,0 +1,196 @@
+{
+  "Physical_Chemical_Properties": {
+    "General": {
+      "Physical_State": [
+        {
+          "Material": "R1",
+          "Value": "liquid"
+        },
+        {
+          "Material": "R2 (C)/SR (C)",
+          "Value": "liquid"
+        }
+      ],
+      "Color": [
+        {
+          "Material": "R1",
+          "Value": "colorless"
+        },
+        {
+          "Material": "R2 (C)/SR (C)",
+          "Value": "colorless, clear"
+        }
+      ],
+      "Odor": [
+        {
+          "Status_Text": "No data available",
+          "Status": "no_data",
+          "Material": "R1"
+        },
+        {
+          "Status_Text": "No data available",
+          "Status": "no_data",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ],
+      "Odor_Threshold": [
+        {
+          "Status": "no_data",
+          "Material": "R1"
+        },
+        {
+          "Status": "no_data",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ]
+    },
+    "Phase_Transitions": {
+      "Melting_Point": [
+        {
+          "Status": "no_data",
+          "Status_Text": "No data available",
+          "Material": "R1"
+        },
+        {
+          "Status": "no_data",
+          "Status_Text": "No data available",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ],
+      "Boiling_Point": [
+        {
+          "Status": "no_data",
+          "Status_Text": "No data available",
+          "Material": "R1"
+        },
+        {
+          "Status": "no_data",
+          "Status_Text": "No data available",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ],
+      "Vapor_Pressure": [
+        {
+          "Status": "no_data",
+          "Status_Text": "No data available",
+          "Material": "R1"
+        },
+        {
+          "Status": "no_data",
+          "Status_Text": "No data available",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ],
+      "Partition_Coefficient_n-Octanol/Water": [
+        {
+          "Status": "no_data",
+          "Status_Text": "No data available",
+          "Material": "R1"
+        },
+        {
+          "Status": "no_data",
+          "Status_Text": "No data available",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ],
+      "Evaporation_Rate": [
+        {
+          "Status": "no_data",
+          "Status_Text": "No data available",
+          "Material": "R1"
+        },
+        {
+          "Status": "no_data",
+          "Status_Text": "No data available",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ]
+    },
+    "Solutions": {
+      "Solubility_in_Water": [
+        {
+          "Material": "R1",
+          "Assessment": "completely miscible"
+        },
+        {
+          "Material": "R2 (C)/SR (C)",
+          "Assessment": "completely miscible"
+        }
+      ],
+      "pH": [
+        {
+          "Material": "R1",
+          "Value": "7.85"
+        },
+        {
+          "Material": "R2 (C)/SR (C)",
+          "Value": "7.85"
+        }
+      ]
+    },
+    "Density": {
+      "Density": [
+        {
+          "Unit": "g/cm3",
+          "Material": "R1",
+          "Value": "1.032"
+        },
+        {
+          "Unit": "g/cm3",
+          "Material": "R2 (C)/SR (C)",
+          "Value": "1.021"
+        }
+      ],
+      "Relative_Density": [
+        {
+          "Status_Text": "No data available",
+          "Status": "no_data",
+          "Material": "R1"
+        },
+        {
+          "Status_Text": "No data available",
+          "Status": "no_data",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ],
+      "Relative_Vapor_Density": [
+        {
+          "Status_Text": "No data available",
+          "Status": "no_data",
+          "Material": "R1"
+        },
+        {
+          "Status_Text": "No data available",
+          "Status": "no_data",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ]
+    },
+    "Viscosity": {
+      "Dynamic_Viscosity": [
+        {
+          "Status_Text": "No data available",
+          "Status": "no_data",
+          "Material": "R1"
+        },
+        {
+          "Status_Text": "No data available",
+          "Status": "no_data",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ],
+      "Kinematic_Viscosity": [
+        {
+          "Status_Text": "No data available",
+          "Status": "no_data",
+          "Material": "R1"
+        },
+        {
+          "Status_Text": "No data available",
+          "Status": "no_data",
+          "Material": "R2 (C)/SR (C)"
+        }
+      ]
+    }
+  }
+}

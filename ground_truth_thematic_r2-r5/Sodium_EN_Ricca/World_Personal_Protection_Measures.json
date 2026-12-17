@@ -1,0 +1,61 @@
+{
+  "World_Personal_Protection_Measures": {
+    "Eye_and_Face_Protection": [
+      {
+        "Source_Headings": [
+          "Exposure Controls",
+          "Eye Protection"
+        ],
+        "Text": [
+          "Safety glasses or goggles."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Personal Protective Equipment"
+        ],
+        "Text": [
+          "Safety glasses or goggles."
+        ]
+      }
+    ],
+    "Hand_Protection": [
+      {
+        "Source_Headings": [
+          "Exposure Controls",
+          "Skin Protection"
+        ],
+        "Text": [
+          "Chemical resistant gloves."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Personal Protective Equipment"
+        ],
+        "Text": [
+          "Chemical resistant gloves."
+        ]
+      }
+    ],
+    "Respiratory_Protection": [
+      {
+        "Source_Headings": [
+          "Exposure Controls",
+          "Respiratory Protection"
+        ],
+        "Text": [
+          "Normal room ventilation is adequate."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Personal Protective Equipment"
+        ],
+        "Text": [
+          "Normal room ventilation is adequate."
+        ]
+      }
+    ]
+  }
+}

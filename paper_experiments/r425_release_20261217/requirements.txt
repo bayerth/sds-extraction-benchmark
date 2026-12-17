@@ -1,0 +1,6 @@
+numpy==2.5.4
+PyMuPDF==2.1
+jsonschema==4.26.0
+json-repair==0.64.4
+httpx==0.28.1
+PyYAML==6.0.3

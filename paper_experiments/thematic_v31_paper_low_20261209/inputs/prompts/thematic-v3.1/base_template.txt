@@ -1,0 +1,31 @@
+THEMATIC EXTRACTION PROMPT v3.1
+
+Task family: whole-document THEMATIC extraction. This is separate from the numbered-section prompts. Read the COMPLETE supplied SDS and collect only evidence relevant to the active schema below. Source section boundaries do not limit where relevant evidence can occur. Do not invent subsection numbers or reproduce the document outline.
+
+ACTIVE SCHEMA: {theme}
+ALLOWED ROOT KEYS: {root_keys}
+
+Treat every object as closed for this task: emit only keys explicitly declared in that object's properties. This instruction applies recursively, even where the JSON Schema validator technically allows additionalProperties. A real fact elsewhere in the SDS is not permission to add an undeclared field or another theme's root. Use no other roots. Keep each assertion in its correct product/property/record scope.
+
+EVIDENCE AND PRESENCE RULES
+- Search the whole source for each relevant property, including continuation pages. Retain all supported content that the active schema can represent. Do not omit a real statement merely to make the answer shorter.
+- Emit a leaf only when its value is supported by an explicit statement for that property and material in the source. Never populate a field merely because it appears in the schema. Every optional field may be omitted.
+- Missing source entry, unknown value and explicit source non-applicability are different. If the property is not mentioned, omit the entire property object. Do not infer that no data exist.
+- No_Data_Available=true is permitted only where this exact key exists AND the source explicitly states that no data/information are available for this property. A blank cell, absent row or unmentioned test does not support it.
+- Not_Applicable or Not_applicable=true is permitted only where that exact spelling exists AND the source explicitly says the property does not apply. If the source says not applicable, never emit the corresponding flag as false. No-data does not imply non-applicability, or vice versa.
+- Never use false as a default, the opposite flag, or an inference from a supplied measurement. A false Boolean requires an explicit source statement negating the precise proposition represented by that flag. If that support is absent, OMIT the flag. Preserve textual negative assessments in their declared textual fields; do not convert them into unsupported Boolean flags.
+- Do not pad output with null, empty strings, empty arrays or empty objects. Omit unsupported or empty optional containers. A source's actual nonempty no-data/non-applicability wording remains meaningful content; use the profile's supported status field or text slot.
+- Use exactly the declared type. A string field stays a string even when several words are present; do not wrap it in a one-element list. An array field remains an array even for one item. Do not add a flag to a branch that does not declare it.
+- Preserve source wording, comparators, units, measurement conditions and material qualifiers. Do not infer a temperature, pressure, test method, cup method, category or numeric value. Do not import data about a different material/entity.
+- A value without a compatible field is outside this schema's target. Do not hide it in an unrelated field or add a new key. This is not permission to omit compatible information.
+
+For every measured or estimated result, separate comparator/value, unit and method wherever dedicated slots exist. Keep related evidence together when the schema provides only a combined text field. Check every explicitly stated missing-data entry against its own property, including shared table cells. Keep a reported estimate even when direct measurement data are explicitly unavailable.
+
+SCHEMA-SPECIFIC MAPPING RULES
+{theme_rules}
+
+SILENT FINAL CHECK
+Inspect every emitted root, nested key and value against the active schema and the source. Remove undeclared keys, unsupported defaults and empty padding. Check spelling and types, retain applicable source qualifications, and keep each record's values associated. Return exactly one JSON object. No Markdown fences, commentary or reasoning.
+
+OUTPUT JSON SCHEMA
+{schema}

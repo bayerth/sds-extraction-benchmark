@@ -1,0 +1,2522 @@
+[
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Personal_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Environmental_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Containment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Cleaning_Up",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "References_to_Other_Sections",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Firefighting_Measures",
+    "field": "Hazardous_Combustion_Products",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Firefighting_Measures",
+    "field": "Suitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Firefighting_Measures",
+    "field": "Specific_Hazards",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Firefighting_Measures",
+    "field": "Unsuitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Firefighting_Measures",
+    "field": "Firefighting_Procedures",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_First_Aid_Measures",
+    "field": "Symptoms",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_First_Aid_Measures",
+    "field": "Treatment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Inhalation",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_First_Aid_Measures",
+    "field": "General_Information",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Ingestion",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Skin_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Eye_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Conditions",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Handling_and_Storage",
+    "field": "Safe_Handling",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Handling_and_Storage",
+    "field": "Fire_and_Explosion_Prevention",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Incompatibilities",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Handling_and_Storage",
+    "field": "Hygiene_Measures",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Handling_and_Storage",
+    "field": "Specific_End_Uses",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Eye_and_Face_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Respiratory_Protection",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Hand_Protection",
+    "text_entries": 12,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Acetone_DE-EN_Roth_T906",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Skin_and_Body_Protection",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/Acetone_DE-EN_Roth_T906/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Acetone_DE-EN_Roth_T906/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Personal_Precautions",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Environmental_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Cleaning_Up",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "References_to_Other_Sections",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Firefighting_Measures",
+    "field": "Hazardous_Combustion_Products",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Firefighting_Measures",
+    "field": "Suitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Firefighting_Measures",
+    "field": "Specific_Hazards",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Firefighting_Measures",
+    "field": "Unsuitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Firefighting_Measures",
+    "field": "Protective_Equipment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Firefighting_Measures",
+    "field": "Firefighting_Procedures",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_First_Aid_Measures",
+    "field": "Symptoms",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_First_Aid_Measures",
+    "field": "Treatment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Inhalation",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Ingestion",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Skin_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Eye_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Conditions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Handling_and_Storage",
+    "field": "Safe_Handling",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Handling_and_Storage",
+    "field": "Specific_End_Uses",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Eye_and_Face_Protection",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Respiratory_Protection",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "General_Protective_and_Hygiene_Measures",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Hand_Protection",
+    "text_entries": 5,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Skin_and_Body_Protection",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "CarbonDioxide_EN_Linde",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Thermal_Hazards",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/CarbonDioxide_EN_Linde/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/CarbonDioxide_EN_Linde/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Personal_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Environmental_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Other_Information",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Containment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Cleaning_Up",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "References_to_Other_Sections",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Firefighting_Measures",
+    "field": "Hazardous_Combustion_Products",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Firefighting_Measures",
+    "field": "Suitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Firefighting_Measures",
+    "field": "Specific_Hazards",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Firefighting_Measures",
+    "field": "Unsuitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Firefighting_Measures",
+    "field": "Protective_Equipment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_First_Aid_Measures",
+    "field": "Symptoms",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_First_Aid_Measures",
+    "field": "Treatment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Inhalation",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_First_Aid_Measures",
+    "field": "General_Information",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Ingestion",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Skin_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Eye_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Conditions",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Handling_and_Storage",
+    "field": "Safe_Handling",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Eye_and_Face_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Respiratory_Protection",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "General_Protective_and_Hygiene_Measures",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Hand_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Skin_and_Body_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Chlorine_EN_Hach",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Thermal_Hazards",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Chlorine_EN_Hach/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Chlorine_EN_Hach/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Cleaning_Up",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Personal_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Firefighting_Measures",
+    "field": "Hazardous_Combustion_Products",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Firefighting_Measures",
+    "field": "Suitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Firefighting_Measures",
+    "field": "Other_Information",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Firefighting_Measures",
+    "field": "Specific_Hazards",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Firefighting_Measures",
+    "field": "Protective_Equipment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_First_Aid_Measures",
+    "field": "Symptoms",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_First_Aid_Measures",
+    "field": "Treatment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Inhalation",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_First_Aid_Measures",
+    "field": "General_Information",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Ingestion",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Skin_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Eye_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Conditions",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Handling_and_Storage",
+    "field": "Safe_Handling",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Handling_and_Storage",
+    "field": "Fire_and_Explosion_Prevention",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Incompatibilities",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Eye_and_Face_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Respiratory_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "General_Protective_and_Hygiene_Measures",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Hand_Protection",
+    "text_entries": 8,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "EthanolBio_EN_Roche",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Skin_and_Body_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/EthanolBio_EN_Roche/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/EthanolBio_EN_Roche/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Personal_Precautions",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Environmental_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Cleaning_Up",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Firefighting_Measures",
+    "field": "Hazardous_Combustion_Products",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Firefighting_Measures",
+    "field": "Fire_Ratings",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Firefighting_Measures",
+    "field": "Other_Information",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Firefighting_Measures",
+    "field": "Specific_Hazards",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Firefighting_Measures",
+    "field": "Extinguishing_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Firefighting_Measures",
+    "field": "Firefighting_Procedures",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_First_Aid_Measures",
+    "field": "Symptoms",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_First_Aid_Measures",
+    "field": "Treatment",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Inhalation",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Ingestion",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Skin_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Eye_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Conditions",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Handling_and_Storage",
+    "field": "Safe_Handling",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Eye_and_Face_Protection",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Respiratory_Protection",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "General_Protective_and_Hygiene_Measures",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Hand_Protection",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Other_Information",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Gasoline_EN_Phillips",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Skin_and_Body_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Gasoline_EN_Phillips/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Gasoline_EN_Phillips/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Personal_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Environmental_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Cleaning_Up",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "References_to_Other_Sections",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Firefighting_Measures",
+    "field": "Suitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Firefighting_Measures",
+    "field": "Other_Information",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Firefighting_Measures",
+    "field": "Specific_Hazards",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Firefighting_Measures",
+    "field": "Unsuitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Firefighting_Measures",
+    "field": "Firefighting_Procedures",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Symptoms",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Treatment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Inhalation",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Ingestion",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Skin_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Eye_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Conditions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Handling_and_Storage",
+    "field": "Safe_Handling",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Handling_and_Storage",
+    "field": "Hygiene_Measures",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Handling_and_Storage",
+    "field": "Specific_End_Uses",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Eye_and_Face_Protection",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Respiratory_Protection",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Hand_Protection",
+    "text_entries": 15,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Other_Information",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Loctite406_DE_Henkel",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Skin_and_Body_Protection",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/Loctite406_DE_Henkel/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Loctite406_DE_Henkel/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Personal_Precautions",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Environmental_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Cleaning_Up",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Firefighting_Measures",
+    "field": "Hazardous_Combustion_Products",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Firefighting_Measures",
+    "field": "Suitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Firefighting_Measures",
+    "field": "Specific_Hazards",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Firefighting_Measures",
+    "field": "Unsuitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Firefighting_Measures",
+    "field": "Protective_Equipment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Firefighting_Measures",
+    "field": "Firefighting_Procedures",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Symptoms",
+    "text_entries": 18,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Treatment",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Inhalation",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Protection_of_First_Aid_Responders",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Ingestion",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Skin_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Eye_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Conditions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Handling_and_Storage",
+    "field": "Safe_Handling",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Handling_and_Storage",
+    "field": "Hygiene_Measures",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Eye_and_Face_Protection",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Respiratory_Protection",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "General_Protective_and_Hygiene_Measures",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Hand_Protection",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Piryt_EN_AkzoNobel",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Skin_and_Body_Protection",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/Piryt_EN_AkzoNobel/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Piryt_EN_AkzoNobel/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Personal_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Environmental_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Cleaning_Up",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Firefighting_Measures",
+    "field": "Hazardous_Combustion_Products",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Firefighting_Measures",
+    "field": "Suitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Firefighting_Measures",
+    "field": "Other_Information",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Firefighting_Measures",
+    "field": "Specific_Hazards",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Firefighting_Measures",
+    "field": "Unsuitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Firefighting_Measures",
+    "field": "Protective_Equipment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Inhalation",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_First_Aid_Measures",
+    "field": "General_Information",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Ingestion",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Skin_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Eye_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Conditions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Handling_and_Storage",
+    "field": "Safe_Handling",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Handling_and_Storage",
+    "field": "Fire_and_Explosion_Prevention",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Incompatibilities",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Eye_and_Face_Protection",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Respiratory_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "General_Protective_and_Hygiene_Measures",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Hand_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "SULFURIC_EN_Univar",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Skin_and_Body_Protection",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/SULFURIC_EN_Univar/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/SULFURIC_EN_Univar/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Cleaning_Up",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Personal_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_Firefighting_Measures",
+    "field": "Specific_Hazards",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_Firefighting_Measures",
+    "field": "Extinguishing_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_Firefighting_Measures",
+    "field": "Protective_Equipment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_First_Aid_Measures",
+    "field": "Symptoms",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_First_Aid_Measures",
+    "field": "Treatment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Inhalation",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Ingestion",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Skin_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Eye_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_Handling_and_Storage",
+    "field": "Handling_and_Storage",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Eye_and_Face_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Respiratory_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Other_Information",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Sodium_EN_Ricca",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Skin_and_Body_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/Sodium_EN_Ricca/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/Sodium_EN_Ricca/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Personal_Precautions",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Environmental_Precautions",
+    "text_entries": 5,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Cleaning_Up",
+    "text_entries": 6,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "References_to_Other_Sections",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Firefighting_Measures",
+    "field": "Hazardous_Combustion_Products",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Firefighting_Measures",
+    "field": "Suitable_Media",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Firefighting_Measures",
+    "field": "Specific_Hazards",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Firefighting_Measures",
+    "field": "Unsuitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Firefighting_Measures",
+    "field": "Protective_Equipment",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Firefighting_Measures",
+    "field": "Firefighting_Procedures",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_First_Aid_Measures",
+    "field": "Symptoms",
+    "text_entries": 5,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_First_Aid_Measures",
+    "field": "Treatment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Inhalation",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_First_Aid_Measures",
+    "field": "General_Information",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_First_Aid_Measures",
+    "field": "Protection_of_First_Aid_Responders",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Ingestion",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Skin_Contact",
+    "text_entries": 5,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Eye_Contact",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Conditions",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Handling_and_Storage",
+    "field": "Safe_Handling",
+    "text_entries": 8,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Incompatibilities",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Handling_and_Storage",
+    "field": "Hygiene_Measures",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Eye_and_Face_Protection",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Respiratory_Protection",
+    "text_entries": 5,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "General_Protective_and_Hygiene_Measures",
+    "text_entries": 5,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Hand_Protection",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "Abamectin_EN_Merck",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Skin_and_Body_Protection",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/additional/Abamectin_EN_Merck/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/Abamectin_EN_Merck/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Personal_Precautions",
+    "text_entries": 3,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Environmental_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Cleaning_Up",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "References_to_Other_Sections",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Firefighting_Measures",
+    "field": "Suitable_Media",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Firefighting_Measures",
+    "field": "Specific_Hazards",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Firefighting_Measures",
+    "field": "Unsuitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Firefighting_Measures",
+    "field": "Protective_Equipment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Symptoms",
+    "text_entries": 6,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Treatment",
+    "text_entries": 5,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Inhalation",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_First_Aid_Measures",
+    "field": "General_Information",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Ingestion",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Skin_Contact",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Eye_Contact",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Conditions",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Handling_and_Storage",
+    "field": "Safe_Handling",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Handling_and_Storage",
+    "field": "Hygiene_Measures",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Handling_and_Storage",
+    "field": "Specific_End_Uses",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Eye_and_Face_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Respiratory_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Hand_Protection",
+    "text_entries": 5,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Other_Information",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "DylonDishwasher_EN_Henkel",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Skin_and_Body_Protection",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/DylonDishwasher_EN_Henkel/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/DylonDishwasher_EN_Henkel/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Personal_Precautions",
+    "text_entries": 5,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Environmental_Precautions",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Containment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Cleaning_Up",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Firefighting_Measures",
+    "field": "Suitable_Media",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Firefighting_Measures",
+    "field": "Other_Information",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Firefighting_Measures",
+    "field": "Specific_Hazards",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Firefighting_Measures",
+    "field": "Unsuitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Firefighting_Measures",
+    "field": "Protective_Equipment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Firefighting_Measures",
+    "field": "Firefighting_Procedures",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_First_Aid_Measures",
+    "field": "Symptoms",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_First_Aid_Measures",
+    "field": "Treatment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Inhalation",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_First_Aid_Measures",
+    "field": "General_Information",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_First_Aid_Measures",
+    "field": "Protection_of_First_Aid_Responders",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Ingestion",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Skin_Contact",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Eye_Contact",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Conditions",
+    "text_entries": 5,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Handling_and_Storage",
+    "field": "Safe_Handling",
+    "text_entries": 7,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Handling_and_Storage",
+    "field": "Fire_and_Explosion_Prevention",
+    "text_entries": 7,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Incompatibilities",
+    "text_entries": 4,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Eye_and_Face_Protection",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Respiratory_Protection",
+    "text_entries": 6,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "General_Protective_and_Hygiene_Measures",
+    "text_entries": 5,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Hand_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "WATERBORNE_EN_BASF",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Skin_and_Body_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/additional/WATERBORNE_EN_BASF/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/additional/WATERBORNE_EN_BASF/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Personal_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Environmental_Precautions",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Other_Information",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "Cleaning_Up",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Accidental_Release_Measures",
+    "field": "References_to_Other_Sections",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Accidental_Release_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Accidental_Release_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Firefighting_Measures",
+    "field": "Suitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Firefighting_Measures",
+    "field": "Other_Information",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Firefighting_Measures",
+    "field": "Specific_Hazards",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Firefighting_Measures",
+    "field": "Unsuitable_Media",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Firefighting_Measures",
+    "field": "Protective_Equipment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Firefighting_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Firefighting_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_First_Aid_Measures",
+    "field": "Symptoms",
+    "text_entries": 2,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_First_Aid_Measures",
+    "field": "Treatment",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Inhalation",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_First_Aid_Measures",
+    "field": "General_Information",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Ingestion",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Skin_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_First_Aid_Measures",
+    "field": "Following_Eye_Contact",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_First_Aid_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_First_Aid_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Handling_and_Storage",
+    "field": "Storage_Conditions",
+    "text_entries": 5,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Handling_and_Storage",
+    "field": "Safe_Handling",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Handling_and_Storage",
+    "field": "Fire_and_Explosion_Prevention",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Handling_and_Storage",
+    "field": "Specific_End_Uses",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Handling_and_Storage.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Handling_and_Storage.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Eye_and_Face_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Respiratory_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "General_Protective_and_Hygiene_Measures",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Hand_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Personal_Protection_Measures.json"
+  },
+  {
+    "document": "ecovio_PS1606_DE_BASF",
+    "theme": "World_Personal_Protection_Measures",
+    "field": "Skin_and_Body_Protection",
+    "text_entries": 1,
+    "source": "ground_truth_thematic_r4/ecovio_PS1606_DE_BASF/World_Personal_Protection_Measures.json",
+    "reference": "ground_truth_thematic_r2-r2/ecovio_PS1606_DE_BASF/World_Personal_Protection_Measures.json"
+  }
+]

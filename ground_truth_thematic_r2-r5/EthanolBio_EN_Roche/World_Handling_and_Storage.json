@@ -1,0 +1,69 @@
+{
+  "World_Handling_and_Storage": {
+    "Fire_and_Explosion_Prevention": [
+      {
+        "Source_Headings": [
+          "Advice on protection against fire and explosion"
+        ],
+        "Text": [
+          "Normal measures for preventive fire protection."
+        ],
+        "Context": [
+          "Advice on protection against fire and explosion"
+        ]
+      }
+    ],
+    "Safe_Handling": [
+      {
+        "Source_Headings": [
+          "Advice on safe handling"
+        ],
+        "Text": [
+          "For personal protection see section 8. Smoking, eating and drinking should be prohibited in the application area."
+        ]
+      }
+    ],
+    "Storage_Conditions": [
+      {
+        "Source_Headings": [
+          "Conditions for safe storage"
+        ],
+        "Text": [
+          "Electrical installations / working materials must comply with the technological safety standards."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Further information on storage conditions"
+        ],
+        "Text": [
+          "See label, package insert or internal guidelines"
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Further information on storage stability"
+        ],
+        "Text": [
+          "No decomposition if stored and applied as directed."
+        ],
+        "Context": [
+          "Further information on storage stability"
+        ]
+      }
+    ],
+    "Storage_Incompatibilities": [
+      {
+        "Source_Headings": [
+          "Materials to avoid"
+        ],
+        "Text": [
+          "No materials to be especially mentioned."
+        ],
+        "Context": [
+          "Materials to avoid"
+        ]
+      }
+    ]
+  }
+}

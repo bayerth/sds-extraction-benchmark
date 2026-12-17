@@ -1,0 +1,24 @@
+{
+  "World_GHS_Classification": {
+    "Regulatory_Framework": [
+      "Classification according to Regulation (EC) No 1272/2008 (CLP)"
+    ],
+    "Classification": [
+      {
+        "Hazard_Class": "Flammable liquid",
+        "Hazard_Category": "2",
+        "Hazard_Statements": "H225 Highly flammable liquid and vapour"
+      },
+      {
+        "Hazard_Class": "Serious eye damage/eye irritation",
+        "Hazard_Category": "2",
+        "Hazard_Statements": "H319 Causes serious eye irritation"
+      },
+      {
+        "Hazard_Class": "Specific target organ toxicity - single exposure (narcotic effects, drowsiness)",
+        "Hazard_Category": "3",
+        "Hazard_Statements": "H336 May cause drowsiness or dizziness"
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "World_Firefighting_Measures": {
+    "Suitable_Media": [
+      {
+        "Source_Headings": [
+          "Suitable extinguishing media"
+        ],
+        "Text": [
+          "Use extinguishing measures that are appropriate to local circumstances and the surrounding environment."
+        ]
+      }
+    ],
+    "Specific_Hazards": [
+      {
+        "Source_Headings": [
+          "Specific hazards during fire fighting"
+        ],
+        "Text": [
+          "No information available."
+        ]
+      }
+    ],
+    "Hazardous_Combustion_Products": [
+      {
+        "Source_Headings": [
+          "Hazardous combustion products"
+        ],
+        "Text": [
+          "Carbon oxides",
+          "Nitrogen oxides (NOx)",
+          "Sodium oxides",
+          "Sulfur oxides",
+          "Gaseous hydrogen chloride (HCl)."
+        ]
+      }
+    ],
+    "Other_Information": [
+      {
+        "Source_Headings": [
+          "Further information"
+        ],
+        "Text": [
+          "Standard procedure for chemical fires. Use extinguishing measures that are appropriate to local circumstances and the surrounding environment."
+        ]
+      }
+    ],
+    "Protective_Equipment": [
+      {
+        "Source_Headings": [
+          "Special protective equipment for fire-fighters"
+        ],
+        "Text": [
+          "Wear self-contained breathing apparatus for firefighting if necessary."
+        ]
+      }
+    ]
+  }
+}

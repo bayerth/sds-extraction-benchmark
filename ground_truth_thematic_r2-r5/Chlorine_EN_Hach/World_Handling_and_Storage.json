@@ -1,0 +1,38 @@
+{
+  "World_Handling_and_Storage": {
+    "Safe_Handling": [
+      {
+        "Source_Headings": [
+          "Precautions for safe handling",
+          "Advice on safe handling"
+        ],
+        "Text": [
+          "Handle in accordance with good industrial hygiene and safety practice."
+        ]
+      }
+    ],
+    "Storage_Conditions": [
+      {
+        "Source_Headings": [
+          "Conditions for safe storage, including any incompatibilities",
+          "Storage Conditions"
+        ],
+        "Text": [
+          "Keep containers tightly closed in a dry, cool and well-ventilated place."
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Conditions for safe storage, including any incompatibilities",
+          "Flammability class"
+        ],
+        "Text": [
+          "Not applicable"
+        ],
+        "Context": [
+          "Flammability class"
+        ]
+      }
+    ]
+  }
+}

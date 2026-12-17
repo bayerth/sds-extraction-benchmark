@@ -1,0 +1,19 @@
+{
+  "Identifiers": {
+    "Names": [
+      {
+        "Type": "Product_Name",
+        "Name": "1K BC Piryt Silber VW Murakami",
+        "Language": "en",
+        "Sequence": 1
+      }
+    ],
+    "Numbers": [
+      {
+        "Type": "Version",
+        "Number": "4.06",
+        "Sequence": 1
+      }
+    ]
+  }
+}

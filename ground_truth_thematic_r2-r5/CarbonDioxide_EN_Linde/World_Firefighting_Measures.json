@@ -1,0 +1,82 @@
+{
+  "World_Firefighting_Measures": {
+    "Suitable_Media": [
+      {
+        "Source_Headings": [
+          "Extinguishing media",
+          "Suitable extinguishing media"
+        ],
+        "Text": [
+          "Water spray or fog. Product does not burn, use fire control measures appropriate for the surrounding fire."
+        ]
+      }
+    ],
+    "Unsuitable_Media": [
+      {
+        "Source_Headings": [
+          "Extinguishing media",
+          "Unsuitable extinguishing media"
+        ],
+        "Text": [
+          "Do not use water jet to extinguish."
+        ]
+      }
+    ],
+    "Specific_Hazards": [
+      {
+        "Source_Headings": [
+          "Special hazards arising from the substance or mixture",
+          "Reactivity in case of fire"
+        ],
+        "Text": [
+          "No reactivity hazard other than the effects described in sub-sections below."
+        ],
+        "Context": [
+          "Reactivity in case of fire"
+        ]
+      },
+      {
+        "Source_Headings": [
+          "Special hazards arising from the substance or mixture",
+          "Specific hazards"
+        ],
+        "Text": [
+          "Exposure to fire may cause containers to rupture/explode."
+        ]
+      }
+    ],
+    "Hazardous_Combustion_Products": [
+      {
+        "Source_Headings": [
+          "Special hazards arising from the substance or mixture",
+          "Hazardous combustion products"
+        ],
+        "Text": [
+          "None."
+        ]
+      }
+    ],
+    "Firefighting_Procedures": [
+      {
+        "Source_Headings": [
+          "Advice for firefighters",
+          "Specific methods"
+        ],
+        "Text": [
+          "Use fire control measures appropriate for the surrounding fire. Exposure to fire and heat radiation may cause gas receptacles to rupture. Cool endangered receptacles with water spray jet from a protected position. Prevent water used in emergency cases from entering sewers and drainage systems. If possible, stop flow of product. Use water spray or fog to knock down fire fumes if possible. Move containers away from the fire area if this can be done without risk."
+        ]
+      }
+    ],
+    "Protective_Equipment": [
+      {
+        "Source_Headings": [
+          "Advice for firefighters",
+          "Special protective equipment for fire fighters"
+        ],
+        "Text": [
+          "In confined space use self-contained breathing apparatus. Standard protective clothing and equipment (Self Contained Breathing Apparatus) for fire fighters. Standard EN 469 - Protective clothing for firefighters. Standard - EN 659: Protective gloves for firefighters. Standard EN 137 - Self-contained open-circuit compressed air breathing apparatus with full face mask."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "Safety_Related_Properties": {
+    "Flammability": {
+      "Flammability_of_Gases_Solids": [
+        {
+          "Status": "not_applicable"
+        }
+      ],
+      "Flash_Point": [
+        {
+          "Unit": "°F",
+          "Value": "< -49",
+          "Other_Information": "/ < -45 °C (estimate)"
+        }
+      ],
+      "Lower_Explosion_Limit": [
+        {
+          "Unit": "vol % in air",
+          "Value": "1.4"
+        }
+      ],
+      "Auto_Ignition_Temperature": [
+        {
+          "Unit": "°F",
+          "Value": "833"
+        },
+        {
+          "Unit": "°C",
+          "Value": "445"
+        }
+      ],
+      "Flammability_of_Liquids": [
+        {
+          "Assessment": "Extremely flammable."
+        }
+      ],
+      "Upper_Explosion_Limit": [
+        {
+          "Unit": "vol % in air",
+          "Value": "7.6"
+        }
+      ]
+    },
+    "Reaction_and_Stability": {
+      "Thermal_Decomposition_Temperature": [
+        {
+          "Status": "no_data"
+        }
+      ]
+    },
+    "Explosiveness": {
+      "Explosiveness": [
+        {
+          "Assessment": "The vapor is heavier than air and may create an explosive mixture of vapor and air."
+        }
+      ]
+    }
+  }
+}

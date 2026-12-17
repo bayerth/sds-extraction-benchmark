@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:sds-extraction:thematic-r2-r2-20261211:DE_TRGS_510_Storage_class",
+  "title": "DE_TRGS_510_Storage_class",
+  "schema_revision": "thematic-r2-r2-20261211",
+  "description": "Report only the explicitly assigned German TRGS 510 product storage class. Omit absent assignments. Sparse R2 contract: preserve explicit unavailable/negative statements and Unicode; keep source ownership, omit unsupported defaults.",
+  "type": "object",
+  "properties": {
+    "DE_TRGS_510_Storage_class": {
+      "type": "object",
+      "properties": {
+        "Storage_Class": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "Code": {
+                "type": "string",
+                "minLength": 1
+              },
+              "Description": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false,
+            "minProperties": 1
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "DE_TRGS_510_Storage_class"
+  ],
+  "schema_version": "1.0.1",
+  "schema_family": "thematic"
+}

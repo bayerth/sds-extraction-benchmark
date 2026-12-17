@@ -1,0 +1,200 @@
+{
+  "type": "object",
+  "properties": {
+    "Physical_Chemical_Properties": {
+      "type": "object",
+      "properties": {
+        "General": {
+          "type": "object",
+          "properties": {
+            "Physical_State": {
+              "type": "object",
+              "properties": {
+                "Physical_State_at_20C_101.3kPa": {"type": ["string", "null"]},
+                "Physical_State_at_40C_101.3kPa": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            },
+            "Form": {
+              "type": "object",
+              "properties": {
+                "Form_at_20C_101.3kPa": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            },
+            "Color": {
+              "type": "object",
+              "properties": {
+                "Color": {"type": "string"},
+                "Notes": {"type": ["string", "null"]}
+              }
+            },
+            "Odor": {
+              "type": "object",
+              "properties": {
+                "Odor": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            },
+            "Odor_Threshold": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Odor_Threshold": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            },
+            "Molar_Mass": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Molar_Mass": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            }
+          }
+        },
+        "Particles": {
+          "type": "object",
+          "properties": {
+            "Particle_Size": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Particle_Size": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            },
+            "Particle_Size_Distribution": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "State_During_Measurement": {"type": ["string", "null"]},
+                "Type_of_Distribution": {"type": ["string", "null"]},
+                "D10": {"type": ["string", "null"]},
+                "D10_Standard_Deviation": {"type": ["string", "null"]},
+                "D50": {"type": ["string", "null"]},
+                "D50_Standard_Deviation": {"type": ["string", "null"]},
+                "D90": {"type": ["string", "null"]},
+                "D90_Standard_Deviation": {"type": ["string", "null"]},
+                "Measurement_Technique": {"type": ["string", "null"]},
+                "Measurement_Method": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            }
+          }
+        },
+        "Density": {
+          "type": "object",
+          "properties": {
+            "Density": {
+              "type": "object",
+              "properties": {
+                "Not_Applicable": {"type": "boolean"},
+                "No_Data_Available": {"type": "boolean"},
+                "Density_at_Temperature": {"type": ["string", "null"]},
+                "Other_Temperature": {"type": ["string", "null"]},
+                "Additional_Statement": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            },
+            "Relative_Density": {
+              "type": "object",
+              "properties": {
+                "Relative_Density_at_Temperature": {"type": ["string", "null"]},
+                "Other_Temperature": {"type": ["string", "null"]},
+                "Additional_Statement": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            },
+            "Bulk_Density": {
+              "type": "object",
+              "properties": {
+                "Bulk_Density": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            },
+            "Relative_Vapor_Density": {
+              "type": "object",
+              "properties": {
+                "Relative_Vapor_Density": {"type": ["string", "null"]},
+                "Additional_Statement": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            }
+          }
+        },
+        "Viscosity": {
+          "type": "object",
+          "properties": {
+            "Flow_Time": {
+              "type": "object",
+              "properties": {
+                "Flow_Time_Values": {"type": "array", "items": {"type": "string"}},
+                "Method": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            },
+            "Dynamic_Viscosity": {
+              "type": "object",
+              "properties": {
+                "Viscosity_Values": {"type": "array", "items": {"type": "string"}},
+                "Additional_Statement": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            },
+            "Kinematic_Viscosity": {
+              "type": "object",
+              "properties": {
+                "Viscosity_Values": {"type": "array", "items": {"type": "string"}},
+                "Additional_Statement": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            }
+          }
+        },
+        "Solutions": {
+          "type": "object",
+          "properties": {
+            "Solubility_in_Water": {
+              "type": "object",
+              "properties": {
+                "Solubility_Quantity": {"type": ["string", "null"]},
+                "Assessment": {"type": ["string", "null"]},
+                "Method": {"type": ["string", "null"]},
+                "Additional_Statement": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            },
+            "pH": {
+              "type": "object",
+              "properties": {
+                "Measured_pH_at_20C": {"type": ["string", "null"]},
+                "Concentration": {"type": ["string", "null"]},
+                "Relative_Concentration": {"type": ["string", "null"]},
+                "Assessment": {"type": ["string", "null"]},
+                "Additional_Statement": {"type": ["string", "null"]},
+                "Notes": {"type": ["string", "null"]}
+              }
+            }
+          }
+        },
+        "Phase_Transitions": {
+          "type": "object",
+          "properties": {
+            "Melting_Point": {"type": ["string", "null"]},
+            "Boiling_Point": {"type": ["string", "null"]},
+            "Vapor_Pressure": {"type": "array", "items": {"type": "string"}},
+            "Evaporation_Rate": {"type": ["string", "null"]},
+            "Partition_Coefficient_n-Octanol/Water": {"type": ["string", "null"]}
+          }
+        },
+        "Attachments": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}

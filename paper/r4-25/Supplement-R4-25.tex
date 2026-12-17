@@ -1,0 +1,1293 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[margin=24mm,headheight=14pt]{geometry}
+\usepackage{fvextra}
+\usepackage{lmodern,booktabs,amsmath,amssymb,graphicx,tikz,tabularx,float,caption,fancyhdr,microtype}
+\usepackage[hidelinks,pdftitle={Supplementary material for Benchmarking Large Language Models for Safety Data Extraction}]{hyperref}
+\definecolor{ink}{HTML}{204B63}
+\captionsetup{font=small,labelfont={bf,color=ink},justification=raggedright,singlelinecheck=false}
+\captionsetup[table]{position=top}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textbf{Safety data extraction}\quad Supplementary material}
+\fancyhead[R]{\small Bayer, Berlinger and Grill}
+\fancyfoot[C]{\small S--\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\raggedbottom
+
+\newcommand{\llm}{\textsc{LLM}}
+\newcommand{\sdsexample}{SULFURIC ACID 1-51\%}
+\newcommand{\GemmaSmall}{Gemma~4 E4B}
+\newcommand{\GemmaLarge}{Gemma~4 31B}
+\newcommand{\GPTSol}{GPT-6.2 Sol}
+\newcommand{\GeminiCarbon}{Gemini~4 Carbon}
+\newcommand{\ZS}{ZS}
+\newcommand{\ZSCoT}{ZS+CoT}
+\newcommand{\FS}{FS}
+\makeatletter
+\let\inputrows\@@input
+\makeatother
+\begin{document}
+
+{\color{ink}\Large\bfseries Benchmarking Large Language Models for Safety Data Extraction\par}
+Thomas Bayer, Sören Berlinger and Jonas Grill \hfill Revision 4
+
+\section{Paired results and reproducibility}
+Zero-shot (ZS) prompting uses no example. Single-shot (SS) adds one fixed example per theme. Zero-shot chain-of-thought (ZS+CoT) adds a stepwise check to ZS. We first compare E4B and Sol using ZS and SS across all eleven themes and both input modes. The ten safety data sheets (SDSs) contribute 110 targets, six of which have no reported storage class and therefore no defined F1. The accompanying index \nolinkurl{supplementary-thematic-R4.md} lists the replay commands, case ledgers and checksums for Sections S1--S17.
+
+\begin{table}[H]
+  \caption{E4B and Sol contrasts in percentage points. Fact denotes mean fact F1 and Valid denotes the proportion of schema-valid responses. Limits are paired 95\% document bootstrap percentiles. The overall model contrast includes all four conditions.}
+  \label{tab:paired}
+  \centering\small\setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}lllrrrr@{}}
+    \toprule
+    Held fixed & Difference & Metric & Pairs & Estimate & Lower & Upper\\
+    \midrule
+    \inputrows data/r4-paired.tex
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \begin{tikzpicture}[x=0.185cm,y=0.40cm,font=\small]
+    \foreach \x in {-20,-10,0,10,20}{
+      \draw[black!14] (\x,0.5)--(\x,10.5);
+      \node[below] at (\x,0.5) {\x};
+    }
+    \draw[black!55] (0,0.5)--(0,10.5);
+    \newcommand{\pairpoint}[4]{
+      \node[anchor=east] at (-21,#1) {#2};
+      \draw[black!45] (#3,#1)--(#4,#1);
+      \fill[blue!55!black] (#3,#1) circle (2.4pt);
+      \node[draw=orange!70!black,fill=white,inner sep=1.7pt,thick] at (#4,#1) {};
+    }
+    \input{data/r4-points}
+    \fill[blue!55!black] (-9,11.5) circle (2.4pt);
+    \node[right] at (-8,11.5) {Text};
+    \node[draw=orange!70!black,fill=white,inner sep=1.7pt,thick] at (3,11.5) {};
+    \node[right] at (4,11.5) {Images};
+    \node at (0,-1.2) {Change in mean fact F1 (percentage points)};
+  \end{tikzpicture}
+  \caption{Effect of one demonstration on E4B for each supplier. Each point averages SS minus ZS over the ten or eleven themes with defined scores for one SDS, and each line connects the two input modes.}
+  \label{fig:paired}
+\end{figure}
+
+On Phillips gasoline, adding the example raised E4B fact F1 by 20.94 points on text and lowered it by 9.83 on images (Fig.~\ref{fig:paired}). The corresponding changes on Piryt were $+10.35$ and $-11.39$, whereas both modes improved on Hach.
+
+\clearpage
+\section{Experimental inputs and study history}
+\subsection{Schemas and demonstrations}
+R2 denotes the second release of our thematic schemas. The suffix gives the revision within that release. We scored the saved R2-r2 responses against the R2-r5 references without rerunning the models.
+
+\begingroup
+\setlength{\intextsep}{4pt}
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.10}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+Release/revision & Changes & Use in this study\\
+\midrule
+R2 & Revised schemas for four themes & Basis for later revisions\\
+R2-r1 & Clarified field roles and scoring rules & Scoring of subset C\\
+\textbf{R2-r2} & Added seven themes, bringing the total to eleven & \textbf{Fixed prompts and schemas}\\
+R2-r3 & Fixed split instructions and misplaced headings & Nine references corrected\\
+R2-r4 & Repaired hyphenation and lists split across pages & Ten more references corrected\\
+\textbf{R2-r5} & Reassigned two passages without changing their text & \textbf{References for all five models}\\
+R2-r6 & Further reference review, including 29 identifier cases & Outside the five-model study\\
+\bottomrule
+\end{tabular*}
+\end{table}
+\endgroup
+
+Four unchanged schemas in \nolinkurl{schemas_thematic_r2-r2/} retain R2-r1 labels. The demonstration manifest lists sources and checksums. Sections~S2 and~S3 of \nolinkurl{supplementary-thematic-R4.md} link to inputs, archived responses and correction reports. Section~\ref{sec:ss-example} gives the full SS system prompt for \emph{Identifiers}.
+
+\textbf{How the comparison grew.} Subset A comprised 880 E4B and Sol responses with ZS and SS. Subset B used ZS and ZS+CoT with E4B, Sol and Carbon on five narrative themes, \emph{GHS Labelling} and \emph{German Storage Class}. Its 840 responses shared 280 ZS controls with A. For 31B (D), 220 archived text responses and 440 further responses covered all six conditions after retries. This gave $880+840-280+660=2{,}100$ distinct responses. Adding 80 each for E4B and Sol, 380 for Carbon and 660 for local Qwen4 Low completed the 3,300 responses in E. In A, Sol used 70 direct and 40 batch ZS requests and 110 batch SS requests per input mode.
+
+\textbf{Earlier four-theme study (C).} We kept the earlier v3.1 results separate. Four models used ZS and ZS+CoT for \emph{Identifiers}, \emph{GHS Classification} and both property themes. Two E4B image requests failed on Piryt \emph{Safety-Related Properties}, one per prompt. Excluding both cases for all models left 158 responses each (632 in total, outside E). Four 31B retries succeeded. The R2-r1 v2 scoring rules preserved identifier roles.
+
+\subsection{ZS+CoT versus ZS across two sets of themes}
+\begingroup\setlength{\intextsep}{5pt}
+
+\begin{table}[H]
+  \centering\small\setlength{\tabcolsep}{4pt}
+  \caption{Complementary comparisons across both input modes and both prompts. Defined gives the number of cases contributing to mean F1, whereas pooled F1 uses fact counts. Valid refers to the original generation schema. Scores are percentages.}
+  \label{tab:secondary}
+  \begin{tabular}{@{}llrrrrrr@{}}
+    \toprule
+    Set & Model & Defined & Content & Fact & Pooled & Valid & Total\\
+    \midrule
+    \inputrows data/r4-secondary.tex
+    \bottomrule
+  \end{tabular}
+\end{table}
+\endgroup
+
+In B, Carbon led Sol by 2.52 points in mean fact F1 (0.89 to 4.62), and in C it led 31B by 1.29 points ($-1.90$ to 4.71). Pooling facts reversed the ranking in C, where 31B reached 73.11\% pooled fact F1 and Carbon 72.69\%. Their relative performance thus depends on how much weight the application assigns to larger records.
+
+In B, switching from ZS to ZS+CoT changed Sol's mean fact F1 by $-0.13$ points for text and $-1.07$ for images. The corresponding changes in C were $+1.94$ (0.45 to 3.59) and $+1.75$ (0.71 to 2.84), respectively. Since the sets differ in both themes and generation prompts, we cannot separate their effects. ZS+CoT lowered E4B's observed mean for both inputs in each set, although all four intervals include zero.
+
+\clearpage
+\subsection{Surplus facts with ZS and SS}
+
+Sol produced 439 valid objects in 440 requests, leaving little room for the demonstration to improve structural compliance. Its mean fact F1 ranged from 86.14\% to 87.50\%. Sol exceeded E4B by 24.08 points across the four conditions (95\% interval 19.78 to 28.40). With text ZS, Sol recovered 1,394 of 1,527 reference facts and produced 420 surplus units, while E4B recovered 836 and produced 586 surplus units. A surplus can arise from a field mismatch even if the answer contains a passage from the source.
+
+\subsection{Gemma 4 31B across eleven themes}
+\label{sec:gemma31b-full}
+
+Across all six conditions, \GemmaLarge{} achieved 83.43\% mean fact F1 and 81.82\% pooled fact F1 (Table~\ref{tab:gemma31b-full}). All 660 responses parsed, but two ZS+CoT responses violated the schema. The Roth acetone text response used two glove-property values outside the schema's enumeration, and the Linde carbon dioxide image response added two disallowed explosiveness keys. Both answers contribute to the agreement scores.
+
+\begin{table}[H]
+  \centering\small\setlength{\tabcolsep}{4pt}
+  \caption{Full 31B results. Each condition contains 110 responses and 104 defined F1 scores. Content and Fact average case F1, whereas pooled F1 combines fact counts. Scores are percentages.}
+  \label{tab:gemma31b-full}
+  \begin{tabular}{@{}llrrrr@{}}
+    \toprule
+    Input & Prompt & Content & Fact & Pooled & Valid\\
+    \midrule
+    \inputrows data/gemma-conditions.tex
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The highest observed means were 83.84\% for text ZS+CoT and 84.03\% for image SS. On text, SS minus ZS was $-0.50$ points for fact F1 and $-2.60$ for content F1. Mean fact F1 rose by 3.24 points for \emph{Personal Protection Measures} and fell by 31.46 for \emph{Handling and Storage}. On images, the changes for \emph{GHS Classification} and \emph{Handling and Storage} were $+20.02$ and $-31.80$ points.
+
+\begin{table}[H]
+  \centering\small
+  \caption{Paired 31B differences in mean fact F1 (percentage points), with 95\% document bootstrap intervals. Each row uses 104 defined pairs.}
+  \label{tab:gemma31b-paired}
+  \begin{tabular}{@{}llrr@{}}
+    \toprule
+    Fixed factor & Contrast & Difference & 95\% interval\\
+    \midrule
+    \inputrows data/gemma-contrasts.tex
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+All nine paired intervals in Table~\ref{tab:gemma31b-paired} include zero, with estimates of the image effect ranging from $-1.09$ points for ZS+CoT to $+0.85$ for SS. Images used 32--34\% more input tokens than text across the three prompt strategies. The median observed latency was 160--231\,s for the text conditions and 219--228\,s for the image conditions. A separate section extraction was running when 70 archived text ZS requests began, so the latencies reflect session load as well as modality and prompting.
+
+\clearpage
+\section{Reference coverage and sensitivity to scoring}
+\subsection{Reference migration and corrections from R2-r2 to R2-r5}
+The six empty objects concern \emph{German Storage Class}. The last column counts R2-r2 entries in five narrative themes, including repeats, whereas fact F1 uses different units.
+
+\begin{center}
+\small\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Evaluation SDS & Pages & Nonempty objects & Narrative entries\\
+\midrule
+
+Roth & 20 & 11 & 48 \\
+Linde & 17 & 11 & 40 \\
+Hach & 15 & 10 & 29 \\
+Roche Diagnostics & 21 & 10 & 33 \\
+Phillips 66 & 11 & 10 & 47 \\
+Henkel & 13 & 11 & 46 \\
+Akzo Nobel & 16 & 10 & 56 \\
+Univar Solutions & 11 & 10 & 28 \\
+Ricca & 9 & 10 & 16 \\
+BASF & 15 & 11 & 31 \\
+
+\midrule
+
+Ten SDSs & 148 & 104 of 110 & 374 \\
+
+\bottomrule
+\end{tabular*}
+\end{center}
+Migration preserved the text and multiplicity of all 374 entries in 50 evaluation objects and 217 in 15 development objects (Abamectin 86, Dylon Dishwasher 52, WATERBORNE 79). Shared omissions would escape this check.
+
+Reviewing disagreements against the PDFs exposed annotation errors. R2-r3 corrected nine objects, including split instructions and misplaced headings. R2-r4 corrected ten more, including hyphens lost at line breaks and lists split across pages. R2-r5 moved two passages to \texttt{Other\_Information} without changing their text. The Roth spill instructions had their own heading, while the Piryt first-aid note referred readers to Section~11. The prompts, schemas and saved responses stayed fixed.
+
+\noindent\textbf{Later identifier review.} For the subsequent R2-r6 revision, one author checked 29 identifier cases against the original SDSs, including transport numbers and supplier material numbers. The five-model comparison used R2-r5 throughout.
+
+\subsection{What counts as a match?}
+
+Across SDSs, mean fact F1 for ZS and SS in both modes ranged from 51.17\% (Piryt) to 74.42\% (Roth) for E4B and from 80.83\% (Phillips) to 90.83\% (Ricca) for Sol.
+
+\paragraph{How a heading changes the result.}
+Both Sol image responses for Roche retained \emph{Safety glasses} under eye protection, but only SS included the heading \emph{R2 (C)/SR (C)}, which changed the scope of all twelve facts. Although removing the heading from a diagnostic copy restored all matches, we retained the original fact F1 of zero. Whether the heading is essential depends on which kit component the instructions cover.
+
+\subsection{Scorer revisions and replay of stored responses}
+
+Scorer v6 could interpret JSON null as a qualifier that conflicted with a printed heading. Before deriving scope, v7 treats null as absent for ten optional passage metadata keys in both predictions and references. Required text, literal strings and schema validation are unchanged. Section~S3 of \nolinkurl{supplementary-thematic-R4.md} links the code and revision reports.
+
+In the historical v6 to v7 comparison, replaying the seven themes in Table~S2 (B) changed ten of 280 E4B scores, raising mean fact F1 from 66.10\% to 68.20\% without affecting any of the 178 validation failures. Univar \emph{First Aid Measures} (image ZS) rose from zero to 100\%. Carbon and Sol scores were unchanged. The v8 replay gives 68.24\% for E4B (Table~\ref{tab:secondary}, set B).
+
+For 158 Carbon answers in study C, correcting three Roth method and citation annotations raised mean content F1 from 79.72\% to 79.82\% under identical matching rules. Other edits may have different effects.
+
+\clearpage
+\section{Matched comparisons of five models}
+We use local Qwen4 with reasoning Low throughout this section. All five models share the same 104 defined targets per condition. Table~S5 compares models under fixed conditions, whereas Tables~S6 and~S7 compare conditions within each model. Tables~S8 and~S9 summarize the changes and Tables~S10--S12 compare them across models.
+
+For each model and condition, TP plus FN equals 1,527 reference facts. The five overall rows of manuscript Table~5 sum to 37,289 matched and 11,780 unmatched output facts, or 49,069 output fact instances. Section~S4 of the accompanying index shows how to verify these counts from the case ledger.
+
+\paragraph{Which models differed under the same conditions?}
+Among the local models, 31B led E4B by 21.93 points overall (Table~\ref{tab:five-between}). The difference between 31B and Qwen4 was $+1.43$ points overall ($-1.02$ to 4.29), $+2.30$ on text and $+0.56$ with images. On text SS, all six intervals among Carbon, Sol, 31B and Qwen4 included zero. Across the six conditions, 46 of 60 individual model comparisons had pointwise intervals excluding zero.
+
+\begin{table}[H]
+  \centering\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+  \caption{Differences in mean fact F1 between models. Each entry gives the first model minus the second in percentage points [pointwise 95\% document bootstrap interval]. The top block uses 624 matched pairs overall and 312 per input mode, and the remaining blocks use 104 pairs per entry. Bold estimates have intervals excluding zero.}
+  \label{tab:five-between}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+    \toprule
+    Pair & Both modes & Text & Images\\
+    \inputrows data/r4-five-between.tex
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+\clearpage
+\subsection*{Prompt and input changes within models}
+
+\paragraph{When did SS improve on ZS?}
+Local Qwen4 achieved its highest mean fact F1 with SS in both modes. With the demonstration, its mean on text rose from 79.69\% to 83.90\%. The gain was 4.20 points on text (2.81 to 5.55) and 7.43 on images (4.40 to 11.05). The text gain minus the image gain was $-3.23$ points ($-7.23$ to 0.13, Table~\ref{tab:five-within}). All 660 Qwen4 Low responses parsed and 647 met the schema.
+
+For Carbon the same demonstration lowered mean fact F1 by 3.66 points on text. With images, the SS minus ZS intervals for the other four models included zero. For E4B, SS increased schema validity by 30.00 points on text and 35.45 points on images, while both fact F1 intervals included zero.
+
+\begin{table}[H]
+  \centering\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+  \caption{Prompt and input differences. Entries are paired changes in mean fact F1 in percentage points [pointwise 95\% document bootstrap interval]. The third block compares prompt effects directly across input modes. Each entry uses 104 matched targets. Bold estimates have intervals excluding zero.}
+  \label{tab:five-within}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+    \toprule
+    Model & SS $-$ ZS & ZS+CoT $-$ ZS & ZS+CoT $-$ SS\\
+    \inputrows data/r4-five-within.tex
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+\paragraph{Sensitivity of the ZS+CoT effect to individual documents.}
+For Sol, switching from ZS to ZS+CoT changed mean fact F1 by $+1.66$ points with text and $-0.74$ with images, a paired difference of $+2.40$ points (0.38 to 4.72). On \emph{Identifiers}, \emph{GHS Classification} and both property themes, the corresponding prompt changes under R2-r2 were $+4.52$ (1.00 to 9.17) and $-0.21$ ($-1.52$ to 1.07). Table~S2 (C) uses earlier prompts.
+
+With ZS+CoT, Sol's \emph{GHS Classification} score for Roth acetone rose from 7.14\% to 90.91\% on text, and omitting Roth reduced the gain across eleven themes to 1.02 points. On images, Sol's \emph{Personal Protection Measures} score for the Roche kit fell from 100\% to zero. Omitting Roche reversed the mean image effect from $-0.74$ to $+0.40$ points.
+
+\clearpage
+\subsection*{Joint changes and average prompt effects}
+
+\paragraph{Choosing an input and a prompt together.}
+For Qwen4 the largest image advantage at a fixed prompt occurred with ZS+CoT ($+3.98$ points, $-1.26$ to 10.64). Switching from text ZS to image SS yielded a difference of 6.01 points (3.50 to 8.86) but changed both the representation and the prompt. Table~\ref{tab:five-mixed} completes the fifteen possible pairs of conditions per model.
+
+\begin{table}[H]
+  \centering\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+  \caption{Joint changes of input and prompt. Each column compares images under the first prompt with text under the second. Entries give mean fact F1 differences in percentage points [pointwise 95\% document bootstrap interval] over 104 pairs. Bold estimates have intervals excluding zero.}
+  \label{tab:five-mixed}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+    \toprule
+    \inputrows data/r4-five-mixed.tex
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+\paragraph{Average prompt effects and differences between models.}
+Across models and modes, mean fact F1 rose by $+0.86$ points with SS and $+0.26$ with ZS+CoT relative to ZS. All six intervals in the first block of Table~\ref{tab:prompt-summary} include zero. We compared the largest text SS gain (Qwen4) with the largest decline (Carbon) post hoc. The difference averaged $+7.87$ points and was positive for every SDS, ranging from $+2.16$ for Piryt to $+17.22$ for Roth.
+
+\begin{table}[H]
+  \centering\small\setlength{\tabcolsep}{4pt}
+  \caption{Changes in mean fact F1 (percentage points) over 104 matched targets from ten SDSs. Pointwise 95\% intervals use paired document bootstrap percentiles. All differences use unrounded scores.}
+  \label{tab:prompt-summary}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrr@{}}
+    \toprule
+    Setting & Comparison & Change & 95\% interval\\
+    \midrule
+    \inputrows data/r4-five-prompt-effects.tex
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+\paragraph{SS versus ZS on text by model group.}
+For each target we subtracted the mean SS minus ZS change for Carbon and Sol from that for 31B, Qwen4 and E4B, weighting models equally within groups. We drew ten SDSs with replacement 20,000 times (seed 20261213), retaining all models and targets for each draw of an SDS. Nine SDSs favoured the open-weight models, while Roche favoured the commercial models by 1.53 points. This post hoc interval is unadjusted and reflects document sampling for these five models. The comparison cannot isolate model size.
+
+\clearpage
+\subsection*{Page images and differences between models}
+
+\paragraph{Page images versus native text.}
+We matched responses by model, prompt, SDS and theme. Of 1,650 pairs, 1,560 had defined fact F1 scores (104 targets per prompt and model). The mean signed difference was $+0.08$ percentage points, but the mean absolute difference was 8.98 points (Table~\ref{tab:modality-summary}).
+
+\begin{table}[H]
+  \centering\small\setlength{\tabcolsep}{3pt}
+  \renewcommand{\arraystretch}{1.10}
+  \caption{Page images versus native text. (A) Mean fact F1 (\%) unless otherwise indicated. Differences (images minus text) and pointwise 95\% document bootstrap intervals are in percentage points. (B) Counts and row percentages compare unrounded fact F1 scores. Mean absolute differences include ties and are in percentage points.}
+  \label{tab:modality-summary}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+    \toprule
+    \textbf{(A)} Setting or measure & Text & Images & Difference & 95\% interval\\
+    \midrule
+    \inputrows data/r4-five-modality.tex
+    \bottomrule
+  \end{tabular*}
+
+  \medskip
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+    \toprule
+    \textbf{(B)} Model & Pairs & Text higher & Images higher & Ties & Mean absolute difference\\
+    \midrule
+    \inputrows data/r4-five-modality-counts.tex
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+Carbon's mean fact F1 was higher for images on all ten SDSs, although 211 of its 312 pairs tied. Only Carbon's model-level interval excluded zero. Qwen4 had the largest mean gain ($+1.46$ points) and E4B the largest mean decline ($-2.42$ points). E4B also had the largest mean absolute difference (18.24 points) and the fewest ties (64). Equal scores can reflect different extractions.
+
+Across models, image effects differed by $-0.27$ points between ZS and SS ($-1.98$ to 1.91), $-0.33$ between ZS and ZS+CoT ($-2.27$ to 1.65) and $-0.06$ between SS and ZS+CoT ($-1.61$ to 1.45).
+
+\subsection*{Simultaneous intervals and adjusted probabilities}
+For a pair $j$, let $D_j$ denote the difference in changes and $s_j$ the sample standard deviation of its 20,000 document bootstrap estimates $D^*_{bj}$. Each draw uses the same ten sampled documents for all models, with multiplicity. For each of the three families separately, we calculate
+\[
+ M_b=\max_{j=1,\ldots,10}\left|\frac{D^*_{bj}-D_j}{s_j}\right|,\qquad
+ p_{j,\mathrm{adj}}=\frac{1+\sum_{b=1}^{20000}\mathbf{1}\{M_b\geq |D_j|/s_j\}}{20001}.
+\]
+The approximate simultaneous limits are $D_j\pm q_{.95}(M)s_j$. The critical values are 2.616 for text SS, 2.593 for input mode and 2.632 for ZS+CoT. The calculation uses unrounded values, linear interpolation and seed 20261213. We adjust for ten pairs within each post hoc family but leave comparisons across families and the selection of families unadjusted.
+
+For example, the Qwen4 minus E4B comparison of ZS+CoT effects had 23 exceedances, giving an adjusted probability of $24/20{,}001\approx0.0012$. All estimates condition on the ten observed SDSs, the retained generations and the chosen references.
+
+\clearpage
+\subsection*{Effects of SS and page images}
+
+\paragraph{How much did the SS effect differ between models?}
+For each matched text target we subtracted the second model's SS minus ZS change from the first model's change. Five of the ten pointwise intervals and four simultaneous intervals excluded zero (Table~\ref{tab:text-ss-pairs}). Qwen4 gained more than Carbon and Sol, and the changes for E4B and Sol also exceeded Carbon's. For example, Sol's mean changed little ($-0.05$ points), but Carbon's fell by 3.66 points. The resulting difference of 3.62 points reflects the decline for Carbon.
+
+\begin{table}[H]
+  \centering\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.10}
+  \caption{Differences in the effect of one demonstration on text. Each row gives the first model's SS minus ZS change in mean fact F1 minus the second model's change, in percentage points over 104 matched targets. The pointwise 95\% intervals cover individual contrasts, whereas the simultaneous intervals target 95\% coverage of all ten contrasts together. Bold estimates have simultaneous intervals excluding zero. The adjusted $p$-values are two-sided.}
+  \label{tab:text-ss-pairs}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+    \toprule
+    Pair & Difference & Pointwise & Simultaneous & Adjusted $p$\\
+    \midrule
+    \inputrows data/adjusted-text_ss.tex
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+\paragraph{How much did the image effect differ between models?}
+For each model we matched images and text at the same prompt and averaged the three changes within each document--theme target. We then compared these averages between models. All ten pointwise and simultaneous intervals included zero (Table~\ref{tab:modality-pairs}). For Qwen4 minus E4B the difference was $+3.87$ points, with a simultaneous interval from $-1.73$ to 9.48 (adjusted $p=0.2996$).
+
+\begin{table}[H]
+  \centering\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.10}
+  \caption{Differences in the effect of using page images. Each row gives the image-minus-text change in mean fact F1 for the first model minus that for the second, in percentage points over 104 matched targets. Both columns give 95\% intervals. The simultaneous intervals and two-sided adjusted $p$-values account for the ten pairs in this table. All simultaneous intervals include zero.}
+  \label{tab:modality-pairs}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+    \toprule
+    Pair & Difference & Pointwise & Simultaneous & Adjusted $p$\\
+    \midrule
+    \inputrows data/adjusted-modality.tex
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+\clearpage
+\subsection*{ZS+CoT versus ZS}
+
+Averaging text and image changes equally, Qwen4 gained 3.22 points and E4B lost 2.32. Four pointwise and three simultaneous intervals excluded zero (Table~\ref{tab:cot-pairs}), with the latter favouring Qwen4 over Carbon, Sol and E4B.
+
+\begin{table}[H]
+  \centering\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.10}
+  \caption{Differences in the effect of stepwise checking. Each row gives the first model's ZS+CoT minus ZS change in mean fact F1 minus the second model's change, in percentage points over 104 matched targets. Both columns give 95\% intervals. The simultaneous intervals and two-sided adjusted $p$-values account for the ten pairs in this table.}
+  \label{tab:cot-pairs}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+    \toprule
+    Pair & Difference & Pointwise & Simultaneous & Adjusted $p$\\
+    \midrule
+    \inputrows data/adjusted-cot.tex
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+\begin{center}
+\small\begin{tabular*}{.78\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+&\multicolumn{3}{c}{ZS+CoT minus ZS (percentage points)}\\
+\cmidrule(l){2-4}
+Model & Text & Images & Both modes\\
+\midrule
+
+Carbon & $+0.70$ & $-0.70$ & $0.00$ \\
+Sol & $+1.66$ & $-0.74$ & $+0.46$ \\
+31B & $+0.16$ & $-0.30$ & $-0.07$ \\
+Qwen4 local & $+0.52$ & $+5.93$ & $+3.22$ \\
+E4B & $-2.58$ & $-2.06$ & $-2.32$ \\
+
+\bottomrule
+\end{tabular*}
+\end{center}
+Table~S12 compares the unrounded two-mode means. Sections~S6 and~S8 vary internal reasoning separately.
+
+\subsection*{Transfer to local Qwen4 by theme}
+For each local model, Valid counts schema-valid responses out of 60 per theme. Fact gives mean fact F1 (\%) across six conditions (60 scores per theme, 24 for \emph{German Storage Class}). Of Qwen4's 13 schema failures, four concerned \emph{Firefighting Measures} and three concerned \emph{GHS Labelling}.
+
+\begin{center}
+\small
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{E4B} & \multicolumn{2}{c}{Qwen4} & \multicolumn{2}{c}{31B}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Theme & Valid & Fact & Valid & Fact & Valid & Fact\\
+\midrule
+\inputrows data/local-transfer.tex
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\clearpage
+\section{Prototype and method selection}
+The methodological supplement \nolinkurl{SDS_EXTRACTION_SUPPLEMENT.md} gives the configuration, outcome definitions and decision criteria for these pilots. Their scores use different subsets and scoring rules from the main comparison.
+
+\paragraph{Model selection.}
+We developed the extraction prompts and JSON schemas using Gemma outputs on Merck Abamectin and WD-40 Multi-Use, excluding both SDSs from the ten-document evaluation. We chose \GemmaSmall{} and \GemmaLarge{} as two dense models of different sizes from the same family (\href{https://ai.google.dev/gemma/docs/core/model_card_4}{Gemma 4 model card}). Both ran locally with GGUF Q4\_K\_M weights. \GPTSol{} and \GeminiCarbon{} provided two commercial multimodal services.
+
+We first tested Qwen4 35B A3B after fixing the R2-r2 prompts and schemas. Its sparse mixture-of-experts (MoE) architecture routes each token to a subset of experts (\href{https://huggingface.co/Qwen/Qwen4-35B-A3B}{Qwen4 model card}). The evaluation measures how well the existing prompts and schemas transfer to Qwen4 without adaptation. Architecture, development history and serving conditions vary together, so we cannot attribute score differences to expert routing alone. We selected the local deployment after inspecting both deployments (Section~S7) and Low after the paired local ablation (Section~S8).
+
+We excluded the local configuration of NVIDIA Nemotron 3 Nano Omni after a pilot on Sections~11, 12, 15 and~16 of the Abamectin SDS. We recorded API errors for 80 of 108 requests in the run labelled \texttt{none} and 93 of 108 in the run labelled \texttt{low}. Pooled field accuracy on the remaining 28 and 15 requests was 2.10\% and 7.66\%, respectively. All 76 requests in a separate set returned API errors. The scored subsets differed and the reasoning settings were unverified, so these results cannot establish an effect of reasoning. Section~2 of the methodological supplement details the pilot scoring rules.
+
+\paragraph{Precision and runtime.} We retained 4-bit weights after a four-theme pilot comparing GGUF 4-bit with MLX 8-bit (methodological supplement, Section~3). For 31B, mean request latency rose from 193 to 275\,s across 22 paired ZS cases with text input, and mean field F1 rose from 69.51\% to 72.18\%. A single case accounted for the entire gain. For E4B, 8-bit inference was faster (24.08 to 10.74\,s across 158 pairs), while field F1 improved on text and declined on images. These comparisons varied the serving runtime as well as precision. We would consider a 16-bit follow-up only if a quantized configuration first achieved a mean projected exact match above 0.95 across the document--theme cases. Across the same 158 cases in the earlier study (Table~S2, C), the 4-bit models achieved 0/158 projected exact matches for E4B (0.00\%) and 14/158 for 31B (8.86\%).
+
+\paragraph{Output format and PDF conversion.}
+On Abamectin, moving the JSON schema from the prompt to API-enforced structured output had mixed effects across eight matched requests per model and output mode (methodological supplement, Section~4). Pooled field accuracy fell from 75.37\% to 52.69\% for Qwen 3.8 27B and rose from 87.65\% to 89.24\% for GPT-6.1 Sol. We therefore kept one output protocol across models by specifying the schema in the prompt and validating the response after parsing.
+
+In a five-SDS first-aid pilot with Gemma E4B and the same ZS system prompt, PyMuPDF yielded 26 correct field decisions out of 40, compared with 16 for Docling. On WD-40, across 16 matched section--prompt combinations per converter, pooled fact F1 for native text and PyMuPDF4LLM Markdown was 65.37\% and 61.60\% for Claude Opus 5.5, and 69.06\% and 69.02\% for GPT-6 Luna, respectively. We therefore kept the simpler native-text conversion. The pilots used their own field and fact scoring rules, and Section~5 of the methodological supplement reports the converter settings and paired results.
+
+\paragraph{Reasoning settings in the Qwen 3.8 27B pilot.}
+During early Abamectin tests, we observed apparent reasoning loops at the reported default setting (\texttt{xhigh}). One Section~16 response repeatedly revisited the same decisions, reported 6,524 reasoning tokens and ended with 11,959 whitespace characters without a valid extraction. Other attempts returned no usable response after 20--30 minutes. The logs omit the active effort setting, so we cannot attribute these failures to \texttt{xhigh}. We subsequently compared \texttt{none}, \texttt{low} and \texttt{medium} on 22 shared cases (methodological supplement, Section~2).
+
+\clearpage
+
+\section{Reasoning ablation on Gemma 4 E4B}
+\label{sec:e4b-reasoning-ablation}
+
+We compared \texttt{none} and \texttt{low} reasoning in a separate ZS experiment with \GemmaSmall{} MLX 4-bit in LM Studio. The 440 responses form 110 pairs per input mode across the same ten SDSs and eleven themes. Within each pair, we held the input, R2-r2 system prompt and recorded model load configuration fixed, using either full PyMuPDF text or 150\,dpi page images. Both arms used temperature zero, a context of 131,072 tokens and a completion limit of 32,768 tokens. Scoring used the R2-r5 references and thematic scorer v8. All 220 \texttt{none} responses reported zero reasoning tokens, whereas all 220 \texttt{low} responses reported positive counts. The accompanying index, Section~S6, gives the case-level results.
+
+\begin{table}[H]
+  \centering\small\setlength{\tabcolsep}{4pt}
+  \caption{Separate E4B MLX 4-bit reasoning ablation with scorer v8. F1 scores are percentages. Each condition contributes 104 defined case scores and 110 responses to the schema-validity count. Pooled fact F1 combines fact counts.}
+  \label{tab:e4b-reasoning-ablation}
+  \begin{tabular}{@{}llrrrrr@{}}
+    \toprule
+    Input & Reasoning & Content F1 & Fact F1 & Pooled fact F1 & Valid & Median s\\
+    \midrule
+\inputrows data/mlx.tex
+%
+%
+%
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Low raised mean fact F1 by 10.53 percentage points for PyMuPDF (95\% paired document bootstrap interval 4.43 to 14.83) and by 10.08 points for images (3.20 to 17.66). Schema validity improved by 21 of 110 responses for text and by four for images (Table~\ref{tab:e4b-reasoning-ablation}), although the paired interval for images included zero. Both modes took longer with Low, but the timings also reflect session conditions.
+
+For Linde carbon dioxide with image input, the inherited adapter for \emph{GHS Classification} counted a reference framework differently when the prediction supplied a list of objects. We retained the v8 score, but omitting that pair gave a mean image gain of 9.92 points (3.05 to 17.58), close to the full estimate.
+
+The paired gains in fact agreement support using \texttt{low} for this MLX configuration when extraction quality takes priority over latency. Since this experiment covered only ZS extraction with the tested MLX deployment, the GGUF deployment and the commercial models require separate paired comparisons.
+
+\clearpage
+\section{Qwen4 35B A3B deployments at reasoning None}
+The initial comparison at reasoning None informed our choice of the local deployment for the main study, where we used Qwen4 Low (Section~S8). The local deployment used Unsloth GGUF Q4\_K\_S via llama.cpp in LM Studio with a closed empty thinking block as assistant prefill. The API deployment used \nolinkurl{qwen/qwen4-35b-a3b} via OpenRouter, with all retained requests routed to Darkbloom and INT4 listed in the endpoint metadata.
+
+Both deployments used the same system and user messages, temperature zero, seed 42, a 32,768-token output limit and a request for no internal reasoning. The ZS+CoT prompt still asked for stepwise checking. Because quantization, serving software and assistant prefill varied together, we cannot isolate the effect of hosting.
+
+Before the local evaluation, we checked the reasoning setting by extracting the German storage class from images of the Roth SDS. We excluded the response because the model reported 129 reasoning tokens despite our request for none. After two synthetic checks with the empty thinking block reported zero reasoning tokens, we used that prefill for all 660 local cases without changing the extraction prompts or schemas.
+
+We replaced an interrupted API response for Univar \emph{Identifiers} under text SS with a completed retry, retaining one answer per target and condition. The original run report uses local minus API, whereas we report API minus local throughout.
+\begin{table}[H]
+\centering\small
+\caption{Qwen4 by deployment. Mean fact F1 (\%) and API minus local differences in percentage points with pointwise 95\% intervals from 20,000 paired document resamples (seed 20261213). Valid counts include all 110 responses per condition.}
+\label{tab:qwen-api}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Fact F1} & & \multicolumn{2}{c}{Valid}\\
+\cmidrule(lr){3-4}\cmidrule(l){6-7}
+Input and prompt & Pairs & Local & API & Difference [95\% interval] & Local & API\\
+\midrule
+
+\inputrows data/deployment.tex
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+
+\bottomrule
+\end{tabular*}
+\end{table}
+\subsection{Agreement and schema validity}
+Although all six condition-specific intervals for mean fact F1 include zero, the data do not establish equivalence. Of 624 defined pairs, the API scored higher on 223, tied on 263 and scored lower on 138. Content F1 averaged 65.34\% locally and 67.99\% via API (difference $+2.65$, $-1.46$ to 6.55). Pooled fact F1 was 75.24\% and 77.95\%, respectively.
+
+Schema validity rose from 621/660 (94.09\%) to 641/660 (97.12\%), a paired change of $+3.03$ points (0.91 to 5.61). Only the API met the schema in 28 pairs, and only the local deployment did so in eight.
+
+\subsection{Prompt effects and model comparisons}
+SS gave the highest observed mean fact F1 in both modes for both deployments. With text, SS minus ZS was $+5.30$ points locally (1.22 to 8.83) and $+4.52$ via API (0.83 to 8.45). With images these differences were $+3.98$ ($-0.69$ to 8.30) and $+0.29$ ($-1.71$ to 2.14). The text gain minus the image gain was $+1.32$ ($-1.89$ to 4.71) locally and $+4.23$ (0.13 to 8.73) via API. The overall 31B advantage was $+4.70$ (2.56 to 6.56) against local Qwen4 None and $+3.33$ (0.0002 to 7.29) against the API deployment.
+
+\clearpage
+\section{Qwen4 35B A3B local reasoning ablation}
+\label{sec:qwen4-reasoning-ablation}
+
+We paired all 660 local Qwen4 Low answers with the local None answers from Section~S7 by SDS, theme, input mode and prompt. Within a pair, the R2-r2 system and user content matched. Both configurations used Unsloth GGUF Q4\_K\_S with llama.cpp in LM Studio, a context of 132,096 tokens, temperature zero, seed 42 and a 32,768-token completion limit. None used a closed empty thinking block as assistant prefill, whereas Low used a verified load-time chat template without that prefill. Eight Low text responses reported zero reasoning tokens. The contrast estimates the effect of switching between these two serving configurations.
+
+We scored both arms with thematic scorer v8 and R2-r5 references. The one unparseable None text response scored zero against its nonempty reference. Fact F1 uses 312 defined pairs per input mode, whereas projected exact match (EM) covers all 330 pairs per mode, including 18 empty \emph{German Storage Class} targets. Intervals use 20,000 paired document resamples (seed 20261213).
+
+\begin{table}[H]
+\centering\small\setlength{\tabcolsep}{3.5pt}
+\caption{Paired local Qwen4 comparison at reasoning None and Low. Scores are mean fact F1 (\%) and counts of projected exact matches. Differences are Low minus None in percentage points with pointwise 95\% intervals.}
+\label{tab:qwen-reasoning}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Fact F1} & \multicolumn{2}{c}{Projected EM}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Input & None $\to$ Low & Difference [95\% interval] & None $\to$ Low & Difference [95\% interval]\\
+\midrule
+\inputrows data/reasoning.tex
+%
+%
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Both fact F1 intervals included zero. Only the text interval excluded zero for EM. On populated targets alone, EM rose from 38 to 60 of 312 on text and from 56 to 69 on images. Schema validity rose from 312 to 322 of 330 with text and from 309 to 325 with images. In these serving sessions, median request time increased from 15.23 to 22.36 seconds for text and from 65.85 to 74.25 seconds for images.
+
+Fact F1 increased in all six prompt and input combinations, with the largest estimated gains of $+3.98$ points for text ZS ($-0.22$ to 8.17) and $+5.92$ for image ZS+CoT (1.70 to 10.00). The combined gains in agreement and validity informed the choice of Low for the main study. The intervals reflect document sensitivity with one generation per condition. The accompanying index, Section~S8, links the per-prompt, per-document and case-level results.
+
+\clearpage
+\section{Language and numbered subsections}
+\label{sec:document-groups}
+\setlength{\intextsep}{5pt}
+\renewcommand{\arraystretch}{1.1}
+Table~1 of the paper identifies the language of each SDS and whether it uses decimal headings such as 2.1. We averaged each metric within each SDS across five models, two inputs and three prompts, then gave each SDS equal weight. F1 uses 3,120 defined scores, while projected exact match (EM) and schema validity use all 3,300 responses.
+
+The exploratory two-sided permutation tests assume that whole SDSs are exchangeable under the null hypothesis. We held group sizes fixed and counted the proportion of assignments with an absolute mean difference at least as large as observed. We enumerated all 45 assignments for language and 252 for numbering. Holm adjustment covers the two fact F1 tests together and the six other tests separately.
+
+\begin{table}[H]
+\centering\small
+\caption{Group means (\%) and first minus second differences ($\Delta$, percentage points). The sample includes two German and eight English SDSs, with five SDSs in each numbering group. Differences use unrounded means.}
+\label{tab:document-groups}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Comparison & Measure & First & Second & $\Delta$ & Exact $p$ & Holm $p$\\
+\midrule
+\inputrows data/document-groups.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Sensitivity of mean fact F1 (\%). Each row changes one aspect of Table~\ref{tab:document-groups}. The first two rows hold numbering or language fixed, and the next two use the ten themes common to all SDSs. The last two give each defined document--theme pair equal weight as in Table~5 of the paper. Exact two-sided $p$-values are unadjusted.}
+\label{tab:document-checks}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllrrrr@{}}
+\toprule
+Analysis & Comparison & SDSs & First & Second & $\Delta$ & Exact $p$\\
+\midrule
+\inputrows data/document-checks.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Scores (\%) for each SDS in the order of Table~1. $n$ counts defined F1 scores among 330 responses. Valid denotes schema validity. The last column gives fact F1 without \emph{German Storage Class}.}
+\label{tab:document-scores}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccrrrrrr@{}}
+\toprule
+Supplier & Language & Numbered & $n$ & Fact F1 & Content F1 & EM & Valid & Ten themes\\
+\midrule
+\inputrows data/document-scores.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+All four SDSs with a defined score for \emph{German Storage Class} had numbered subsections, and omitting this theme changed the mean fact F1 difference for numbering from $+1.14$ to $-0.04$ percentage points.
+\clearpage
+\subsection{Language and numbering by model}
+\label{sec:model-documents}
+\setlength{\intextsep}{10pt}
+\renewcommand{\arraystretch}{1.15}
+We repeated the two document comparisons separately for each of the five models. Each model contributed 660 responses across three prompts and two input modes, including 624 defined fact F1 scores. Each SDS contributed one mean per model. As in Table~\ref{tab:document-groups}, we permuted whole SDSs and used the absolute difference in means for the two-sided test. These exploratory tests compare document groups within each model and cannot establish whether the differences vary across models.
+
+\begin{table}[H]
+\centering\small
+\caption{Mean fact F1 (\%) for the first and second groups. The difference $\Delta$ is first minus second in percentage points, calculated before rounding. Two SDSs were in German and eight in English. Five had numbered subsections and five did not. Holm adjustment covers all ten tests in this table.}
+\label{tab:model-groups}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Comparison & Model & First & Second & $\Delta$ & Exact $p$ & Holm $p$\\
+\midrule
+\inputrows data/model-groups.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Resolution of the tests.} All ten unadjusted $p$-values exceeded 0.05. At a familywise level of 0.05, the first Holm threshold is $0.05/10=0.005$. For language, the observed assignment alone accounts for at least $1/45\approx0.0222$ of the permutations. For numbering, exchanging the two groups of five preserves the absolute difference, so at least two assignments count, giving a lower bound of $2/252\approx0.0079$. Neither test can reach 0.005 with this design, so failure to reject cannot establish equivalence.
+
+\begin{table}[H]
+\centering\small
+\caption{Mean fact F1 (\%) by SDS and model. Each mean uses 66 scores if the storage class was defined and 60 otherwise. Language and numbering follow Table~1 of the paper. We ran Qwen4 locally with reasoning set to Low.}
+\label{tab:model-documents}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccrrrrr@{}}
+\toprule
+Supplier & Language & Numbered & Carbon & Sol & 31B & Qwen4 & E4B\\
+\midrule
+\inputrows data/model-documents.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Carbon scored 85.87\% on Henkel and 85.46\% on BASF, below its lowest English score of 87.98\% on Ricca. Three of the 45 language assignments yielded an absolute difference at least as large as the observed 4.42 points. Both German SDSs had numbered subsections, and restricting the comparison to English SDSs narrowed Carbon's difference by numbering from $-3.01$ to $-1.66$ points (Table~\ref{tab:model-checks}).
+
+\clearpage
+\subsection{Other measures and sensitivity checks by model}
+\label{sec:model-checks}
+\renewcommand{\arraystretch}{1.1}
+\setlength{\intextsep}{6pt}
+Both tables show differences in percentage points. Positive values favour German SDSs on the left and SDSs with numbered subsections on the right. We applied Holm adjustment separately to the 30 two-sided permutation tests in each table. The accompanying index links the group means and permutation counts.
+
+\begin{table}[H]
+\centering\small
+\caption{Secondary measures by model. Content F1 uses 624 defined scores per model, while projected exact match (EM) and schema validity each use all 660 responses. Each SDS receives equal weight.}
+\label{tab:model-secondary}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+& & \multicolumn{3}{c}{German minus English} & \multicolumn{3}{c}{Numbered minus unnumbered}\\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Measure & Model & $\Delta$ & Exact $p$ & Holm $p$ & $\Delta$ & Exact $p$ & Holm $p$\\
+\midrule
+\inputrows data/model-secondary.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Sensitivity of the fact F1 differences in Table~\ref{tab:model-groups}. Restricted groups compare languages only among SDSs with numbered subsections (two vs.\ three) and numbering only among English SDSs (three vs.\ five). The second block omits \emph{German Storage Class} and the third weights each defined document--theme pair equally.}
+\label{tab:model-checks}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+& & \multicolumn{3}{c}{German minus English} & \multicolumn{3}{c}{Numbered minus unnumbered}\\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Analysis & Model & $\Delta$ & Exact $p$ & Holm $p$ & $\Delta$ & Exact $p$ & Holm $p$\\
+\midrule
+\inputrows data/model-checks.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+No secondary comparison survived Holm adjustment. Omitting \emph{German Storage Class} increased both absolute fact F1 differences for Carbon. Weighting targets or SDSs equally gave similar estimates of its language difference.
+
+\clearpage
+\section{Token counts and response parsing}
+\subsection{Maximum token counts}
+\label{sec:token-maxima}
+
+Each input and prompt combination covered 550 requests. Totals count input and completion tokens, including reported reasoning. Tokenization and image accounting vary by deployment.
+
+\begin{table}[H]
+\centering\small
+\caption{Maximum token counts by input mode, prompt and model. Each maximum is measured within one request. The first panel identifies the models attaining the maxima.}
+\label{tab:token-maxima}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrr@{}}
+\toprule
+Input & Prompt & Maximum input & Maximum total\\
+\midrule
+PyMuPDF text & ZS & 17,022 (31B and E4B) & 36,882 (Qwen4 Low)\\
+PyMuPDF text & SS & 17,408 (31B and E4B) & 26,337 (Qwen4 Low)\\
+PyMuPDF text & ZS+CoT & 17,064 (31B and E4B) & 35,640 (Qwen4 Low)\\
+Page images & ZS & 56,788 (Sol) & 58,013 (Sol)\\
+Page images & SS & 57,129 (Sol) & 58,371 (Sol)\\
+Page images & ZS+CoT & 56,829 (Sol) & 58,054 (Sol)\\
+\bottomrule
+\end{tabular*}
+
+\medskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Observed maxima} & \multicolumn{2}{c}{Local context}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Model & Input & Completion & Total & Setting & Remaining\\
+\midrule
+\GeminiCarbon{} & 26,467 & 18,003 & 33,119 & --- & ---\\
+\GPTSol{} & 57,129 & 1,428 & 58,371 & --- & ---\\
+\GemmaLarge{} & 23,725 & 8,812 & 30,435 & 131,072 & 74,579\\
+Qwen4 Low & 48,570 & 24,168 & 50,934 & 132,096 & 50,758\\
+\GemmaSmall{} & 23,725 & 7,840 & 26,032 & 131,072 & 74,579\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Sol used 57,129 input and 1,242 completion tokens for Roche \emph{Physicochemical Properties} (image SS). Remaining context equals the local context limit minus peak input and the 32,768-token output allowance.
+
+
+
+\subsection{Automatic JSON repair in four E4B responses}
+\label{sec:e4b-repairs}
+
+After removing Markdown fences, the parser tried to read the full response as JSON and then the text from the first opening brace to the last closing brace. Both attempts failed for four E4B responses because an array lacked a closing bracket or ended with a brace. The parser then called \texttt{json\_repair} to reconstruct the JSON structure. We validated the resulting objects against the original generation schemas and scored all four without manual edits.
+
+\textbf{Roth, \emph{Handling and Storage} (text SS).} The \texttt{Text} array for the ventilation instructions under \texttt{Other\_Information} ended with $\}$ instead of \texttt{]}. The parser closed the array, but the empty \texttt{Safe\_Handling} array still violated the schema.
+
+\textbf{Ricca, \emph{First Aid Measures} (text SS).} The parser closed the \texttt{Treatment} array by inserting the missing \texttt{]} after the last record. Three empty arrays still violated the schema, namely \texttt{General\_Information}, \texttt{Other\_Information} and \texttt{Protection\_of\_First\_Aid\_Responders}.
+
+\textbf{Ricca, \emph{Personal Protection Measures} (text SS).} The \texttt{Text} array under \texttt{Skin\_and\_Body\_Protection} ended with $\}$ instead of \texttt{]}. Closing the array after the glove instruction yielded the only schema-valid object among the four.
+
+\textbf{Phillips, \emph{First Aid Measures} (image ZS).} A premature $\}$ interrupted the \texttt{Source\_Headings} array in the first \texttt{General\_Information} record. The parser used the following \texttt{]} to close the headings and nested \texttt{Symptoms} inside that record. The schema requires \texttt{Text} there and disallows \texttt{Symptoms} at that level.
+
+Replaying the four archived responses with \texttt{json\_repair} 0.64.4 reproduced all four stored objects without changing any quoted keys or string values. The accompanying index (Section~S10) identifies the records and the parser.
+
+\clearpage
+\section{Source position and extraction quality}
+\setlength{\intextsep}{6pt}
+\renewcommand{\arraystretch}{1.1}
+\subsection{Where did low scores occur in the ten SDSs?}
+
+A lost-in-the-middle effect would imply poorer extraction from the middle of a document than from either end. We first examined how often fact F1 fell below 50\% at different positions in the original SDSs, using this exploratory threshold to identify low scores regardless of error type.
+
+Of 3,300 responses, 3,120 had a defined fact F1 and 358 scored below 50\%. We excluded the 120 defined \emph{German Storage Class} responses (four low scores) because the search covers the entire SDS. The remaining 3,000 responses cover ten SDSs, ten themes, two input modes, five models and three prompts.
+
+\textbf{Locating a section.} We assigned each theme its main numbered section (Table~\ref{tab:position-themes}). For text we divided the number of characters preceding the heading by the total character count in PyMuPDF extraction order. For images we added the fraction of the heading page above the heading to the number of preceding pages and divided by the page count. In each mode the section ended at the next heading of the same level. We used the midpoint between these two positions and repeated the calculation with the start. This proxy excludes instructions and examples and may differ from the position of individual facts.
+
+\begin{table}[H]
+\centering\small
+\caption{Responses by third of the SDS. The Low column counts responses with fact F1 below 50\%, and the next two columns give the percentages below each cutoff. F1 and recall are response means (\%). All rows use midpoints except the last two, which use section starts.}
+\label{tab:position-groups}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+Selection & Third & $n$ & Low & $<50\%$ & $<70\%$ & Fact F1 & Fact recall\\
+\midrule
+\inputrows data/position-groups.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Breakdown by the main section of each theme. F1 is mean fact F1 (\%). Only four themes had midpoints in both thirds, and the latest midpoint was at 57.17\% of the SDS.}
+\label{tab:position-themes}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+& & \multicolumn{3}{c}{First third} & \multicolumn{3}{c}{Middle third}\\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Section & Theme & $n$ & Low & F1 & $n$ & Low & F1\\
+\midrule
+\inputrows data/position-themes.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The share of low scores rose by $100(144/645-210/2355)=13.41$ percentage points. The two Section~9 themes accounted for $450/645$ responses and $121/144$ low scores in the middle. Excluding them reduced the gap in mean fact F1 from $-14.24$ to $84.19-84.36=-0.17$ points. No midpoint fell in the final third.
+
+\clearpage
+\subsection{Adjusting for document and theme}
+
+For each SDS $d$, theme $t$ and input mode $m$, we averaged the same 15 model and prompt combinations. The outcome $Y_{dtm}$ was mean fact F1, mean fact recall or the share of scores below 50\%, each expressed as a percentage. Recall per response was $100\,\mathrm{TP}/(\mathrm{TP}+\mathrm{FN})$. We set $M_{dtm}=1$ for the middle third and $0$ for the first. For both $Z=M$ and $Z=Y$ we removed additive SDS and theme effects separately within each mode. Dots denote averages over the corresponding index.
+\[
+ \widetilde Z_{dtm}=Z_{dtm}-\bar Z_{d\cdot m}-\bar Z_{\cdot t m}+\bar Z_{\cdot\cdot m},
+ \qquad
+ \widehat\beta=\frac{\sum_{d,t,m}\widetilde M_{dtm}\widetilde Y_{dtm}}
+                        {\sum_{d,t,m}\widetilde M_{dtm}^{\,2}} .
+\]
+The common coefficient $\widehat\beta$ uses all 200 cells. We repeated the entire calculation ten times, each time omitting a different SDS and recomputing the means over 180 cells.
+
+\begin{table}[H]
+\centering\small
+\caption{Middle minus first third in percentage points. Raw differences use unrounded means. The last two columns show how the adjusted estimates varied when we omitted one SDS at a time.}
+\label{tab:position-adjusted}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Position & Outcome & Raw & Adjusted & Minimum & Maximum\\
+\midrule
+\inputrows data/position-adjusted.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The adjusted difference in mean fact F1 changed sign across omissions. Position varied with content and layout, and the repeated targets and limited overlap prevent us from isolating a position effect.
+
+\subsection{Separate pilot with three placements in one development SDS}
+
+We moved an intact section of the Merck Abamectin SDS to the beginning, middle or end of the text, keeping other sections in order. For the middle we chose the block boundary placing the section centre closest to the text midpoint in characters. This separate pilot used an SDS outside the sample, Gemma~4 31B (Q4\_K\_M), ZS on PyMuPDF text, V5a prompts, r1 references and the earlier v2 fact scorer.
+
+Four sections, three positions and three seeds (42--44) yielded 36 responses at temperature zero with reasoning off. Prompt token counts matched within each section and seed. We averaged $F_{\rm middle}-(F_{\rm beginning}+F_{\rm end})/2$ over complete triplets, giving each triplet equal weight.
+
+\begin{table}[H]
+\centering\small
+\caption{Abamectin pilot. Mean fact F1 (\%) by position and middle minus the mean of both ends ($\Delta$, percentage points). Section rows use the recovered responses. Both analyses use the same generations.}
+\label{tab:position-pilot}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Section or analysis & Triplets & Beginning & Middle & End & $\Delta$\\
+\midrule
+\inputrows data/position-pilot.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Eight triplets were initially complete, and reading the corrected JSON already present in three Section~12 responses restored three more. One Section~11 end placement failed runtime verification. Sections~11 and~12 mainly favoured the beginning. In Section~15, the scorer missed three statements in the middle response because heading prefixes changed. Section~16 showed no change. The pilot cannot establish a general middle-specific loss.
+
+\clearpage
+\subsection{Does the position pattern differ by model?}
+\label{sec:position-models}
+\renewcommand{\arraystretch}{1.15}
+
+We repeated the analysis in Sections~S11.1 and S11.2 for each model using the same 600 combinations of SDS, theme, input mode and prompt, averaging three prompts in each of 200 cells. Qwen4 refers to the local deployment with reasoning Low. We excluded the separate Abamectin pilot.
+
+\begin{table}[H]
+\centering\small
+\caption{Unadjusted results by section midpoint. Low scores have fact F1 below 50\%. Each third shows their count and share (\%) and the mean fact F1 (\%) across all responses in that third. Differences ($\Delta$) are middle minus first in percentage points, calculated before rounding.}
+\label{tab:position-models}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{First third ($n=471$)} & \multicolumn{3}{c}{Middle third ($n=129$)} & \multicolumn{2}{c}{$\Delta$ (points)}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-9}
+Model & Low & Share & F1 & Low & Share & F1 & Share & F1\\
+\midrule
+\inputrows data/position-models.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The share of low scores was higher in the middle third for every model, with the largest increase for E4B ($+34.01$ points). The two property themes in Section~9 accounted for 58 of its 74 low scores in the middle. These themes contributed 90 of 129 responses in the middle but only 30 of 471 in the first third for each model.
+
+\begin{table}[H]
+\centering\small
+\caption{Adjusted differences in mean fact F1, mean fact recall and the share of low scores (middle minus first, percentage points). We estimated SDS and theme effects within each input mode separately for each model. Using section starts instead of midpoints moves 27 responses per model from the middle to the first third.}
+\label{tab:position-model-contrasts}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Section midpoint} & \multicolumn{3}{c}{Section start}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Model & F1 & Recall & Low share & F1 & Recall & Low share\\
+\midrule
+\inputrows data/position-model-contrasts.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+After adjustment, 31B showed the largest decrease in mean fact F1 ($-6.27$ points) and the largest increase in the share of low scores ($+9.95$ points) using midpoints. For E4B, the adjusted differences ran in the opposite direction. With section starts, the 31B estimate for mean fact F1 changed sign ($+3.10$ points).
+
+\begin{table}[H]
+\centering\small
+\caption{Sensitivity to individual SDSs. Each pair of columns gives the minimum and maximum adjusted midpoint difference (percentage points) across ten fits, each omitting a different SDS. These ranges describe sensitivity to the sample and do not give confidence limits.}
+\label{tab:position-model-ranges}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Mean fact F1} & \multicolumn{2}{c}{Mean fact recall} & \multicolumn{2}{c}{Share below 50\%}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Model & Min & Max & Min & Max & Min & Max\\
+\midrule
+\inputrows data/position-model-ranges.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+For 31B, the adjusted midpoint difference in mean fact F1 remained negative in all ten fits, but using section starts reversed its sign. Section~\ref{sec:position-conditions} compares all five models by input and prompt. Because only four themes spanned both thirds and no midpoint fell in the final third, we cannot establish which model is more susceptible to losing information in the middle.
+
+\clearpage
+\section{Source audit of property false positives}\label{sec:property-audit}
+
+We audited all 969 false positives (FP) for the two property themes across the five models with ZS on page images. Each unit represents one scored fact, so a single record can contribute several units. We first reviewed Carbon's 209 FP (Table~S31) and then extended the audit to the other four models (Tables~S32--S34).
+
+\textbf{Classification.} We compared each predicted record with the R2-r5 reference and the original SDS. The prompt covered the entire document, so we included evidence outside Section~9. We applied the following rules in order.
+
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+\item \textbf{Unsupported content.} We defined a hallucination narrowly as content with no identifiable source in the SDS. We assessed combinations of printed elements under the next rule.
+\item \textbf{Questionable scope.} The SDS contains the information, but its assignment to a property, material, unit or qualifier changes or may change its meaning. This includes missing material labels and incorrect pairings.
+\item \textbf{Different representation.} The prediction conveys the same information as the reference but may split prose into records, store conditions separately or use different notation.
+\item \textbf{Additional content.} The SDS provides details beyond those in the reference, such as component data or section-wide conditions, or repeats a statement.
+\end{itemize}
+
+\begin{table}[H]
+\caption{Carbon property FP by SDS and theme. R denotes a different representation, A additional content and Q questionable scope. No unit met the narrow definition of unsupported content.}
+\centering\small\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+& \multicolumn{4}{c}{\emph{Physicochemical Properties}} & \multicolumn{4}{c}{\emph{Safety-Related Properties}} & Both\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+SDS & R & A & Q & Total & R & A & Q & Total & Total\\
+\midrule
+Roth & 0&0&1&1 & 0&2&4&6 &7\\
+Linde & 13&13&6&32 &0&6&4&10 &42\\
+Hach & 13&0&0&13 &8&3&1&12 &25\\
+Roche & 0&15&0&15 &0&0&1&1 &16\\
+Phillips & 5&3&2&10 &3&13&0&16 &26\\
+Henkel & 21&6&4&31 &0&4&0&4 &35\\
+Piryt & 8&15&0&23 &0&0&0&0 &23\\
+Univar & 0&0&0&0 &0&0&0&0 &0\\
+Ricca & 1&4&2&7 &2&0&1&3 &10\\
+BASF & 17&1&1&19 &1&4&1&6 &25\\
+\midrule
+Total & 78&57&16&151 &14&32&12&58 &209\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Carbon examples.} Different representations accounted for 92 FP (44.0\%). Carbon split the two corrosion rates reported in two units on p.~5 of the Hach SDS into four records, whereas the reference combined them in prose. The scorer counted four material names and four measurements as FP. Another 89 FP (42.6\%) were additional content. On p.~13 of Piryt, five component names, five partition coefficients and five LogPow labels contributed 15 FP because the reference covered only the unavailable product value on p.~9.
+
+For 28 FP (13.4\%), the assignment was questionable. On p.~8 of Linde, the general entry for explosive limits reads \emph{Not known}, while the individual lower and upper limits read \emph{Not applicable}. Carbon retained both specific entries but also copied the general status and label to each, adding four FP.
+
+\textbf{Limits.} OpenAI Codex classified these cases without independent expert adjudication. Because words or numbers from the source can still be paired incorrectly, a broader definition of hallucination could include some scope errors. The review did not change scores or references. The file \nolinkurl{evidence/property-fp-audit.csv} gives the page, field, decision and rationale for each FP.
+
+
+\clearpage
+\subsection{Comparison across models}\label{sec:property-models}
+
+We applied the same rules to the other four models, each of which processed the same ten SDSs and two themes with ZS on page images. We included all 20 responses per model, including those that failed schema validation, and reproduced their original v8 counts. Of the 398 reference facts per model, 273 concerned \emph{Physicochemical Properties} and 125 \emph{Safety-Related Properties}.
+
+\begin{table}[H]
+\caption{Property facts by model. Output counts all predicted facts (TP plus FP). The last four columns partition FP into representation differences (R), additional or repeated content (A), questionable scope (Q) and unsupported content (U). Each reference fact is counted once per model.}
+\centering\small\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Model & Output & TP & FN & FP & R & A & Q & U\\
+\midrule
+Carbon & 550 & 341 & 57 & 209 & 92 & 89 & 28 & 0\\
+Sol & 619 & 335 & 63 & 284 & 111 & 139 & 34 & 0\\
+31B & 429 & 303 & 95 & 126 & 88 & 25 & 13 & 0\\
+Qwen4 & 451 & 224 & 174 & 227 & 157 & 53 & 17 & 0\\
+E4B & 239 & 116 & 282 & 123 & 64 & 16 & 43 & 0\\
+\midrule
+Total & 2288 & 1319 & 671 & 969 & 512 & 322 & 135 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Of the 969 FP, 512 (52.8\%) reflected differences in representation, 322 (33.2\%) were additional or repeated SDS content and 135 (13.9\%) had questionable scope. Although none met the narrow definition of wholly unsupported content, some assignments were clearly incorrect, as the Piryt example on the next page shows.
+
+\begin{figure}[H]
+\centering
+\definecolor{added}{HTML}{36827D}
+\definecolor{scopefill}{HTML}{EFBC69}
+\begin{tikzpicture}[x=0.111cm,y=0.66cm,font=\small]
+\foreach \x/\col/\name in {0/ink/Representation,37/added/Additional,69/scopefill/Questionable scope}{
+\fill[\col] (\x,5.08) rectangle ++(2.2,0.36);
+\node[anchor=west] at (\x+2.7,5.25) {\name};
+}
+\foreach \y/\model/\r/\a/\q in {4/Carbon/92/89/28,3/Sol/111/139/34,2/31B/88/25/13,1/Qwen4/157/53/17,0/E4B/64/16/43}{
+\pgfmathsetmacro{\n}{\r+\a+\q}
+\pgfmathsetmacro{\ra}{100*\r/\n}
+\pgfmathsetmacro{\rb}{100-100*\q/\n}
+\node[anchor=east] at (-1,\y) {\model};
+\fill[ink] (0,\y-0.39) rectangle (\ra,\y+0.39);
+\fill[added] (\ra,\y-0.39) rectangle (\rb,\y+0.39);
+\fill[scopefill] (\rb,\y-0.39) rectangle (100,\y+0.39);
+\foreach \v/\pos/\col in {\r/{\ra/2}/white,\a/{(\ra+\rb)/2}/white,\q/{(\rb+100)/2}/black}{
+\pgfmathparse{100*\v/\n}
+\let\pct\pgfmathresult
+\node[text=\col,font=\footnotesize] at ({\pos},\y) {\pgfmathprintnumber[fixed,precision=1,fixed zerofill]{\pct}};
+}
+}
+\end{tikzpicture}
+\caption{Composition of property false positives. Each bar shows the distribution of review categories as percentages of the model's total FP in Table~S32.}
+\end{figure}
+
+\textbf{Output volume.} Sol produced the most FP, including 139 additional or repeated facts, while E4B produced the fewest but missed 282 of 398 reference facts. E4B and 31B differed by only three FP, yet 31B matched 303 reference facts and E4B matched 116. Comparing FP counts alone obscures this difference.
+
+\textbf{Questionable assignments.} These accounted for 43 of E4B's 123 FP (35.0\%) and 17 of Qwen4's 227 (7.5\%). Relative to all predicted facts, the corresponding proportions were 43/239 (18.0\%) and 17/451 (3.8\%). These descriptive comparisons concern one prompt and input mode. Several FP can arise from the same record or SDS, so they cannot be treated as independent observations.
+
+\clearpage
+\subsection{Differences by document and theme}
+
+For each SDS, the tables below separate FP into representation differences (R), additional or repeated content (A) and questionable scope (Q). All five models had zero FP in the unsupported category under the definition on p.~S--22.
+
+\begin{table}[H]
+\caption{False positives for \emph{Physicochemical Properties} by SDS and model.}
+\centering\small\setlength{\tabcolsep}{4.2pt}\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}l*{15}{r}@{}}
+\toprule
+&\multicolumn{3}{c}{Carbon}&\multicolumn{3}{c}{Sol}&\multicolumn{3}{c}{31B}&\multicolumn{3}{c}{Qwen4}&\multicolumn{3}{c}{E4B}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}\cmidrule(lr){14-16}
+SDS & R&A&Q & R&A&Q & R&A&Q & R&A&Q & R&A&Q\\
+\midrule
+Roth & 0 & 0 & 1 & 1 & 2 & 1 & 1 & 0 & 0 & 6 & 1 & 0 & 3 & 2 & 1\\
+Linde & 13 & 13 & 6 & 11 & 9 & 0 & 10 & 4 & 1 & 12 & 5 & 0 & 8 & 0 & 3\\
+Hach & 13 & 0 & 0 & 13 & 0 & 0 & 7 & 0 & 1 & 9 & 6 & 0 & 5 & 0 & 4\\
+Roche & 0 & 15 & 0 & 0 & 17 & 0 & 0 & 8 & 2 & 64 & 0 & 0 & 0 & 0 & 12\\
+Phillips & 5 & 3 & 2 & 7 & 29 & 0 & 5 & 0 & 1 & 7 & 5 & 2 & 7 & 0 & 0\\
+Henkel & 21 & 6 & 4 & 38 & 8 & 0 & 24 & 4 & 1 & 22 & 6 & 2 & 14 & 0 & 1\\
+Piryt & 8 & 15 & 0 & 8 & 15 & 0 & 6 & 0 & 0 & 5 & 1 & 1 & 4 & 1 & 8\\
+Univar & 0 & 0 & 0 & 0 & 2 & 0 & 0 & 0 & 0 & 2 & 1 & 2 & 0 & 1 & 2\\
+Ricca & 1 & 4 & 2 & 1 & 4 & 1 & 1 & 0 & 1 & 2 & 9 & 2 & 0 & 1 & 0\\
+BASF & 17 & 1 & 1 & 17 & 2 & 2 & 19 & 0 & 0 & 12 & 0 & 1 & 14 & 0 & 0\\
+\midrule
+Total & 78 & 57 & 16 & 96 & 88 & 4 & 73 & 16 & 7 & 141 & 34 & 10 & 55 & 5 & 31\\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[H]
+\caption{False positives for \emph{Safety-Related Properties} by SDS and model.}
+\centering\small\setlength{\tabcolsep}{4.2pt}\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}l*{15}{r}@{}}
+\toprule
+&\multicolumn{3}{c}{Carbon}&\multicolumn{3}{c}{Sol}&\multicolumn{3}{c}{31B}&\multicolumn{3}{c}{Qwen4}&\multicolumn{3}{c}{E4B}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}\cmidrule(lr){14-16}
+SDS & R&A&Q & R&A&Q & R&A&Q & R&A&Q & R&A&Q\\
+\midrule
+Roth & 0 & 2 & 4 & 0 & 8 & 0 & 0 & 2 & 0 & 1 & 3 & 0 & 0 & 0 & 3\\
+Linde & 0 & 6 & 4 & 0 & 11 & 7 & 0 & 1 & 1 & 0 & 3 & 2 & 3 & 2 & 0\\
+Hach & 8 & 3 & 1 & 8 & 9 & 8 & 8 & 0 & 0 & 4 & 6 & 4 & 0 & 0 & 0\\
+Roche & 0 & 0 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 4\\
+Phillips & 3 & 13 & 0 & 5 & 14 & 8 & 3 & 0 & 0 & 7 & 0 & 0 & 3 & 0 & 2\\
+Henkel & 0 & 4 & 0 & 0 & 3 & 0 & 1 & 3 & 0 & 1 & 4 & 0 & 0 & 0 & 0\\
+Piryt & 0 & 0 & 0 & 0 & 1 & 1 & 2 & 0 & 0 & 1 & 0 & 0 & 0 & 0 & 0\\
+Univar & 0 & 0 & 0 & 0 & 0 & 5 & 0 & 0 & 4 & 0 & 0 & 0 & 0 & 0 & 0\\
+Ricca & 2 & 0 & 1 & 2 & 0 & 0 & 1 & 0 & 1 & 0 & 0 & 0 & 0 & 7 & 2\\
+BASF & 1 & 4 & 1 & 0 & 5 & 1 & 0 & 3 & 0 & 2 & 3 & 1 & 3 & 2 & 1\\
+\midrule
+Total & 14 & 32 & 12 & 15 & 51 & 30 & 15 & 9 & 6 & 16 & 19 & 7 & 9 & 11 & 12\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Qwen4 and Roche.} Qwen4 kept each reagent label with the correct result on pp.~4--6 but used \texttt{Other\_Information} instead of \texttt{Material}. This prevented matching 32 records and contributed 64 FP. Omitting Roche reduced the representation share from 157/227 (69.2\%) to 93/163 (57.1\%).
+
+\textbf{31B and Henkel.} On p.~6, 31B returned some units as single-element lists. For density, the value and unit agreed with the reference, but the list brackets remained in the scored measurement. All 24 FP for \emph{Physicochemical Properties} in this SDS concerned representation.
+
+\textbf{Sol and Phillips.} Sol applied the default temperature and pressure specified in a section-wide note on p.~6 to several properties for which the reference omitted these conditions. Such additions contributed to the 29 extra or repeated facts in \emph{Physicochemical Properties} for this SDS.
+
+\textbf{E4B and Piryt.} Page~8 gives a relative density of 0.947 and a density of 7.90~lbs/gal. E4B reported 0.947~lbs/gal for relative density. We classified this as questionable scope because both elements appear on the page but the pairing is incorrect.
+
+
+\clearpage
+\section{Source position by model, input mode and prompt}
+\label{sec:position-conditions}
+\renewcommand{\arraystretch}{1.04}
+\setlength{\intextsep}{5pt}
+
+We split the 3,000 responses in Section~S11.4 into 30 combinations of model, input and prompt, each covering the same 100 targets (ten SDSs by ten themes). Qwen4 uses local reasoning Low. We excluded the document-wide theme \emph{German Storage Class} and the separate Abamectin pilot.
+
+\begin{table}[H]
+\centering\small
+\caption{Observed scores by section midpoint. Low/$n$ gives the number of responses with fact F1 below 50\% out of all responses in the third, and Share gives the corresponding percentage. F1 is the mean fact F1 (\%) across all responses in the third. All combines the three prompts within each input mode.}
+\label{tab:position-conditions-observed}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllrrrrrr@{}}
+\toprule
+& & & \multicolumn{3}{c}{First third} & \multicolumn{3}{c}{Middle third}\\
+\cmidrule(lr){4-6}\cmidrule(l){7-9}
+Model & Input & Prompt & Low/$n$ & Share & F1 & Low/$n$ & Share & F1\\
+\midrule
+\inputrows data/position-conditions-observed.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Averaging over prompts, all five models had lower observed mean fact F1 in the middle third in both modes. The mix of themes differed between thirds, with the two property themes accounting for 90 of 129 middle responses per model but only 30 of 471 in the first third.
+
+\clearpage
+\subsection{How did the position contrast vary by input and prompt?}
+\renewcommand{\arraystretch}{1.12}
+We fitted the model in Section~S11.2 separately for each condition, adjusting for SDS and theme. We also combined the three prompts with equal weight within each model and input mode. A negative difference means lower adjusted mean fact F1 in the middle third than in the first.
+
+\begin{table}[H]
+\centering\small
+\caption{Adjusted differences in mean fact F1 (middle minus first third, percentage points). The gap subtracts the text difference from the image difference before rounding. We repeated the analysis using the start of each section in place of its midpoint.}
+\label{tab:position-conditions-adjusted}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+& & \multicolumn{3}{c}{Section midpoint} & \multicolumn{3}{c}{Section start}\\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Model & Prompt & Text & Images & Gap & Text & Images & Gap\\
+\midrule
+\inputrows data/position-conditions-adjusted.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+For 31B with SS, the midpoint difference was $-16.25$ points on text and $+1.21$ on images. The gap of $1.21-(-16.25)=17.46$ points measures how the position contrast changed between inputs. In the middle third alone, the observed means for text and images were 77.04\% and 80.05\%, respectively (Table~\ref{tab:position-conditions-observed}).
+
+\begin{table}[H]
+\centering\small
+\caption{Means across the five models, each weighted equally (percentage points). The first two columns of estimates use section midpoints. The four gap estimates vary the position measure and whether the two input modes must place a target in the same third.}
+\label{tab:position-conditions-means}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Midpoint differences} & \multicolumn{2}{c}{Gap, all targets} & \multicolumn{2}{c}{Gap, same third}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Prompt & Text & Images & Midpoint & Start & Midpoint & Start\\
+\midrule
+\inputrows data/position-conditions-means.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+SS gave the largest average gap for both anchors in the full sample and for matched midpoints. With matched starts, ZS had the largest gap. Using midpoints in the full sample, SS led for 31B, Sol, Carbon and E4B, and ZS for Qwen4. The 31B text estimate averaged across prompts changed from $-9.82$ to $+3.96$ points when we used section starts.
+
+\clearpage
+\subsection{Sensitivity to the choice of documents and section boundaries}
+Character counts and page coordinates can place the same target in different thirds (Section~S11.1). We refitted the regressions using only targets assigned to the same third in both modes. This left 95 targets for midpoints (76 first, 19 middle) and 94 for starts (80 first, 14 middle). We used separate SDS and theme indicators in each fit to accommodate the incomplete set of targets.
+
+\begin{table}[H]
+\centering\small
+\caption{Sensitivity of the adjusted midpoint differences in mean fact F1 (percentage points). The first four numeric columns give the range across ten fits, each omitting one SDS from the full sample. The final three use all ten SDSs and the 95 targets placed in the same third.}
+\label{tab:position-conditions-sensitivity}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Text, omit one SDS} & \multicolumn{2}{c}{Images, omit one SDS} & \multicolumn{3}{c}{Same third in both modes}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(l){7-9}
+Model & Prompt & Min & Max & Min & Max & Text & Images & Gap\\
+\midrule
+\inputrows data/position-conditions-sensitivity.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{SS gaps by model (images minus text, percentage points). The last two columns give the range of midpoint gaps computed within each fit after omitting the same SDS from both modes. These ranges describe sensitivity to individual documents and are not confidence intervals.}
+\label{tab:position-conditions-ss}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{All targets} & \multicolumn{2}{c}{Same third} & \multicolumn{2}{c}{Omit one SDS}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Model & Midpoint & Start & Midpoint & Start & Min & Max\\
+\midrule
+\inputrows data/position-conditions-ss.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+With SS, all five midpoint gaps were positive in the full sample, but restricting the analysis to the 95 targets reduced the mean gap from 11.28 to 4.76 points. The 31B gap remained large ($+12.84$), whereas E4B changed sign ($-0.65$). With ZS+CoT, the mean gap changed from $+3.01$ to $-4.98$ points (Table~\ref{tab:position-conditions-means}).
+
+Only four themes spanned both midpoint thirds, and no midpoint fell in the final third. In this exploratory analysis, we neither manipulated position nor tested the differences for significance. We therefore cannot establish whether page images or ZS+CoT prevent information loss in the middle.
+
+\clearpage
+\section{SS system prompt for Identifiers}\label{sec:ss-example}
+
+All five models received the same system prompt for \emph{Identifiers} across ten target SDSs and both input modes. The four framed blocks reproduce the complete message in order. The user message followed separately with the full target SDS as text or page images.
+
+\begingroup
+\fvset{breaklines=true,breaksymbolleft={},breakautoindent=true,frame=single,rulecolor=\color{ink},framesep=6pt}
+\newcommand{\promptpart}[2]{\noindent{\color{ink}\small\bfseries #1\hfill #2 of 4}\par}
+\promptpart{Opening instruction and JSON schema for names}{1}
+\VerbatimInput[fontsize=\small,firstline=1,lastline=47]{demonstrations/identifiers-system-prompt.txt}
+
+\clearpage
+\promptpart{JSON schema for numbers and remaining validation rules}{2}
+\VerbatimInput[fontsize=\footnotesize,baselinestretch=1.02,firstline=48,lastline=111]{demonstrations/identifiers-system-prompt.txt}
+
+\clearpage
+\promptpart{Extraction instructions}{3}
+The R2-r2 prompt retains the R2-r1 label in the unchanged \emph{Identifiers} schema (Section~S2.1). The shared instructions also cover properties and classification. The final paragraph specifies which identifiers to extract.
+
+\VerbatimInput[fontsize=\normalsize,firstline=113,lastline=119]{demonstrations/identifiers-system-prompt.txt}
+
+\clearpage
+\promptpart{Demonstration and final instruction}{4}
+SS adds the following block to the ZS prompt. The source excerpt and annotated JSON answer refer to Section~1.1 of the PanReac acetic acid SDS. The model receives no reference answer for the target SDS.
+
+\VerbatimInput[fontsize=\small,firstline=122]{demonstrations/identifiers-system-prompt.txt}
+\endgroup
+
+\clearpage
+\section{Sensitivity to the scoring rules}\label{sec:scorer-sensitivity}
+\subsection{Paired replay of the same answers}
+We developed the v8 scoring rules after investigating responses from the main benchmark that received a fact F1 score of zero under v7. We then applied both versions to the same 3,300 responses, holding references, schemas and case weights fixed. We used v8 for the primary R2-r5 analysis. Both versions use the same schema check on the original parsed output. We reran each scoring rule on the same document, theme, input and prompt. The earlier study C in Section~S2 used a different schema and remains historical.
+
+For passages in Sections~4--8 of an SDS, v8 applies the same rules to predictions and references. In \texttt{Source\_Headings} and \texttt{Context}, it removes structural labels such as \emph{SECTION 8} when the section matches the theme. Explicit section markers and nested numbers such as 8.2.1 distinguish outline numbers from measurements.
+
+A decimal number followed by a space and text is ambiguous. Without an explicit section marker, v8 removes the number only if the text matches a known heading or begins with a known multi-word heading. For example, \emph{8.2 Exposure controls} becomes \emph{Exposure controls}, whereas $8.2\,\mu\mathrm{m}$ and $8.3\,\mu\mathrm{m}$ remain distinct. The heading vocabulary covers selected English and German terms. Adding this check to v8 did not change the results for any of the 3,300 main-study responses.
+
+The scorer retains substantive conditions, including full versus splash contact and the audience for spill precautions. A glove material that repeats the entire text under a material heading is counted once. We normalize degree spacing and the spelling of cubic centimetres on both sides. Values, comparators and unit scales must still agree. We did not repair misspelled headings or malformed JSON keys.
+
+\begin{table}[H]
+\centering\small\setlength{\tabcolsep}{3.4pt}
+\caption{Paired sensitivity to scoring version. F1 means use 624 defined scores per model. The change is v8 minus v7 in percentage points with a pointwise 95\% interval from 20,000 paired SDS bootstrap draws (seed 20261213). $n_+$ counts higher fact F1 scores. None fell. Projected EM uses all 660 responses per model.}
+\label{tab:scorer-sensitivity}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+&\multicolumn{4}{c}{Fact F1 (\%)}&\multicolumn{2}{c}{Content F1 (\%)}&\multicolumn{2}{c}{EM (\%)}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}\cmidrule(l){8-9}
+Model & v7 & v8 & Change [interval] & $n_+$ & v7 & v8 & v7 & v8\\
+\midrule
+\inputrows data/sensitivity.tex
+\bottomrule
+\end{tabular}
+\end{table}
+
+The order of the five overall means was unchanged for both F1 measures. The 31B advantage over Qwen4 in mean fact F1 increased from 0.24 ($-2.41$ to 3.26) to 1.43 points ($-1.02$ to 4.29). On images, their order reversed, from 82.66\% versus 82.73\% to 83.28\% versus 82.73\%. The paired intervals for this difference included zero under both rules. Projected EM increased even for models with unchanged fact F1 because it also compares the normalized structure.
+
+In the separate local Qwen4 comparison (Section~S8), the mean fact F1 gain for Low over None fell from $+3.92$ points (0.42 to 7.10) under v7 to $+3.27$ ($-0.41$ to 6.67) under v8. The interval now includes zero because the None scores increased while Low was unchanged.
+
+\subsection{Checking the changed scores against the SDSs}
+For Roth acetone (p.~7, Section~8.2, 31B image SS), the extra heading \emph{SECTION 8} gave every statement a different context from the reference under v7. Removing this heading alone raised fact F1 from zero to 90\%. Standardizing the spacing in $22\,{}^\circ$C raised it to 95\% (19 of 20 reference units). One wording difference remained.
+
+An AI-assisted source review traced the 139 additional matches in all 16 changed main-study responses to the original SDSs. Nine of 61 zero scores became positive. Some units were sentence fragments or repeated statements under distinct headings. These counts therefore describe scoring units. The review covered the changes and did not provide independent human validation. The intervals condition on the chosen rules and do not account for their selection after inspecting these data.
+
+\clearpage
+\section{Pooled fact F1 for commercial and open-weight models}\label{sec:pooled-open}
+
+We pooled TP, FP and FN within each group (Carbon and Sol vs.\ 31B, Qwen4 and E4B). For each row, we also report the highest pooled fact F1 achieved by a single open-weight model.
+
+\begin{table}[H]
+\centering\small\setlength{\tabcolsep}{2pt}
+\caption{Pooled fact F1 (\%) on the same tasks. Each gap is the commercial score minus the corresponding open-weight score in percentage points, calculated before rounding. $N$ counts responses per model. The final two rows use only ZS and ZS+CoT with both inputs, as in Section~6.4.}
+\label{tab:pooled-open}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+& & Commercial & \multicolumn{2}{c}{All open-weight} & \multicolumn{3}{c}{Best open-weight} \\
+\cmidrule(lr){3-3}\cmidrule(lr){4-5}\cmidrule(lr){6-8}
+Subset & $N$ & Fact F1 & Fact F1 & Gap & Model & Fact F1 & Gap \\
+\midrule
+\inputrows data/pooled-comparisons.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The seven themes comprise the five narrative themes, \emph{GHS Labelling} and \emph{German Storage Class}. The other four comprise \emph{Identifiers}, \emph{GHS Classification} and the two property themes. The tie for \emph{German Storage Class} is exact. Empty pairs add no facts to the pooled counts.
+
+The commercial group led the open-weight group in every row, by 13.30 points overall. These post hoc comparisons are descriptive. Selecting the best open-weight model on the evaluation data favours it. With ZS+CoT, 31B led on text and across inputs, but Qwen4 led on images. The gap to the best model across inputs thus exceeds both input-specific gaps.
+
+\clearpage
+\section{Precision, recall and agreement across configurations}\label{sec:target-agreement}
+These post hoc analyses use the same 3,300 responses, R2-r5 references and v8 scoring rules as the main study. Each of the 30 configurations combines one model, one input mode and one prompt strategy.
+
+\subsection{Which facts did the models recover?}
+We pooled TP, FP and FN across six conditions per model, combining Carbon and Sol. On property tables, 31B had higher precision but missed a larger share of reference facts.
+
+\begin{table}[H]
+\centering\small
+\caption{Pooled fact precision (P), recall (R) and F1 in percent. Each model had 1,527 reference facts per condition, including 273 physicochemical and 125 safety-related property facts.}
+\label{tab:property-tradeoff}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Commercial} & \multicolumn{3}{c}{Gemma 4 31B} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Subset & P & R & F1 & P & R & F1 \\
+\midrule
+\inputrows data/property-tradeoff.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+In both property themes, 31B had higher precision and F1 but lower recall under each condition and in all ten pooled comparisons omitting one SDS at a time. FP include representation differences (Section~S12).
+
+\subsection{Which targets never reached full fact agreement?}
+We checked for 100\% fact F1 (no FP or FN) on each populated pair, excluding six empty \emph{German Storage Class} targets. Configurations can disagree with the reference on different facts within the same pair.
+
+\begin{table}[H]
+\centering\small
+\caption{Document--theme pairs by whether at least one of the 30 configurations achieved full fact agreement. Each pair counts once, regardless of how many configurations succeeded.}
+\label{tab:target-agreement}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Theme & Populated pairs & At least one & None \\
+\midrule
+\inputrows data/target-agreement.tex
+\bottomrule
+\end{tabular*}
+\end{table}
+
+For each SDS and configuration, we counted themes with at least one FP or FN. Across all 300 combinations, the minimum was two of eleven themes.
+
+\subsection{How often did facts agree despite a projected mismatch?}
+With ZS on images, Carbon matched 53 of 110 references after projection, including the six empty targets. Of the 57 other responses, 18 achieved 100\% fact F1. Projected EM also checks normalized structure and sentence order. Among the remaining 39 responses, 17 had FP only, one had FN only and 21 had both.
+
+\end{document}

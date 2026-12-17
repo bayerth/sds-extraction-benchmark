@@ -1,0 +1,113 @@
+{
+  "Physical_Chemical_Properties": {
+    "General": {
+      "Physical_State": [
+        {
+          "Value": "liquid"
+        }
+      ],
+      "Color": [
+        {
+          "Value": "colourless"
+        }
+      ],
+      "Odor": [
+        {
+          "Value": "mild sweet - fruity"
+        }
+      ],
+      "Molar_Mass": [
+        {
+          "Unit": "g/mol",
+          "Value": "58,08"
+        }
+      ]
+    },
+    "Phase_Transitions": {
+      "Melting_Point": [
+        {
+          "Unit": "°C",
+          "Value": "-94,8",
+          "Source": "ECHA Chem"
+        }
+      ],
+      "Boiling_Point": [
+        {
+          "Unit": "°C",
+          "Value": "56,05",
+          "Source": "ECHA Chem"
+        }
+      ],
+      "Vapor_Pressure": [
+        {
+          "Unit": "hPa",
+          "Value": "240",
+          "Conditions": "at 20 °C"
+        }
+      ],
+      "Partition_Coefficient_n-Octanol/Water": [
+        {
+          "Source": "ECHA Chem",
+          "Value": "-0,24"
+        }
+      ]
+    },
+    "Solutions": {
+      "Solubility_in_Water": [
+        {
+          "Assessment": [
+            "miscible in any proportion",
+            "completely miscible with water"
+          ]
+        }
+      ],
+      "pH": [
+        {
+          "Conditions": "20 °C",
+          "Value": "5 – 6",
+          "Source": "ECHA Chem"
+        }
+      ]
+    },
+    "Density": {
+      "Density": [
+        {
+          "Conditions": "20 °C",
+          "Unit": "g/cm³",
+          "Value": "0,79",
+          "Source": "ECHA Chem"
+        }
+      ],
+      "Relative_Vapor_Density": [
+        {
+          "Value": "2,01",
+          "Conditions": "air = 1"
+        }
+      ]
+    },
+    "Particles": {
+      "Particle_Size": [
+        {
+          "Status": "not_applicable",
+          "Assessment": "liquid"
+        }
+      ]
+    },
+    "Viscosity": {
+      "Kinematic_Viscosity": [
+        {
+          "Unit": "mm²/s",
+          "Value": "0,4051",
+          "Conditions": "at 20 °C"
+        }
+      ],
+      "Dynamic_Viscosity": [
+        {
+          "Unit": "mPa s",
+          "Value": "0,32",
+          "Conditions": "at 20 °C"
+        }
+      ]
+    }
+  }
+}

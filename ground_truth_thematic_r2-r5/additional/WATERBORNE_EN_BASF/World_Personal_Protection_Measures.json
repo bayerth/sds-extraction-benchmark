@@ -1,0 +1,49 @@
+{
+  "World_Personal_Protection_Measures": {
+    "Eye_and_Face_Protection": [
+      {
+        "Text": [
+          "Tightly fitting safety goggles (chemical goggles).",
+          "Wear face shield if splashing hazard exists."
+        ]
+      }
+    ],
+    "Hand_Protection": [
+      {
+        "Text": [
+          "Use appropriate chemically resistant gloves as determined by an evaluation of glove performance characteristics and the hazards and potential hazards identified, including but not limited to butyl, natural and synthetic rubber, nitrile, or neoprene."
+        ]
+      }
+    ],
+    "Skin_and_Body_Protection": [
+      {
+        "Text": [
+          "Body protection must be chosen based on activity level and exposure."
+        ]
+      }
+    ],
+    "Respiratory_Protection": [
+      {
+        "Text": [
+          "Respiratory protection may not be required under normal operating conditions if adequate ventilation is provided.",
+          "Wear respiratory protection if ventilation is inadequate.",
+          "Wear NIOSH-certified (or equivalent) organic vapor respirator.",
+          "Particulate filters should be added during spray operations.",
+          "Do not exceed the maximum use concentration for the respirator facepiece/cartridge combination.",
+          "Observe OSHA regulations for respirator use (29 CFR 1910.134)."
+        ]
+      }
+    ],
+    "General_Protective_and_Hygiene_Measures": [
+      {
+        "Text": [
+          "Work place should be equipped with a shower and eye wash.",
+          "Contact lenses should not be worn.",
+          "Remove contaminated clothing.",
+          "Contaminated equipment or clothing should be cleaned after each use or disposed of.",
+          "Hands and/or face should be washed before breaks and at the end of the shift."
+        ]
+      }
+    ]
+  }
+}

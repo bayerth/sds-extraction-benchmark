@@ -1,0 +1,36 @@
+{
+  "theme": "World_GHS_Classification",
+  "document": "SDS_AceticAcid_EN_PanReac.pdf",
+  "source_section": "02_HAZARDS_IDENTIFICATION",
+  "source_pages": [
+    2,
+    3
+  ],
+  "source_pdf": "prompts/v3-r4/all-sections/few-shot/sds/SDS_AceticAcid_EN_PanReac.pdf",
+  "source_pdf_sha256": "c062cd22531cb9a6004a77c0e56c2326cee56e61c2064de1308b733219fb3571",
+  "source_excerpt_path": "prompts/v3-r4/all-sections/few-shot/sections/AceticAcid_EN_PanReac/02_HAZARDS_IDENTIFICATION.txt",
+  "source_excerpt_sha256": "3dadc31903fe7a2009379d3bcd0be2121ddbb8c9738be9ed3e21e67a9cb5b00e",
+  "reference_basis": "Manual transcription of this source excerpt",
+  "target_schema": "schemas_thematic_r2-r2/World_GHS_Classification.json",
+  "target_schema_sha256": "b88651bdbdb63295420306db70f0255f93a5bd9b8d4e5ebbdbbaec52989dd96c",
+  "source": "2.1 Classification of the substance or mixture\n· Classification according to Regulation (EC) No 1272/2008\nFlam. Liq. 3\nH226 Flammable liquid and vapour.\nSkin Corr. 1A H314 Causes severe skin burns and eye damage.",
+  "output": {
+    "World_GHS_Classification": {
+      "Regulatory_Framework": [
+        "Classification according to Regulation (EC) No 1272/2008"
+      ],
+      "Classification": [
+        {
+          "Hazard_Class": "Flam. Liq.",
+          "Hazard_Category": "3",
+          "Hazard_Statements": "H226 Flammable liquid and vapour."
+        },
+        {
+          "Hazard_Class": "Skin Corr.",
+          "Hazard_Category": "1A",
+          "Hazard_Statements": "H314 Causes severe skin burns and eye damage."
+        }
+      ]
+    }
+  }
+}

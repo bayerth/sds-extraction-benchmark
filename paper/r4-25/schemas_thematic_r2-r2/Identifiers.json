@@ -1,0 +1,110 @@
+{
+  "type": "object",
+  "properties": {
+    "Identifiers": {
+      "type": "object",
+      "properties": {
+        "Names": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "Type": {
+                "type": "string",
+                "enum": [
+                  "Product_Name",
+                  "Alternative_Name"
+                ],
+                "description": "Canonical semantic role; never interchange product and SDS numbers. Keep the printed caption in optional Source_Label."
+              },
+              "Name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "Legal_Area": {
+                "type": "string",
+                "minLength": 1
+              },
+              "Language": {
+                "type": "string",
+                "minLength": 1
+              },
+              "Sequence": {
+                "type": "integer"
+              },
+              "Source_Label": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "Type",
+              "Name"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "Numbers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "Type": {
+                "type": "string",
+                "enum": [
+                  "Article_Number",
+                  "Product_Number",
+                  "Other_Product_Number",
+                  "SDS_Number",
+                  "Version",
+                  "CAS_Number",
+                  "EC_Number",
+                  "REACH_Registration_Number",
+                  "CLP_Index_Number",
+                  "UN_Number",
+                  "UFI"
+                ],
+                "description": "Canonical semantic role; never interchange product and SDS numbers. Keep the printed caption in optional Source_Label."
+              },
+              "Number": {
+                "type": "string",
+                "minLength": 1
+              },
+              "Legal_Area": {
+                "type": "string",
+                "minLength": 1
+              },
+              "Language": {
+                "type": "string",
+                "minLength": 1
+              },
+              "Sequence": {
+                "type": "integer"
+              },
+              "Source_Label": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "Type",
+              "Number"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "description": "Current product names, stated aliases and product/SDS identifier numbers only. Exclude dates, document titles, constituent identifiers, customs/waste codes and superseded IDs."
+    }
+  },
+  "required": [
+    "Identifiers"
+  ],
+  "additionalProperties": false,
+  "schema_version": "1.0.1",
+  "schema_family": "thematic",
+  "schema_revision": "thematic-r2-r1-20261211",
+  "description": "Extract source-supported facts for this theme only. Omit absent fields and defaults. Preserve Unicode, source digits, explicit availability and material/result ownership. Follow the coordinated thematic R2-r1 prompt."
+}

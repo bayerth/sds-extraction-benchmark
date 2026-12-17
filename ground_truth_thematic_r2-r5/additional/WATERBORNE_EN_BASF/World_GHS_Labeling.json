@@ -1,0 +1,98 @@
+{
+  "World_GHS_Labeling": {
+    "Pictograms": [
+      "GHS02",
+      "GHS07"
+    ],
+    "Signal_Words": [
+      "Warning"
+    ],
+    "Special_Labeling": [
+      "Contains formaldehyde.",
+      "This product is capable of releasing formaldehyde into the air.",
+      "May cause cancer."
+    ],
+    "Hazard_Statements": [
+      {
+        "Code": "H226",
+        "Text": "Flammable liquid and vapour."
+      },
+      {
+        "Code": "H319",
+        "Text": "Causes serious eye irritation."
+      }
+    ],
+    "Precautionary_Statements": [
+      {
+        "Category": "prevention",
+        "Code": "P240",
+        "Text": "Ground/bond container and receiving equipment."
+      },
+      {
+        "Category": "prevention",
+        "Code": "P233",
+        "Text": "Keep container tightly closed."
+      },
+      {
+        "Category": "prevention",
+        "Code": "P243",
+        "Text": "Take precautionary measures against static discharge."
+      },
+      {
+        "Category": "prevention",
+        "Code": "P241",
+        "Text": "Use explosion-proof electrical/ventilating/lighting/equipment."
+      },
+      {
+        "Category": "prevention",
+        "Code": "P242",
+        "Text": "Use only non-sparking tools."
+      },
+      {
+        "Category": "prevention",
+        "Code": "P264",
+        "Text": "Wash with plenty of water and soap thoroughly after handling."
+      },
+      {
+        "Category": "prevention",
+        "Code": "P210",
+        "Text": "Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. No smoking."
+      },
+      {
+        "Category": "prevention",
+        "Code": "P280",
+        "Text": "Wear protective gloves/protective clothing/eye protection/face protection."
+      },
+      {
+        "Category": "response",
+        "Code": "P337+P313",
+        "Text": "If eye irritation persists: Get medical advice/attention."
+      },
+      {
+        "Category": "response",
+        "Code": "P370+P378",
+        "Text": "In case of fire: Use water spray for extinction."
+      },
+      {
+        "Category": "response",
+        "Code": "P303+P361+P353",
+        "Text": "IF ON SKIN (or hair): Take off immediately all contaminated clothing. Rinse skin with water/shower."
+      },
+      {
+        "Category": "response",
+        "Code": "P305+P351+P338",
+        "Text": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing."
+      },
+      {
+        "Category": "storage",
+        "Code": "P403+P235",
+        "Text": "Store in a well-ventilated place. Keep cool."
+      },
+      {
+        "Category": "disposal",
+        "Code": "P501",
+        "Text": "Dispose of contents/container to hazardous or special waste collection point."
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+Page 9 of 16
+Safety data sheet according to Regulation (EC) No 1907/2006, Annex II (last amended by Regulation (EU) 2020/878)
+Revision date / version: 09.10.2025  / 0015
+Replacing version dated / version: 08.04.2025  / 0014
+Valid from: 09.10.2025
+PDF print date: 10.10.2025
+WD-40® MULTI-USE PRODUCT - [Aerosol]
+
+
+Additional information on hand protection - No tests have been performed.
+In the case of mixtures, the selection has been made according to the knowledge available and the information about the contents.
+Selection of materials derived from glove manufacturer's indications.
+Final selection of glove material must be made taking the breakthrough times, permeation rates and degradation into account.
+Selection of a suitable glove depends not only on the material but also on other quality characteristics and varies from manufacturer
+to manufacturer.
+In the case of mixtures, the resistance of glove materials cannot be predicted and must therefore be tested before use.
+The exact breakthrough time of the glove material can be requested from the protective glove manufacturer and must be observed.
+
+8.2.3 Environmental exposure controls
+No information available at present.
+
+                  SECTION 9: Physical and chemical properties
+
+9.1 Information on basic physical and chemical properties
+Physical state:                                                   Aerosol. Active substance: liquid.
+Colour:                                                              Light brown
+Odour:                                                              Characteristic
+Melting point/freezing point:                                   <-66 °C (ASTM D 97, Active substance )
+Boiling point or initial boiling point and boiling range:             176 °C (Active substance )
+Flammability:                                         Does not apply to aerosols.
+Lower explosion limit:                                            0,6 Vol-% ((Particulars of main substances contained) )
+Upper explosion limit:                                            8,0 Vol-% ((Particulars of main substances contained) )
+Flash point:                                             47 °C (Liquid concentrate )
+Auto-ignition temperature:                                Does not apply to aerosols.
+Decomposition temperature:                                 There is no information available on this parameter.
+pH:                                                             Mixture is non-soluble (in water).
+Kinematic viscosity:                                         <=20,5 mm2/s (40°C)
+Solubility:                                                          Insoluble
+Partition coefficient n-octanol/water (log value):                Does not apply to mixtures.
+Vapour pressure:                                                9,4 bar (50°C)
+Vapour pressure:                                                7,2 bar (20°C)
+Density and/or relative density:                                 0,817 g/ml (Active substance )
+Relative vapour density:                                 Does not apply to aerosols.
+Particle characteristics:                                  Does not apply to aerosols.
+9.2 Other information
+Explosives:                                                There is no information available on this parameter.
+Aerosols:                                                  Enclosed space ignition test (UN RTDG, Manual of Tests and
+                                                                             Criteria, Part III, 31.5): <= 300 g/m3 (deflagration density)
+Aerosols:                                                  Enclosed space ignition test (UN RTDG, Manual of Tests and
+                                                                             Criteria, Part III, 31.5): <= 300 s/m3 (time equivalent)
+Aerosols:                                                                Ignition distance test (UN RTDG, Manual of Tests and Criteria,
+                                                                 Part III, 31.4): >= 75 cm
+Oxidising liquids:                                   No
+
+                     SECTION 10: Stability and reactivity
+
+10.1 Reactivity
+The product has not been tested.
+10.2 Chemical stability
+Stable with proper storage and handling.
+10.3 Possibility of hazardous reactions
+No dangerous reactions are known.
+10.4 Conditions to avoid
+See also section 7.
+Heating, open flame, ignition sources
+Pressure increase will result in danger of bursting.
+Pressurized container:                                              protect from sunlight and do not expose to temperatures
+                                                           exceeding 50°C. Do not pierce or burn, even after use.
+10.5 Incompatible materials
+See also section 7.
+Avoid contact with strong oxidizing agents.
+10.6 Hazardous decomposition products

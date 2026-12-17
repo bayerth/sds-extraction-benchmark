@@ -1,0 +1,51 @@
+{
+  "World_Handling_and_Storage": {
+    "Safe_Handling": [
+      {
+        "Text": [
+          "Ensure adequate ventilation.",
+          "Do not puncture, drop or slide containers.",
+          "Handle and open container with care.",
+          "Avoid contact with the skin, eyes and clothing.",
+          "WARNING: Empty containers may still contain hazardous residue.",
+          "Do not apply to hot surfaces.",
+          "Proper ventilation and respiratory protection is required when sanding, flame cutting, welding or brazing coated surfaces."
+        ]
+      }
+    ],
+    "Fire_and_Explosion_Prevention": [
+      {
+        "Text": [
+          "Use static lines when mixing and transferring material.",
+          "Use antistatic tools.",
+          "Exhaust fans should be explosion proof.",
+          "Provide adequate ventilation to remove solvent vapors from lower levels or work areas and to prevent solvent contact with ignition sources.",
+          "Sealed containers should be protected against heat as this results in pressure build-up.",
+          "Risk of explosion if heated under confinement.",
+          "Avoid all sources of ignition: heat, sparks, or open flame."
+        ]
+      }
+    ],
+    "Storage_Conditions": [
+      {
+        "Text": [
+          "Store in a well-ventilated place. Keep cool.",
+          "Keep container tightly closed.",
+          "Protect from direct sunlight.",
+          "Store protected against freezing.",
+          "Consult local fire marshal for storage requirements."
+        ]
+      }
+    ],
+    "Storage_Incompatibilities": [
+      {
+        "Text": [
+          "Segregate from incompatible substances.",
+          "Segregate from oxidizing agents.",
+          "Segregate from strong bases.",
+          "Segregate from strong acids."
+        ]
+      }
+    ]
+  }
+}

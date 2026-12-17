@@ -1,0 +1,79 @@
+{
+  "World_First_Aid_Measures": {
+    "General_Information": [
+      {
+        "Source_Headings": [
+          "Description of first aid measures",
+          "General notes"
+        ],
+        "Text": [
+          "Take off contaminated clothing."
+        ]
+      }
+    ],
+    "Following_Inhalation": [
+      {
+        "Source_Headings": [
+          "Description of first aid measures",
+          "Following inhalation"
+        ],
+        "Text": [
+          "Provide fresh air. In all cases of doubt, or when symptoms persist, seek medical advice."
+        ]
+      }
+    ],
+    "Following_Skin_Contact": [
+      {
+        "Source_Headings": [
+          "Description of first aid measures",
+          "Following skin contact"
+        ],
+        "Text": [
+          "Rinse skin with water/shower."
+        ]
+      }
+    ],
+    "Following_Eye_Contact": [
+      {
+        "Source_Headings": [
+          "Description of first aid measures",
+          "Following eye contact"
+        ],
+        "Text": [
+          "Irrigate copiously with clean, fresh water for at least 10 minutes, holding the eyelids apart. In case of eye irritation consult an ophthalmologist."
+        ]
+      }
+    ],
+    "Following_Ingestion": [
+      {
+        "Source_Headings": [
+          "Description of first aid measures",
+          "Following ingestion"
+        ],
+        "Text": [
+          "Rinse mouth. Call a doctor if you feel unwell."
+        ]
+      }
+    ],
+    "Symptoms": [
+      {
+        "Source_Headings": [
+          "Most important symptoms and effects, both acute and delayed"
+        ],
+        "Text": [
+          "Irritation, Nausea, Vomiting, Gastrointestinal complaints, Headache, Vertigo, Dizziness, Drowsiness, Narcosis"
+        ]
+      }
+    ],
+    "Treatment": [
+      {
+        "Source_Headings": [
+          "Indication of any immediate medical attention and special treatment needed"
+        ],
+        "Text": [
+          "none"
+        ]
+      }
+    ]
+  }
+}

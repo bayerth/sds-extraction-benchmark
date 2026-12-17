@@ -1,0 +1,112 @@
+{
+  "solubility": {
+    "historical_r2_counts": {
+      "TP": 1,
+      "FP": 1,
+      "FN": 1
+    },
+    "corrected_counts": {
+      "TP": 2,
+      "FP": 0,
+      "FN": 0
+    },
+    "reference": {
+      "Physical_Chemical_Properties": {
+        "Solutions": {
+          "Solubility_in_Water": [
+            {
+              "Assessment": [
+                "miscible in any proportion",
+                "completely miscible with water"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "prediction": {
+      "Physical_Chemical_Properties": {
+        "Solutions": {
+          "Solubility_in_Water": [
+            {
+              "Assessment": "miscible in any proportion"
+            },
+            {
+              "Assessment": "completely miscible with water"
+            }
+          ]
+        }
+      }
+    },
+    "source": {
+      "original": "real_runs/thematic-r2-20261211/gpt-6.2-sol/real-low/raw/gpt-6.2-sol/zero-shot/pymupdf_Physical_Chemical_Properties_gpt-6.2-sol_zero-shot_SDS_Acetone_DE-EN_Roth_T906_r2-60c2721f_system-v1.json",
+      "snapshot": "paper_experiments/thematic_r2_sol_results_20261211/raw_snapshot/gpt-6.2-sol/zero-shot/pymupdf_Physical_Chemical_Properties_gpt-6.2-sol_zero-shot_SDS_Acetone_DE-EN_Roth_T906_r2-60c2721f_system-v1.json",
+      "sha256": "4d42230f7bc23d1c31959a23d9f1842fcaa9f0b46ff820d36034caf6209b9804",
+      "identity": {
+        "model": "gpt-6.2-sol",
+        "doc_id": "SDS_Acetone_DE-EN_Roth_T906",
+        "section": "Physical_Chemical_Properties",
+        "mode": "pymupdf",
+        "strategy": "zero-shot",
+        "repetition": 0
+      }
+    }
+  },
+  "vapor_pressure": {
+    "historical_r2_counts": {
+      "TP": 1,
+      "FP": 1,
+      "FN": 1
+    },
+    "corrected_counts": {
+      "TP": 2,
+      "FP": 0,
+      "FN": 0
+    },
+    "reference": {
+      "Physical_Chemical_Properties": {
+        "Phase_Transitions": {
+          "Vapor_Pressure": [
+            {
+              "Value": "240",
+              "Unit": "hPa",
+              "Other_Information": "at 20 °C"
+            }
+          ]
+        }
+      }
+    },
+    "prediction": {
+      "Physical_Chemical_Properties": {
+        "Phase_Transitions": {
+          "Vapor_Pressure": [
+            {
+              "Value": "240",
+              "Unit": "hPa",
+              "Conditions": "at 20 °C"
+            }
+          ]
+        }
+      }
+    },
+    "source": {
+      "original": "real_runs/thematic-r2-20261211/gpt-6.2-sol/real-low/raw/gpt-6.2-sol/zero-shot/pymupdf_Physical_Chemical_Properties_gpt-6.2-sol_zero-shot_SDS_Acetone_DE-EN_Roth_T906_r2-60c2721f_system-v1.json",
+      "snapshot": "paper_experiments/thematic_r2_sol_results_20261211/raw_snapshot/gpt-6.2-sol/zero-shot/pymupdf_Physical_Chemical_Properties_gpt-6.2-sol_zero-shot_SDS_Acetone_DE-EN_Roth_T906_r2-60c2721f_system-v1.json",
+      "sha256": "4d42230f7bc23d1c31959a23d9f1842fcaa9f0b46ff820d36034caf6209b9804",
+      "identity": {
+        "model": "gpt-6.2-sol",
+        "doc_id": "SDS_Acetone_DE-EN_Roth_T906",
+        "section": "Physical_Chemical_Properties",
+        "mode": "pymupdf",
+        "strategy": "zero-shot",
+        "repetition": 0
+      }
+    }
+  },
+  "identifiers": {
+    "reference_values": 176,
+    "values_present": 176,
+    "values_with_correct_role": 176
+  },
+  "real_omission_preserved": "Roth text zero-shot Physical still omits the p8 particle-characteristics non-relevance/liquid assertion; covered by final regression suite."
+}

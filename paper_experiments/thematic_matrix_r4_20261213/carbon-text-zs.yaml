@@ -1,0 +1,73 @@
+sds_dir: paper_experiments/thematic_r2_20261210/inputs/sds
+ground_truth_dir: ground_truth_thematic_r2-r5
+schema_dir: schemas_thematic_r2-r2
+prompt_dir: prompts/thematic/r2-r2
+example_dir: examples
+text_cache_dir: real_runs/thematic-matrix-r4-20261213/text-cache
+models:
+- provider: openrouter
+  protocol: openai
+  model: google/gemini-4-carbon
+  max_output_tokens: 32768
+  client_kwargs:
+    pdf_mode: images
+    image_dpi: 150
+    extra_body:
+      provider:
+        require_parameters: true
+modes:
+- pymupdf
+strategies:
+- zero-shot
+documents:
+- SDS_Acetone_DE-EN_Roth_T906
+- SDS_CarbonDioxide_EN_Linde
+- SDS_Chlorine_EN_Hach
+- SDS_EthanolBio_EN_Roche
+- SDS_Gasoline_EN_Phillips
+- SDS_Loctite406_DE_Henkel
+- SDS_Piryt_EN_AkzoNobel
+- SDS_SULFURIC_EN_Univar
+- SDS_Sodium_EN_Ricca
+- SDS_ecovio_PS1606_DE_BASF
+sections:
+- World_GHS_Classification
+- Physical_Chemical_Properties
+- Safety_Related_Properties
+- Identifiers
+repetitions: 1
+reasoning: low
+temperature: 0.0
+timeout: 1800
+ascii_normalize: false
+postprocessing_policy: unicode-preserved-null-only-v2
+null_normalization_policy: literal-null-only-v2
+prompt_layout: system-v1
+structured_output: false
+evaluation_policy: thematic-r2-r5-scoped-content-v7
+match_threshold: 1.0
+wrong_value_as: both
+bertscore: false
+overwrite: false
+retry: false
+retry_api_failures_only: true
+dry_run: true
+scanned_variant: false
+sleep_between_calls: 0
+connection:
+  local: false
+  base_url: https://openrouter.ai/api/v1
+extraction_dir: real_runs/thematic-matrix-r4-20261213/carbon-text-zs/raw
+output_dir: real_runs/thematic-matrix-r4-20261213/carbon-text-zs/evaluations
+extra_raw_dirs: []
+versioned_evaluation: true
+run_enabled: false
+stop_on_api_failure: true
+context_length: 131072
+protocol_manifest: paper_experiments/thematic_matrix_r4_20261213/manifest.json
+protocol_config: paper_experiments/thematic_matrix_r4_20261213/carbon-text-zs.yaml
+scientific_note: Thematic R4 completion. R2-r2 generation, R2-r5/v7 scoring. One retained
+  response.
+prompt_family: thematic
+thematic_prompt_version: r2-r2
+disabled_reason: Hosted requests are only staged offline, no submission authorized.

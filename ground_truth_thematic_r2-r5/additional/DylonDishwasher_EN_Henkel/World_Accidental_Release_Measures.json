@@ -1,0 +1,35 @@
+{
+  "World_Accidental_Release_Measures": {
+    "Personal_Precautions": [
+      {
+        "Text": [
+          "Avoid contact with skin and eyes.",
+          "Ensure adequate ventilation.",
+          "If large amounts are released contact the fire service."
+        ]
+      }
+    ],
+    "Environmental_Precautions": [
+      {
+        "Text": [
+          "Do not empty into drains / surface water / ground water."
+        ]
+      }
+    ],
+    "Cleaning_Up": [
+      {
+        "Text": [
+          "Remove mechanically.",
+          "Rinse away residue with plenty of water."
+        ]
+      }
+    ],
+    "References_to_Other_Sections": [
+      {
+        "Text": [
+          "See advice in section 8"
+        ]
+      }
+    ]
+  }
+}

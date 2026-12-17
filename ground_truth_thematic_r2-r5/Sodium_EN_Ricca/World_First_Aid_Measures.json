@@ -1,0 +1,68 @@
+{
+  "World_First_Aid_Measures": {
+    "Following_Eye_Contact": [
+      {
+        "Source_Headings": [
+          "General First Aid Information",
+          "Eye Contact"
+        ],
+        "Text": [
+          "May cause slight irritation."
+        ]
+      }
+    ],
+    "Following_Inhalation": [
+      {
+        "Source_Headings": [
+          "General First Aid Information",
+          "Inhalation"
+        ],
+        "Text": [
+          "Not expected to require first aid. If necessary, remove to fresh air."
+        ]
+      }
+    ],
+    "Following_Skin_Contact": [
+      {
+        "Source_Headings": [
+          "General First Aid Information",
+          "Skin Contact"
+        ],
+        "Text": [
+          "May cause mild irritation, slick feel to touch."
+        ]
+      }
+    ],
+    "Following_Ingestion": [
+      {
+        "Source_Headings": [
+          "General First Aid Information",
+          "Ingestion"
+        ],
+        "Text": [
+          "Dilute with water or milk. Do not induce vomiting. Call a physician if necessary."
+        ]
+      }
+    ],
+    "Symptoms": [
+      {
+        "Source_Headings": [
+          "Most Important Symptoms and Effects, Acute and Delayed"
+        ],
+        "Text": [
+          "Non-flammable, non-toxic, non-corrosive. Does not present any significant health hazards. Wash areas of contact with water. EYE CONTACT: May cause slight irritation. SKIN CONTACT: May cause mild irritation, slick feel to touch."
+        ]
+      }
+    ],
+    "Treatment": [
+      {
+        "Source_Headings": [
+          "Medical Attention or Special Treatment Needed"
+        ],
+        "Text": [
+          "Not expected to require special treatment."
+        ]
+      }
+    ]
+  }
+}

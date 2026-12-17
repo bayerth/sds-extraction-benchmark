@@ -1,0 +1,54 @@
+{
+  "World_First_Aid_Measures": {
+    "General_Information": [
+      {
+        "Source_Headings": [
+          "General advice"
+        ],
+        "Text": [
+          "Move out of dangerous area. Consult a physician. Show this safety data sheet to the doctor in attendance. Do not leave the victim unattended."
+        ]
+      }
+    ],
+    "Following_Inhalation": [
+      {
+        "Source_Headings": [
+          "If inhaled"
+        ],
+        "Text": [
+          "If unconscious, place in recovery position and seek medical advice. If symptoms persist, call a physician."
+        ]
+      }
+    ],
+    "Following_Skin_Contact": [
+      {
+        "Source_Headings": [
+          "In case of skin contact"
+        ],
+        "Text": [
+          "Immediate medical treatment is necessary as untreated wounds from corrosion of the skin heal slowly and with difficulty. If on skin, rinse well with water. If on clothes, remove clothes."
+        ]
+      }
+    ],
+    "Following_Eye_Contact": [
+      {
+        "Source_Headings": [
+          "In case of eye contact"
+        ],
+        "Text": [
+          "Small amounts splashed into eyes can cause irreversible tissue damage and blindness. In the case of contact with eyes, rinse immediately with plenty of water and seek medical advice. Continue rinsing eyes during transport to hospital. Remove contact lenses. Protect unharmed eye. Keep eye wide open while rinsing. If eye irritation persists, consult a specialist."
+        ]
+      }
+    ],
+    "Following_Ingestion": [
+      {
+        "Source_Headings": [
+          "If swallowed"
+        ],
+        "Text": [
+          "Keep respiratory tract clear. Do NOT induce vomiting. Do not give milk or alcoholic beverages. Never give anything by mouth to an unconscious person. If symptoms persist, call a physician. Take victim immediately to hospital."
+        ]
+      }
+    ]
+  }
+}

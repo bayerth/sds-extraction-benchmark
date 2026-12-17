@@ -1,0 +1,2942 @@
+{
+  "references": {
+    "Abamectin_EN_Merck": {
+      "pdf": "data/sds/additional/SDS_Abamectin_EN_Merck.pdf",
+      "pdf_sha256": "48ca4f299dfbc88d5ad6b2b73b0f1d852c21e4fec8a3cf9f32886105ce9712bb",
+      "gt": "ground_truth_v3-r5/additional/Abamectin_EN_Merck/09_PHYSICAL_AND_CHEMICAL_PROPERTIES.json",
+      "gt_sha256": "6e86ff8a296baf077f20c3fb734088948f81fec71de24b243f528f4d77073f7e"
+    },
+    "WD40_MultiUse_EN_WD40": {
+      "pdf": "data/sds/additional/SDS_WD40_MultiUse_EN_WD40.pdf",
+      "pdf_sha256": "7f0c1f8795e46005cef638c1c618d3134a7385c72db3bfba100afdfe15da8965",
+      "gt": "ground_truth_v3-r5/additional/WD40_MultiUse_EN_WD40/09_PHYSICAL_AND_CHEMICAL_PROPERTIES.json",
+      "gt_sha256": "895d9f630a90d8533c377ce8680c26da5f30f688291b0f0f560c0ff394db44e9"
+    }
+  },
+  "responses": [
+    {
+      "doc_id": "SDS_Abamectin_EN_Merck",
+      "model": "google/gemma-4-31b@q4_k_m",
+      "mode": "multimodal",
+      "strategy": "few-shot",
+      "parse_status": "fenced",
+      "prompt_sha1": "e34979a94a27",
+      "archive_path": "tmp/final-check-20261208/none/gemma-4-31b/09/Abamectin_EN_Merck/raw/google--gemma-4-31b--q4--k--m/few-shot/multi_modal_09_PHYSICAL_AND_CHEMICAL_PROPERTIES_google--gemma-4-31b--q4--k--m_few-shot_SDS_Abamectin_EN_Merck_all-sections-487a6a62_examples-ad57321f_system-v1.json",
+      "archive_sha256": "5d8135df8eec503515b113dcdda750fd018500c04d084212c98a7eb5fd1a7e08",
+      "section": {
+        "Source_Groups": [
+          {
+            "Fields": {
+              "Physical_State": [
+                {
+                  "Value": "liquid"
+                }
+              ],
+              "Color": [
+                {
+                  "Value": "clear"
+                },
+                {
+                  "Value": "dark blue"
+                }
+              ],
+              "Odor": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Odor_Threshold": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "pH": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Melting_or_Freezing_Point": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Boiling_Point_or_Range": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Flash_Point": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Evaporation_Rate": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Flammability": [
+                {
+                  "Value": "Not applicable",
+                  "Notes": "Flammability (solid, gas)"
+                },
+                {
+                  "Value": "No data available",
+                  "Notes": "Flammability (liquids)"
+                }
+              ],
+              "Upper_Explosion_Limit": [
+                {
+                  "Value": "No data available",
+                  "Notes": "Upper explosion limit / Upper flammability limit"
+                }
+              ],
+              "Lower_Explosion_Limit": [
+                {
+                  "Value": "No data available",
+                  "Notes": "Lower explosion limit / Lower flammability limit"
+                }
+              ],
+              "Vapor_Pressure": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Relative_Vapor_Density": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Relative_Density": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Density": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Water_Solubility": [
+                {
+                  "Value": "No data available",
+                  "Notes": "Water solubility"
+                }
+              ],
+              "Partition_Coefficient_n_Octanol_Water": [
+                {
+                  "Value": "Not applicable"
+                }
+              ],
+              "Auto_Ignition_Temperature": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Decomposition_Temperature": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Kinematic_Viscosity": [
+                {
+                  "Value": "No data available",
+                  "Notes": "Viscosity, kinematic"
+                }
+              ],
+              "Explosive_Properties": [
+                {
+                  "Value": "Not explosive"
+                }
+              ],
+              "Oxidizing_Properties": [
+                {
+                  "Value": "The substance or mixture is not classified as oxidizing."
+                }
+              ],
+              "Molar_Mass": [
+                {
+                  "Value": "No data available",
+                  "Notes": "Molecular weight"
+                }
+              ],
+              "Particle_Characteristics": [
+                {
+                  "Value": "Not applicable",
+                  "Notes": "Particle size"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "SDS_Abamectin_EN_Merck",
+      "model": "google/gemma-4-31b@q4_k_m",
+      "mode": "pymupdf",
+      "strategy": "few-shot",
+      "parse_status": "fenced",
+      "prompt_sha1": "e34979a94a27",
+      "archive_path": "tmp/final-check-20261208/none/gemma-4-31b/09/Abamectin_EN_Merck/raw/google--gemma-4-31b--q4--k--m/few-shot/pymupdf_09_PHYSICAL_AND_CHEMICAL_PROPERTIES_google--gemma-4-31b--q4--k--m_few-shot_SDS_Abamectin_EN_Merck_all-sections-487a6a62_examples-ad57321f_system-v1.json",
+      "archive_sha256": "d9122818c499549a241a2edd5b7c082cbc7bc262206a6de805965198c3755fee",
+      "section": {
+        "Source_Groups": [
+          {
+            "Fields": {
+              "Physical_State": [
+                {
+                  "Value": "liquid"
+                }
+              ],
+              "Color": [
+                {
+                  "Value": "clear"
+                },
+                {
+                  "Value": "dark blue"
+                }
+              ],
+              "Odor": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Odor_Threshold": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "pH": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Melting_or_Freezing_Point": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Boiling_Point_or_Range": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Flash_Point": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Evaporation_Rate": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Flammability": [
+                {
+                  "Value": "Not applicable",
+                  "Notes": "Flammability (solid, gas)"
+                },
+                {
+                  "Value": "No data available",
+                  "Notes": "Flammability (liquids)"
+                }
+              ],
+              "Upper_Explosion_Limit": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Lower_Explosion_Limit": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Vapor_Pressure": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Relative_Vapor_Density": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Relative_Density": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Density": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Water_Solubility": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Partition_Coefficient_n_Octanol_Water": [
+                {
+                  "Value": "Not applicable"
+                }
+              ],
+              "Auto_Ignition_Temperature": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Decomposition_Temperature": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Kinematic_Viscosity": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Explosive_Properties": [
+                {
+                  "Value": "Not explosive"
+                }
+              ],
+              "Oxidizing_Properties": [
+                {
+                  "Value": "The substance or mixture is not classified as oxidizing."
+                }
+              ],
+              "Molar_Mass": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Particle_Characteristics": [
+                {
+                  "Value": "Not applicable"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "SDS_Abamectin_EN_Merck",
+      "model": "google/gemma-4-31b@q4_k_m",
+      "mode": "multimodal",
+      "strategy": "zero-shot",
+      "parse_status": "fenced",
+      "prompt_sha1": "d7e50e934b77",
+      "archive_path": "tmp/final-check-20261208/none/gemma-4-31b/09/Abamectin_EN_Merck/raw/google--gemma-4-31b--q4--k--m/zero-shot/multi_modal_09_PHYSICAL_AND_CHEMICAL_PROPERTIES_google--gemma-4-31b--q4--k--m_zero-shot_SDS_Abamectin_EN_Merck_all-sections-487a6a62_system-v1.json",
+      "archive_sha256": "bc92bbf59ea19d6a24b26316c1cdfe0675b0acae562107a575c9e2fb011c0cb7",
+      "section": {
+        "Source_Groups": [
+          {
+            "Fields": {
+              "Physical_State": [
+                {
+                  "Value": "liquid"
+                }
+              ],
+              "Color": [
+                {
+                  "Value": "clear"
+                },
+                {
+                  "Value": "dark blue"
+                }
+              ],
+              "Odor": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Odor_Threshold": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "pH": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Melting_or_Freezing_Point": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Boiling_Point_or_Range": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Flash_Point": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Evaporation_Rate": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Flammability": [
+                {
+                  "Value": "Not applicable",
+                  "Notes": "(solid, gas)"
+                },
+                {
+                  "Value": "No data available",
+                  "Notes": "(liquids)"
+                }
+              ],
+              "Upper_Explosion_Limit": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Lower_Explosion_Limit": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Vapor_Pressure": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Relative_Vapor_Density": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Relative_Density": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Density": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Water_Solubility": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Partition_Coefficient_n_Octanol_Water": [
+                {
+                  "Value": "Not applicable"
+                }
+              ],
+              "Auto_Ignition_Temperature": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Decomposition_Temperature": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Kinematic_Viscosity": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Explosive_Properties": [
+                {
+                  "Value": "Not explosive"
+                }
+              ],
+              "Oxidizing_Properties": [
+                {
+                  "Value": "The substance or mixture is not classified as oxidizing."
+                }
+              ],
+              "Molar_Mass": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Particle_Characteristics": [
+                {
+                  "Value": "Not applicable"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "SDS_Abamectin_EN_Merck",
+      "model": "google/gemma-4-31b@q4_k_m",
+      "mode": "pymupdf",
+      "strategy": "zero-shot",
+      "parse_status": "fenced",
+      "prompt_sha1": "d7e50e934b77",
+      "archive_path": "tmp/final-check-20261208/none/gemma-4-31b/09/Abamectin_EN_Merck/raw/google--gemma-4-31b--q4--k--m/zero-shot/pymupdf_09_PHYSICAL_AND_CHEMICAL_PROPERTIES_google--gemma-4-31b--q4--k--m_zero-shot_SDS_Abamectin_EN_Merck_all-sections-487a6a62_system-v1.json",
+      "archive_sha256": "dac19a4e1d982a3dc9425a7d731afd09cc1acdffd31feb0efb850410f00bb9e0",
+      "section": {
+        "Source_Groups": [
+          {
+            "Fields": {
+              "Physical_State": [
+                {
+                  "Value": "liquid",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Color": [
+                {
+                  "Value": "clear",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                },
+                {
+                  "Value": "dark blue",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Odor": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Odor_Threshold": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "pH": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Melting_or_Freezing_Point": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Boiling_Point_or_Range": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Flash_Point": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Evaporation_Rate": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Flammability": [
+                {
+                  "Value": "Not applicable",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "solid, gas"
+                },
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "liquids"
+                }
+              ],
+              "Upper_Explosion_Limit": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Lower_Explosion_Limit": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Vapor_Pressure": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Relative_Vapor_Density": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Relative_Density": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Density": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ]
+            }
+          },
+          {
+            "Label": "Solubility(ies)",
+            "Fields": {
+              "Water_Solubility": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ]
+            }
+          },
+          {
+            "Fields": {
+              "Partition_Coefficient_n_Octanol_Water": [
+                {
+                  "Value": "Not applicable",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Auto_Ignition_Temperature": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Decomposition_Temperature": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ]
+            }
+          },
+          {
+            "Label": "Viscosity",
+            "Fields": {
+              "Kinematic_Viscosity": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ]
+            }
+          },
+          {
+            "Fields": {
+              "Explosive_Properties": [
+                {
+                  "Value": "Not explosive",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Oxidizing_Properties": [
+                {
+                  "Value": "The substance or mixture is not classified as oxidizing.",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Molar_Mass": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Particle_Characteristics": [
+                {
+                  "Value": "Not applicable",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "SDS_Abamectin_EN_Merck",
+      "model": "google/gemma-4-31b@q4_k_m",
+      "mode": "multimodal",
+      "strategy": "zero-shot-cot",
+      "parse_status": "fenced",
+      "prompt_sha1": "d824245c34b3",
+      "archive_path": "tmp/final-check-20261208/none/gemma-4-31b/09/Abamectin_EN_Merck/raw/google--gemma-4-31b--q4--k--m/zero-shot-cot/multi_modal_09_PHYSICAL_AND_CHEMICAL_PROPERTIES_google--gemma-4-31b--q4--k--m_zero-shot-cot_SDS_Abamectin_EN_Merck_all-sections-487a6a62_system-v1.json",
+      "archive_sha256": "e4b0ad1b8b774eb6c0b2d838ae7d872cbbdba71b3e9dc31a98057ff9eb1d97ed",
+      "section": {
+        "Source_Groups": [
+          {
+            "Fields": {
+              "Physical_State": [
+                {
+                  "Value": "liquid"
+                }
+              ],
+              "Color": [
+                {
+                  "Value": "clear"
+                },
+                {
+                  "Value": "dark blue"
+                }
+              ],
+              "Odor": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Odor_Threshold": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "pH": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Melting_or_Freezing_Point": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Boiling_Point_or_Range": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Flash_Point": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Evaporation_Rate": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Flammability": [
+                {
+                  "Value": "Not applicable",
+                  "Notes": "(solid, gas)"
+                },
+                {
+                  "Value": "No data available",
+                  "Notes": "(liquids)"
+                }
+              ],
+              "Upper_Explosion_Limit": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Lower_Explosion_Limit": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Vapor_Pressure": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Relative_Vapor_Density": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Relative_Density": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Density": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Water_Solubility": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Partition_Coefficient_n_Octanol_Water": [
+                {
+                  "Value": "Not applicable"
+                }
+              ],
+              "Auto_Ignition_Temperature": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Decomposition_Temperature": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Kinematic_Viscosity": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Explosive_Properties": [
+                {
+                  "Value": "Not explosive"
+                }
+              ],
+              "Oxidizing_Properties": [
+                {
+                  "Value": "The substance or mixture is not classified as oxidizing."
+                }
+              ],
+              "Molar_Mass": [
+                {
+                  "Value": "No data available"
+                }
+              ],
+              "Particle_Characteristics": [
+                {
+                  "Value": "Not applicable"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "SDS_Abamectin_EN_Merck",
+      "model": "google/gemma-4-31b@q4_k_m",
+      "mode": "pymupdf",
+      "strategy": "zero-shot-cot",
+      "parse_status": "fenced",
+      "prompt_sha1": "d824245c34b3",
+      "archive_path": "tmp/final-check-20261208/none/gemma-4-31b/09/Abamectin_EN_Merck/raw/google--gemma-4-31b--q4--k--m/zero-shot-cot/pymupdf_09_PHYSICAL_AND_CHEMICAL_PROPERTIES_google--gemma-4-31b--q4--k--m_zero-shot-cot_SDS_Abamectin_EN_Merck_all-sections-487a6a62_system-v1.json",
+      "archive_sha256": "61db20601c1e05a942b68913634f4bfc12589907a606ee7b6d4a1126e2b4c834",
+      "section": {
+        "Source_Groups": [
+          {
+            "Fields": {
+              "Physical_State": [
+                {
+                  "Value": "liquid",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Color": [
+                {
+                  "Value": "clear",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                },
+                {
+                  "Value": "dark blue",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Odor": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Odor_Threshold": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "pH": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Melting_or_Freezing_Point": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Boiling_Point_or_Range": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Flash_Point": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Evaporation_Rate": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Flammability": [
+                {
+                  "Value": "Not applicable",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "solid, gas"
+                },
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "liquids"
+                }
+              ],
+              "Upper_Explosion_Limit": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Lower_Explosion_Limit": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Vapor_Pressure": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Relative_Vapor_Density": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Relative_Density": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Density": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Water_Solubility": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Partition_Coefficient_n_Octanol_Water": [
+                {
+                  "Value": "Not applicable",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Auto_Ignition_Temperature": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Decomposition_Temperature": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Kinematic_Viscosity": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Explosive_Properties": [
+                {
+                  "Value": "Not explosive",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Oxidizing_Properties": [
+                {
+                  "Value": "The substance or mixture is not classified as oxidizing.",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Molar_Mass": [
+                {
+                  "Value": "No data available",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Particle_Characteristics": [
+                {
+                  "Value": "Not applicable",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "doc_id": "SDS_WD40_MultiUse_EN_WD40",
+      "model": "google/gemma-4-31b@q4_k_m",
+      "mode": "pymupdf",
+      "strategy": "zero-shot",
+      "parse_status": "fenced",
+      "prompt_sha1": "64fb19c4a1eb",
+      "archive_path": "tmp/final-check-20261208/none/gemma-4-31b/09/WD40_MultiUse_EN_WD40/raw/google--gemma-4-31b--q4--k--m/zero-shot/pymupdf_09_PHYSICAL_AND_CHEMICAL_PROPERTIES_google--gemma-4-31b--q4--k--m_zero-shot_SDS_WD40_MultiUse_EN_WD40_all-sections-487a6a62_system-v1.json",
+      "archive_sha256": "5f1b6a9477fa5383890a9fd6c8dfccb83ebb98071fb289c3e12e025335bbbcf7",
+      "section": {
+        "9.1": {
+          "Physical_State": [
+            {
+              "Value": "Aerosol. Active substance: liquid."
+            }
+          ],
+          "Color": [
+            {
+              "Value": "Light brown"
+            }
+          ],
+          "Odor": [
+            {
+              "Value": "Characteristic"
+            }
+          ],
+          "Melting_or_Freezing_Point": [
+            {
+              "Value": "<-66 °C",
+              "Notes": "ASTM D 97, Active substance"
+            }
+          ],
+          "Boiling_Point_or_Range": [
+            {
+              "Value": "176 °C",
+              "Notes": "Active substance"
+            }
+          ],
+          "Flammability": [
+            {
+              "Value": "Does not apply to aerosols."
+            }
+          ],
+          "Lower_Explosion_Limit": [
+            {
+              "Value": "0,6 Vol-%",
+              "Notes": "(Particulars of main substances contained)"
+            }
+          ],
+          "Upper_Explosion_Limit": [
+            {
+              "Value": "8,0 Vol-%",
+              "Notes": "(Particulars of main substances contained)"
+            }
+          ],
+          "Flash_Point": [
+            {
+              "Value": "47 °C",
+              "Notes": "Liquid concentrate"
+            }
+          ],
+          "Auto_Ignition_Temperature": [
+            {
+              "Value": "Does not apply to aerosols."
+            }
+          ],
+          "Decomposition_Temperature": [
+            {
+              "Value": "There is no information available on this parameter."
+            }
+          ],
+          "pH": [
+            {
+              "Value": "Mixture is non-soluble (in water)."
+            }
+          ],
+          "Kinematic_Viscosity": [
+            {
+              "Value": "<=20,5 mm2/s",
+              "Conditions": "40°C"
+            }
+          ],
+          "Water_Solubility": [
+            {
+              "Value": "Insoluble"
+            }
+          ],
+          "Partition_Coefficient_n_Octanol_Water": [
+            {
+              "Value": "Does not apply to mixtures."
+            }
+          ],
+          "Vapor_Pressure": [
+            {
+              "Value": "9,4 bar",
+              "Conditions": "50°C"
+            },
+            {
+              "Value": "7,2 bar",
+              "Conditions": "20°C"
+            }
+          ],
+          "Density": [
+            {
+              "Value": "0,817 g/ml",
+              "Notes": "Active substance"
+            }
+          ],
+          "Relative_Vapor_Density": [
+            {
+              "Value": "Does not apply to aerosols."
+            }
+          ],
+          "Particle_Characteristics": [
+            {
+              "Value": "Does not apply to aerosols."
+            }
+          ]
+        },
+        "9.2": {
+          "Source_Groups": [
+            {
+              "Label": "Explosives:",
+              "Text": "There is no information available on this parameter."
+            },
+            {
+              "Label": "Aerosols:",
+              "Text": [
+                "Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 g/m3 (deflagration density)",
+                "Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 s/m3 (time equivalent)",
+                "Ignition distance test (UN RTDG, Manual of Tests and Criteria, Part III, 31.4): >= 75 cm"
+              ]
+            },
+            {
+              "Label": "Oxidising liquids:",
+              "Text": "No"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "SDS_WD40_MultiUse_EN_WD40",
+      "model": "google/gemma-4-31b@q4_k_m",
+      "mode": "pymupdf",
+      "strategy": "zero-shot-cot",
+      "parse_status": "fenced",
+      "prompt_sha1": "37e5c17b1c5a",
+      "archive_path": "tmp/final-check-20261208/none/gemma-4-31b/09/WD40_MultiUse_EN_WD40/raw/google--gemma-4-31b--q4--k--m/zero-shot-cot/pymupdf_09_PHYSICAL_AND_CHEMICAL_PROPERTIES_google--gemma-4-31b--q4--k--m_zero-shot-cot_SDS_WD40_MultiUse_EN_WD40_all-sections-487a6a62_system-v1.json",
+      "archive_sha256": "e3bda50e8f53965425d46f05662fa1da445a4797a2b7d0e4cbc574243edf3fa9",
+      "section": {
+        "9.1": {
+          "Physical_State": [
+            {
+              "Value": "Aerosol. Active substance: liquid."
+            }
+          ],
+          "Color": [
+            {
+              "Value": "Light brown"
+            }
+          ],
+          "Odor": [
+            {
+              "Value": "Characteristic"
+            }
+          ],
+          "Melting_or_Freezing_Point": [
+            {
+              "Value": "<-66 °C",
+              "Notes": "ASTM D 97, Active substance"
+            }
+          ],
+          "Boiling_Point_or_Range": [
+            {
+              "Value": "176 °C",
+              "Notes": "Active substance"
+            }
+          ],
+          "Flammability": [
+            {
+              "Value": "Does not apply to aerosols."
+            }
+          ],
+          "Lower_Explosion_Limit": [
+            {
+              "Value": "0,6 Vol-%",
+              "Notes": "(Particulars of main substances contained)"
+            }
+          ],
+          "Upper_Explosion_Limit": [
+            {
+              "Value": "8,0 Vol-%",
+              "Notes": "(Particulars of main substances contained)"
+            }
+          ],
+          "Flash_Point": [
+            {
+              "Value": "47 °C",
+              "Notes": "Liquid concentrate"
+            }
+          ],
+          "Auto_Ignition_Temperature": [
+            {
+              "Value": "Does not apply to aerosols."
+            }
+          ],
+          "Decomposition_Temperature": [
+            {
+              "Value": "There is no information available on this parameter."
+            }
+          ],
+          "pH": [
+            {
+              "Value": "Mixture is non-soluble (in water)."
+            }
+          ],
+          "Kinematic_Viscosity": [
+            {
+              "Value": "<=20,5 mm2/s",
+              "Conditions": "40°C"
+            }
+          ],
+          "Water_Solubility": [
+            {
+              "Value": "Insoluble"
+            }
+          ],
+          "Partition_Coefficient_n_Octanol_Water": [
+            {
+              "Value": "Does not apply to mixtures."
+            }
+          ],
+          "Vapor_Pressure": [
+            {
+              "Value": "9,4 bar",
+              "Conditions": "50°C"
+            },
+            {
+              "Value": "7,2 bar",
+              "Conditions": "20°C"
+            }
+          ],
+          "Density": [
+            {
+              "Value": "0,817 g/ml",
+              "Notes": "Active substance"
+            }
+          ],
+          "Relative_Vapor_Density": [
+            {
+              "Value": "Does not apply to aerosols."
+            }
+          ],
+          "Particle_Characteristics": [
+            {
+              "Value": "Does not apply to aerosols."
+            }
+          ]
+        },
+        "9.2": {
+          "Source_Groups": [
+            {
+              "Label": "Explosives:",
+              "Text": "There is no information available on this parameter."
+            },
+            {
+              "Label": "Aerosols:",
+              "Text": [
+                "Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 g/m3 (deflagration density)",
+                "Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 s/m3 (time equivalent)",
+                "Ignition distance test (UN RTDG, Manual of Tests and Criteria, Part III, 31.4): >= 75 cm"
+              ]
+            },
+            {
+              "Label": "Oxidising liquids:",
+              "Text": "No"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "SDS_WD40_MultiUse_EN_WD40",
+      "model": "google/gemma-4-e4b@q4_k_m",
+      "mode": "multimodal",
+      "strategy": "few-shot",
+      "parse_status": "fenced",
+      "prompt_sha1": "45192ed6eb84",
+      "archive_path": "tmp/final-check-20261208/none/gemma-4-e4b/09/WD40_MultiUse_EN_WD40/raw/google--gemma-4-e4b--q4--k--m/few-shot/multi_modal_09_PHYSICAL_AND_CHEMICAL_PROPERTIES_google--gemma-4-e4b--q4--k--m_few-shot_SDS_WD40_MultiUse_EN_WD40_all-sections-487a6a62_examples-ad57321f_system-v1.json",
+      "archive_sha256": "36a410dff72cf70381b5fa0983b8aad94a5d4b00c8552ecb51b5eb36e3c38a96",
+      "section": {
+        "9.1": {
+          "Physical_State": [
+            {
+              "Value": "Aerosol. Active substance: liquid."
+            }
+          ],
+          "Color": [
+            {
+              "Value": "Light brown"
+            }
+          ],
+          "Odor": [
+            {
+              "Value": "Characteristic"
+            }
+          ],
+          "Melting_or_Freezing_Point": [
+            {
+              "Value": "< -66 °C",
+              "Notes": "(ASTM D 97, Active substance)"
+            }
+          ],
+          "Boiling_Point_or_Range": [
+            {
+              "Value": "176 °C",
+              "Notes": "(Active substance)"
+            }
+          ],
+          "Flammability": [
+            {
+              "Value": "Does not apply to aerosols."
+            }
+          ],
+          "Lower_Explosion_Limit": [
+            {
+              "Value": "0.6 Vol-%",
+              "Notes": "(Particulars of main substances contained)"
+            }
+          ],
+          "Upper_Explosion_Limit": [
+            {
+              "Value": "8.0 Vol-%",
+              "Notes": "(Particulars of main substances contained)"
+            }
+          ],
+          "Flash_Point": [
+            {
+              "Value": "47 °C",
+              "Notes": "(Liquid concentrate)"
+            }
+          ],
+          "Auto_Ignition_Temperature": [],
+          "Decomposition_Temperature": [
+            {
+              "Value": "There is no information available on this parameter."
+            }
+          ],
+          "pH": [
+            {
+              "Value": "Mixture is non-soluble (in water)."
+            }
+          ],
+          "Kinematic_Viscosity": [
+            {
+              "Value": "<=20.5 mm2/s",
+              "Notes": "(40°C)"
+            }
+          ],
+          "Water_Solubility": [
+            {
+              "Value": "Insoluble"
+            }
+          ],
+          "Partition_Coefficient_n_Octanol_Water": [
+            {
+              "Value": "Does not apply to mixtures."
+            }
+          ],
+          "Vapor_Pressure": [
+            {
+              "Value": "9.4 bar",
+              "Notes": "(50°C)"
+            },
+            {
+              "Value": "7.2 bar",
+              "Notes": "(20°C)"
+            }
+          ],
+          "Density": [
+            {
+              "Value": "0.817 g/ml",
+              "Notes": "(Active substance)"
+            }
+          ],
+          "Relative_Density": [],
+          "Relative_Vapor_Density": [],
+          "Particle_Characteristics": [
+            {
+              "Value": "Does not apply to aerosols."
+            }
+          ],
+          "Dynamic_Viscosity": [],
+          "Oxidizing_Properties": [],
+          "Form": [
+            {
+              "Value": "Aerosol"
+            }
+          ],
+          "Odor_Threshold": [],
+          "Flow_Time": [],
+          "Other_Solubility": [],
+          "Bulk_Density": [],
+          "Evaporation_Rate": [],
+          "Molar_Mass": [],
+          "Explosive_Properties": [
+            {
+              "Value": "Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 g/m3 (deflagration density)"
+            },
+            {
+              "Value": "Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 s/m3 (time equivalent)"
+            }
+          ],
+          "Additional_Properties": []
+        },
+        "9.2": {
+          "Source_Groups": [
+            {
+              "Label": "Other information:",
+              "Text": "There is no information available on this parameter."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "SDS_WD40_MultiUse_EN_WD40",
+      "model": "google/gemma-4-e4b@q4_k_m",
+      "mode": "pymupdf",
+      "strategy": "few-shot",
+      "parse_status": "fenced",
+      "prompt_sha1": "45192ed6eb84",
+      "archive_path": "tmp/final-check-20261208/none/gemma-4-e4b/09/WD40_MultiUse_EN_WD40/raw/google--gemma-4-e4b--q4--k--m/few-shot/pymupdf_09_PHYSICAL_AND_CHEMICAL_PROPERTIES_google--gemma-4-e4b--q4--k--m_few-shot_SDS_WD40_MultiUse_EN_WD40_all-sections-487a6a62_examples-ad57321f_system-v1.json",
+      "archive_sha256": "09e9d1fe18a426b44b72877b19c2617fbbb1101c089d3a369c8842aef78c2690",
+      "section": {
+        "9.1": {
+          "Physical_State": [
+            {
+              "Value": "Aerosol.",
+              "Notes": "Active substance: liquid."
+            }
+          ],
+          "Color": [
+            {
+              "Value": "Light brown"
+            }
+          ],
+          "Odor": [
+            {
+              "Value": "Characteristic"
+            }
+          ],
+          "Melting_or_Freezing_Point": [
+            {
+              "Value": "<-66 °C",
+              "Notes": "(ASTM D 97, Active substance )"
+            }
+          ],
+          "Boiling_Point_or_Range": [
+            {
+              "Value": "176 °C",
+              "Notes": "(Active substance )"
+            }
+          ],
+          "Flammability": [
+            {
+              "Value": "Does not apply to aerosols."
+            }
+          ],
+          "Lower_Explosion_Limit": [
+            {
+              "Value": "0,6 Vol-%",
+              "Notes": "((Particulars of main substances contained) )"
+            }
+          ],
+          "Upper_Explosion_Limit": [
+            {
+              "Value": "8,0 Vol-%",
+              "Notes": "((Particulars of main substances contained) )"
+            }
+          ],
+          "Flash_Point": [
+            {
+              "Value": "47 °C",
+              "Notes": "(Liquid concentrate )"
+            }
+          ],
+          "Auto_Ignition_Temperature": [],
+          "Decomposition_Temperature": [
+            {
+              "Notes": "There is no information available on this parameter."
+            }
+          ],
+          "pH": [
+            {
+              "Value": "Mixture is non-soluble (in water)."
+            }
+          ],
+          "Kinematic_Viscosity": [
+            {
+              "Value": "<=20,5 mm2/s",
+              "Conditions": "40°C"
+            }
+          ],
+          "Water_Solubility": [
+            {
+              "Value": "Insoluble"
+            }
+          ],
+          "Partition_Coefficient_n_Octanol_Water": [],
+          "Vapor_Pressure": [
+            {
+              "Value": "9,4 bar",
+              "Conditions": "50°C"
+            },
+            {
+              "Value": "7,2 bar",
+              "Conditions": "20°C"
+            }
+          ],
+          "Density": [
+            {
+              "Value": "0,817 g/ml",
+              "Notes": "(Active substance )"
+            }
+          ],
+          "Relative_Vapor_Density": [],
+          "Particle_Characteristics": [
+            {
+              "Notes": "Does not apply to aerosols."
+            }
+          ]
+        },
+        "9.2": {
+          "Source_Groups": [
+            {
+              "Label": "Explosives:",
+              "Text": "There is no information available on this parameter."
+            },
+            {
+              "Label": "Aerosols:",
+              "Text": "Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 g/m3 (deflagration density)\nEnclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 s/m3 (time equivalent)\nIgnition distance test (UN RTDG, Manual of Tests and Criteria, Part III, 31.4): >= 75 cm"
+            },
+            {
+              "Label": "Oxidising liquids:",
+              "Text": "No"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "doc_id": "SDS_WD40_MultiUse_EN_WD40",
+      "model": "google/gemma-4-e4b@q4_k_m",
+      "mode": "multimodal",
+      "strategy": "zero-shot",
+      "parse_status": "fenced",
+      "prompt_sha1": "64fb19c4a1eb",
+      "archive_path": "tmp/final-check-20261208/none/gemma-4-e4b/09/WD40_MultiUse_EN_WD40/raw/google--gemma-4-e4b--q4--k--m/zero-shot/multi_modal_09_PHYSICAL_AND_CHEMICAL_PROPERTIES_google--gemma-4-e4b--q4--k--m_zero-shot_SDS_WD40_MultiUse_EN_WD40_all-sections-487a6a62_system-v1.json",
+      "archive_sha256": "76c159235f0bbada7116fdcff0cfed87fec7df39a9e6731818d6f0b8a8b43809",
+      "section": {
+        "Physical_State": [
+          {
+            "Value": "Aerosol. Active substance: liquid.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Color": [
+          {
+            "Value": "Light brown",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Odor": [
+          {
+            "Value": "Characteristic",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Melting_or_Freezing_Point": [
+          {
+            "Value": "< -66 °C (ASTM D 97, Active substance )",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Boiling_Point_or_Range": [
+          {
+            "Value": "176 °C (Active substance )",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Flammability": [
+          {
+            "Value": "Does not apply to aerosols.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Lower_Explosion_Limit": [
+          {
+            "Value": "0.6 Vol-% (Particulars of main substances contained )",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Upper_Explosion_Limit": [
+          {
+            "Value": "8.0 Vol-% (Particulars of main substances contained )",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Flash_Point": [
+          {
+            "Value": "47 °C (Liquid concentrate )",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Auto_Ignition_Temperature": [],
+        "Decomposition_Temperature": [
+          {
+            "Value": "There is no information available on this parameter.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "pH": [
+          {
+            "Value": "Mixture is non-soluble (in water).",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Kinematic_Viscosity": [
+          {
+            "Value": "<=20.5 mm2/s (40°C)",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Water_Solubility": [
+          {
+            "Value": "Insoluble",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Partition_Coefficient_n_Octanol_Water": [
+          {
+            "Value": "Does not apply to mixtures.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Vapor_Pressure": [
+          {
+            "Value": "9.4 bar (50°C)",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          },
+          {
+            "Value": "7.2 bar (20°C)",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Density": [
+          {
+            "Value": "0.817 g/ml (Active substance )",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Relative_Density": [],
+        "Relative_Vapor_Density": [
+          {
+            "Value": "Does not apply to aerosols.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Particle_Characteristics": [
+          {
+            "Value": "Does not apply to aerosols.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Dynamic_Viscosity": [],
+        "Oxidizing_Properties": [],
+        "Form": [
+          {
+            "Value": "Aerosol",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Odor_Threshold": [],
+        "Flow_Time": [],
+        "Other_Solubility": [],
+        "Bulk_Density": [],
+        "Evaporation_Rate": [],
+        "Molar_Mass": [],
+        "Explosive_Properties": [],
+        "Additional_Properties": []
+      }
+    },
+    {
+      "doc_id": "SDS_WD40_MultiUse_EN_WD40",
+      "model": "google/gemma-4-e4b@q4_k_m",
+      "mode": "pymupdf",
+      "strategy": "zero-shot",
+      "parse_status": "repaired",
+      "prompt_sha1": "64fb19c4a1eb",
+      "archive_path": "tmp/final-check-20261208/none/gemma-4-e4b/09/WD40_MultiUse_EN_WD40/raw/google--gemma-4-e4b--q4--k--m/zero-shot/pymupdf_09_PHYSICAL_AND_CHEMICAL_PROPERTIES_google--gemma-4-e4b--q4--k--m_zero-shot_SDS_WD40_MultiUse_EN_WD40_all-sections-487a6a62_system-v1.json",
+      "archive_sha256": "34f359153157b5e93a7c8ab4a8f0298a0e6a6334a44b02387dc9f12909a7ebb6",
+      "section": {
+        "Physical_State": [
+          {
+            "Value": "Aerosol",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          },
+          {
+            "Value": "liquid",
+            "Conditions": null,
+            "Method": null,
+            "Notes": "Active substance:"
+          }
+        ],
+        "Color": [
+          {
+            "Value": "Light brown",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Odor": [
+          {
+            "Value": "Characteristic",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Melting_or_Freezing_Point": [
+          {
+            "Value": "<-66 °C",
+            "Conditions": null,
+            "Method": "ASTM D 97",
+            "Notes": "(Active substance )"
+          }
+        ],
+        "Boiling_Point_or_Range": [
+          {
+            "Value": "176 °C",
+            "Conditions": null,
+            "Method": null,
+            "Notes": "(Active substance )"
+          }
+        ],
+        "Flammability": [
+          {
+            "Value": "Does not apply to aerosols.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Lower_Explosion_Limit": [
+          {
+            "Value": "0,6 Vol-%",
+            "Conditions": null,
+            "Method": null,
+            "Notes": "((Particulars of main substances contained) )"
+          }
+        ],
+        "Upper_Explosion_Limit": [
+          {
+            "Value": "8,0 Vol-%",
+            "Conditions": null,
+            "Method": null,
+            "Notes": "((Particulars of main substances contained) )"
+          }
+        ],
+        "Flash_Point": [
+          {
+            "Value": "47 °C",
+            "Conditions": null,
+            "Method": null,
+            "Notes": "(Liquid concentrate )"
+          }
+        ],
+        "Auto_Ignition_Temperature": [
+          {
+            "Value": "Does not apply to aerosols.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Decomposition_Temperature": {
+          "Other_Information": [
+            "There is no information available on this parameter."
+          ]
+        },
+        "pH": [
+          {
+            "Value": "Mixture is non-soluble (in water).",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Kinematic_Viscosity": [
+          {
+            "Value": "<=20,5 mm2/s",
+            "Conditions": "40°C",
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Water_Solubility": [
+          {
+            "Value": "Insoluble",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Partition_Coefficient_n_Octanol_Water": {
+          "Other_Information": [
+            "Does not apply to mixtures."
+          ]
+        },
+        "Vapor_Pressure": [
+          {
+            "Value": "9,4 bar",
+            "Conditions": "50°C",
+            "Method": null,
+            "Notes": null
+          },
+          {
+            "Value": "7,2 bar",
+            "Conditions": "20°C",
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Density": [
+          {
+            "Value": "0,817 g/ml",
+            "Conditions": null,
+            "Method": null,
+            "Notes": "(Active substance )"
+          }
+        ],
+        "Relative_Density": {
+          "Other_Information": [
+            "Does not apply to aerosols."
+          ]
+        },
+        "Relative_Vapor_Density": {
+          "Other_Information": [
+            "Does not apply to aerosols."
+          ]
+        },
+        "Particle_Characteristics": {
+          "Other_Information": [
+            "Does not apply to aerosols."
+          ]
+        },
+        "Dynamic_Viscosity": null,
+        "Oxidizing_Properties": null,
+        "Form": [
+          {
+            "Value": "Aerosol",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Odor_Threshold": null,
+        "Flow_Time": null,
+        "Other_Solubility": null,
+        "Bulk_Density": null,
+        "Evaporation_Rate": null,
+        "Molar_Mass": null,
+        "Explosive_Properties": {
+          "Source_Groups": [
+            {
+              "Label": "Aerosols:",
+              "Text": [
+                "Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 g/m3 (deflagration density)",
+                "Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 s/m3 (time equivalent)",
+                "Ignition distance test (UN RTDG, Manual of Tests and Criteria, Part III, 31.4): >= 75 cm"
+              ],
+              "Fields": {}
+            }
+          ]
+        },
+        "Additional_Properties": {
+          "Source_Groups": [
+            {
+              "Label": "Oxidising liquids:",
+              "Text": [
+                "No"
+              ],
+              "Fields": {}
+            }
+          ]
+        },
+        "Source_Groups": [
+          {
+            "Label": "9.1 Information on basic physical and chemical properties",
+            "Text": null,
+            "Fields": {
+              "Physical_State": [
+                {
+                  "Value": "Aerosol.",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                },
+                {
+                  "Value": "liquid.",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "Active substance:"
+                }
+              ],
+              "Color": [
+                {
+                  "Value": "Light brown",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Odor": [
+                {
+                  "Value": "Characteristic",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Melting_or_Freezing_Point": [
+                {
+                  "Value": "<-66 °C",
+                  "Conditions": null,
+                  "Method": "ASTM D 97",
+                  "Notes": "(Active substance )"
+                }
+              ],
+              "Boiling_Point_or_Range": [
+                {
+                  "Value": "176 °C",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "(Active substance )"
+                }
+              ],
+              "Flammability": [
+                {
+                  "Value": "Does not apply to aerosols.",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Lower_Explosion_Limit": [
+                {
+                  "Value": "0,6 Vol-%",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "((Particulars of main substances contained) )"
+                }
+              ],
+              "Upper_Explosion_Limit": [
+                {
+                  "Value": "8,0 Vol-%",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "((Particulars of main substances contained) )"
+                }
+              ],
+              "Flash_Point": [
+                {
+                  "Value": "47 °C",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "(Liquid concentrate )"
+                }
+              ],
+              "Auto_Ignition_Temperature": [
+                {
+                  "Value": "Does not apply to aerosols.",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Decomposition_Temperature": {
+                "Other_Information": [
+                  "There is no information available on this parameter."
+                ]
+              },
+              "pH": [
+                {
+                  "Value": "Mixture is non-soluble (in water).",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Kinematic_Viscosity": [
+                {
+                  "Value": "<=20,5 mm2/s",
+                  "Conditions": "40°C",
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Water_Solubility": [
+                {
+                  "Value": "Insoluble",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Partition_Coefficient_n_Octanol_Water": {
+                "Other_Information": [
+                  "Does not apply to mixtures."
+                ]
+              },
+              "Vapor_Pressure": [
+                {
+                  "Value": "9,4 bar",
+                  "Conditions": "50°C",
+                  "Method": null,
+                  "Notes": null
+                },
+                {
+                  "Value": "7,2 bar",
+                  "Conditions": "20°C",
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Density": [
+                {
+                  "Value": "0,817 g/ml",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "(Active substance )"
+                }
+              ],
+              "Relative_Vapor_Density": {
+                "Other_Information": [
+                  "Does not apply to aerosols."
+                ]
+              },
+              "Particle_Characteristics": {
+                "Other_Information": [
+                  "Does not apply to aerosols."
+                ]
+              }
+            }
+          },
+          {
+            "Label": "9.2 Other information",
+            "Text": null,
+            "Fields": {
+              "Explosive_Properties": {
+                "Source_Groups": [
+                  {
+                    "Label": "Aerosols:",
+                    "Text": [
+                      "Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 g/m3 (deflagration density)",
+                      "Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 s/m3 (time equivalent)",
+                      "Ignition distance test (UN RTDG, Manual of Tests and Criteria, Part III, 31.4): >= 75 cm"
+                    ],
+                    "Fields": {}
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "9.3": null,
+        "9.4": null,
+        "9.5": null,
+        "9.6": null,
+        "9.7": null,
+        "9.8": null,
+        "9.9": null,
+        "9.10": null,
+        "9.11": null,
+        "9.12": null,
+        "9.13": null,
+        "9.14": null,
+        "9.15": null,
+        "9.16": null
+      },
+      "raw_response": "```json\n{\n  \"09_PHYSICAL_AND_CHEMICAL_PROPERTIES\": {\n    \"Physical_State\": [\n      {\n        \"Value\": \"Aerosol\",\n        \"Conditions\": null,\n        \"Method\": null,\n        \"Notes\": null\n      },\n      {\n        \"Value\": \"liquid\",\n        \"Conditions\": null,\n        \"Method\": null,\n        \"Notes\": \"Active substance:\"\n      }\n    ],\n    \"Color\": [\n      {\n        \"Value\": \"Light brown\",\n        \"Conditions\": null,\n        \"Method\": null,\n        \"Notes\": null\n      }\n    ],\n    \"Odor\": [\n      {\n        \"Value\": \"Characteristic\",\n        \"Conditions\": null,\n        \"Method\": null,\n        \"Notes\": null\n      }\n    ],\n    \"Melting_or_Freezing_Point\": [\n      {\n        \"Value\": \"<-66 °C\",\n        \"Conditions\": null,\n        \"Method\": \"ASTM D 97\",\n        \"Notes\": \"(Active substance )\"\n      }\n    ],\n    \"Boiling_Point_or_Range\": [\n      {\n        \"Value\": \"176 °C\",\n        \"Conditions\": null,\n        \"Method\": null,\n        \"Notes\": \"(Active substance )\"\n      }\n    ],\n    \"Flammability\": [\n      {\n        \"Value\": \"Does not apply to aerosols.\",\n        \"Conditions\": null,\n        \"Method\": null,\n        \"Notes\": null\n      }\n    ],\n    \"Lower_Explosion_Limit\": [\n      {\n        \"Value\": \"0,6 Vol-%\",\n        \"Conditions\": null,\n        \"Method\": null,\n        \"Notes\": \"((Particulars of main substances contained) )\"\n      }\n    ],\n    \"Upper_Explosion_Limit\": [\n      {\n        \"Value\": \"8,0 Vol-%\",\n        \"Conditions\": null,\n        \"Method\": null,\n        \"Notes\": \"((Particulars of main substances contained) )\"\n      }\n    ],\n    \"Flash_Point\": [\n      {\n        \"Value\": \"47 °C\",\n        \"Conditions\": null,\n        \"Method\": null,\n        \"Notes\": \"(Liquid concentrate )\"\n      }\n    ],\n    \"Auto_Ignition_Temperature\": [\n      {\n        \"Value\": \"Does not apply to aerosols.\",\n        \"Conditions\": null,\n        \"Method\": null,\n        \"Notes\": null\n      }\n    ],\n    \"Decomposition_Temperature\": {\n      \"Other_Information\": [\n        \"There is no information available on this parameter.\"\n      ]\n    },\n    \"pH\": [\n      {\n        \"Value\": \"Mixture is non-soluble (in water).\",\n        \"Conditions\": null,\n        \"Method\": null,\n        \"Notes\": null\n      }\n    ],\n    \"Kinematic_Viscosity\": [\n      {\n        \"Value\": \"<=20,5 mm2/s\",\n        \"Conditions\": \"40°C\",\n        \"Method\": null,\n        \"Notes\": null\n      }\n    ],\n    \"Water_Solubility\": [\n      {\n        \"Value\": \"Insoluble\",\n        \"Conditions\": null,\n        \"Method\": null,\n        \"Notes\": null\n      }\n    ],\n    \"Partition_Coefficient_n_Octanol_Water\": {\n      \"Other_Information\": [\n        \"Does not apply to mixtures.\"\n      ]\n    },\n    \"Vapor_Pressure\": [\n      {\n        \"Value\": \"9,4 bar\",\n        \"Conditions\": \"50°C\",\n        \"Method\": null,\n        \"Notes\": null\n      },\n      {\n        \"Value\": \"7,2 bar\",\n        \"Conditions\": \"20°C\",\n        \"Method\": null,\n        \"Notes\": null\n      }\n    ],\n    \"Density\": [\n      {\n        \"Value\": \"0,817 g/ml\",\n        \"Conditions\": null,\n        \"Method\": null,\n        \"Notes\": \"(Active substance )\"\n      }\n    ],\n    \"Relative_Density\": {\n      \"Other_Information\": [\n        \"Does not apply to aerosols.\"\n      ]\n    },\n    \"Relative_Vapor_Density\": {\n      \"Other_Information\": [\n        \"Does not apply to aerosols.\"\n      ]\n    },\n    \"Particle_Characteristics\": {\n      \"Other_Information\": [\n        \"Does not apply to aerosols.\"\n      ]\n    },\n    \"Dynamic_Viscosity\": null,\n    \"Oxidizing_Properties\": null,\n    \"Form\": [\n      {\n        \"Value\": \"Aerosol\",\n        \"Conditions\": null,\n        \"Method\": null,\n        \"Notes\": null\n      }\n    ],\n    \"Odor_Threshold\": null,\n    \"Flow_Time\": null,\n    \"Other_Solubility\": null,\n    \"Bulk_Density\": null,\n    \"Evaporation_Rate\": null,\n    \"Molar_Mass\": null,\n    \"Explosive_Properties\": {\n      \"Source_Groups\": [\n        {\n          \"Label\": \"Aerosols:\",\n          \"Text\": [\n            \"Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 g/m3 (deflagration density)\",\n            \"Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 s/m3 (time equivalent)\",\n            \"Ignition distance test (UN RTDG, Manual of Tests and Criteria, Part III, 31.4): >= 75 cm\"\n          ],\n          \"Fields\": {}\n        }\n      ]\n    },\n    \"Additional_Properties\": {\n      \"Source_Groups\": [\n        {\n          \"Label\": \"Oxidising liquids:\",\n          \"Text\": [\n            \"No\"\n          ],\n          \"Fields\": {}\n        }\n      ]\n    },\n    \"Source_Groups\": [\n      {\n        \"Label\": \"9.1 Information on basic physical and chemical properties\",\n        \"Text\": null,\n        \"Fields\": {\n          \"Physical_State\": [\n            {\n              \"Value\": \"Aerosol.\",\n              \"Conditions\": null,\n              \"Method\": null,\n              \"Notes\": null\n            },\n            {\n              \"Value\": \"liquid.\",\n              \"Conditions\": null,\n              \"Method\": null,\n              \"Notes\": \"Active substance:\"\n            }\n          ],\n          \"Color\": [\n            {\n              \"Value\": \"Light brown\",\n              \"Conditions\": null,\n              \"Method\": null,\n              \"Notes\": null\n            }\n          ],\n          \"Odor\": [\n            {\n              \"Value\": \"Characteristic\",\n              \"Conditions\": null,\n              \"Method\": null,\n              \"Notes\": null\n            }\n          ],\n          \"Melting_or_Freezing_Point\": [\n            {\n              \"Value\": \"<-66 °C\",\n              \"Conditions\": null,\n              \"Method\": \"ASTM D 97\",\n              \"Notes\": \"(Active substance )\"\n            }\n          ],\n          \"Boiling_Point_or_Range\": [\n            {\n              \"Value\": \"176 °C\",\n              \"Conditions\": null,\n              \"Method\": null,\n              \"Notes\": \"(Active substance )\"\n            }\n          ],\n          \"Flammability\": [\n            {\n              \"Value\": \"Does not apply to aerosols.\",\n              \"Conditions\": null,\n              \"Method\": null,\n              \"Notes\": null\n            }\n          ],\n          \"Lower_Explosion_Limit\": [\n            {\n              \"Value\": \"0,6 Vol-%\",\n              \"Conditions\": null,\n              \"Method\": null,\n              \"Notes\": \"((Particulars of main substances contained) )\"\n            }\n          ],\n          \"Upper_Explosion_Limit\": [\n            {\n              \"Value\": \"8,0 Vol-%\",\n              \"Conditions\": null,\n              \"Method\": null,\n              \"Notes\": \"((Particulars of main substances contained) )\"\n            }\n          ],\n          \"Flash_Point\": [\n            {\n              \"Value\": \"47 °C\",\n              \"Conditions\": null,\n              \"Method\": null,\n              \"Notes\": \"(Liquid concentrate )\"\n            }\n          ],\n          \"Auto_Ignition_Temperature\": [\n            {\n              \"Value\": \"Does not apply to aerosols.\",\n              \"Conditions\": null,\n              \"Method\": null,\n              \"Notes\": null\n            }\n          ],\n          \"Decomposition_Temperature\": {\n            \"Other_Information\": [\n              \"There is no information available on this parameter.\"\n            ]\n          },\n          \"pH\": [\n            {\n              \"Value\": \"Mixture is non-soluble (in water).\",\n              \"Conditions\": null,\n              \"Method\": null,\n              \"Notes\": null\n            }\n          ],\n          \"Kinematic_Viscosity\": [\n            {\n              \"Value\": \"<=20,5 mm2/s\",\n              \"Conditions\": \"40°C\",\n              \"Method\": null,\n              \"Notes\": null\n            }\n          ],\n          \"Water_Solubility\": [\n            {\n              \"Value\": \"Insoluble\",\n              \"Conditions\": null,\n              \"Method\": null,\n              \"Notes\": null\n            }\n          ],\n          \"Partition_Coefficient_n_Octanol_Water\": {\n            \"Other_Information\": [\n              \"Does not apply to mixtures.\"\n            ]\n          },\n          \"Vapor_Pressure\": [\n            {\n              \"Value\": \"9,4 bar\",\n              \"Conditions\": \"50°C\",\n              \"Method\": null,\n              \"Notes\": null\n            },\n            {\n              \"Value\": \"7,2 bar\",\n              \"Conditions\": \"20°C\",\n              \"Method\": null,\n              \"Notes\": null\n            }\n          ],\n          \"Density\": [\n            {\n              \"Value\": \"0,817 g/ml\",\n              \"Conditions\": null,\n              \"Method\": null,\n              \"Notes\": \"(Active substance )\"\n            }\n          ],\n          \"Relative_Vapor_Density\": {\n            \"Other_Information\": [\n              \"Does not apply to aerosols.\"\n            ]\n          },\n          \"Particle_Characteristics\": {\n            \"Other_Information\": [\n              \"Does not apply to aerosols.\"\n            ]\n          }\n        }\n      },\n      {\n        \"Label\": \"9.2 Other information\",\n        \"Text\": null,\n        \"Fields\": {\n          \"Explosive_Properties\": {\n            \"Source_Groups\": [\n              {\n                \"Label\": \"Aerosols:\",\n                \"Text\": [\n                  \"Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 g/m3 (deflagration density)\",\n                  \"Enclosed space ignition test (UN RTDG, Manual of Tests and Criteria, Part III, 31.5): <= 300 s/m3 (time equivalent)\",\n                  \"Ignition distance test (UN RTDG, Manual of Tests and Criteria, Part III, 31.4): >= 75 cm\"\n                ],\n                \"Fields\": {}\n              }\n            ]\n          }\n        }\n      }\n    },\n    \"9.3\": null,\n    \"9.4\": null,\n    \"9.5\": null,\n    \"9.6\": null,\n    \"9.7\": null,\n    \"9.8\": null,\n    \"9.9\": null,\n    \"9.10\": null,\n    \"9.11\": null,\n    \"9.12\": null,\n    \"9.13\": null,\n    \"9.14\": null,\n    \"9.15\": null,\n    \"9.16\": null\n  }\n}\n```"
+    },
+    {
+      "doc_id": "SDS_WD40_MultiUse_EN_WD40",
+      "model": "google/gemma-4-e4b@q4_k_m",
+      "mode": "multimodal",
+      "strategy": "zero-shot-cot",
+      "parse_status": "fenced",
+      "prompt_sha1": "37e5c17b1c5a",
+      "archive_path": "tmp/final-check-20261208/none/gemma-4-e4b/09/WD40_MultiUse_EN_WD40/raw/google--gemma-4-e4b--q4--k--m/zero-shot-cot/multi_modal_09_PHYSICAL_AND_CHEMICAL_PROPERTIES_google--gemma-4-e4b--q4--k--m_zero-shot-cot_SDS_WD40_MultiUse_EN_WD40_all-sections-487a6a62_system-v1.json",
+      "archive_sha256": "96f374abec6da99529c3556d68281d9f435a6e53fc5ad1d85563290b989005d7",
+      "section": {
+        "Physical_State": [
+          {
+            "Value": "Aerosol. Active substance: liquid.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Color": [
+          {
+            "Value": "Light brown",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Odor": [
+          {
+            "Value": "Characteristic",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Melting_or_Freezing_Point": [
+          {
+            "Value": "< -66 °C (ASTM D 97, Active substance )",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Boiling_Point_or_Range": [
+          {
+            "Value": "176 °C (Active substance )",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Flammability": [
+          {
+            "Value": "Does not apply to aerosols.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Lower_Explosion_Limit": [
+          {
+            "Value": "0.6 Vol-% (Particulars of main substances contained )",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Upper_Explosion_Limit": [
+          {
+            "Value": "8.0 Vol-% (Particulars of main substances contained )",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Flash_Point": [
+          {
+            "Value": "47 °C (Liquid concentrate )",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Auto_Ignition_Temperature": [],
+        "Decomposition_Temperature": [
+          {
+            "Value": "There is no information available on this parameter.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "pH": [
+          {
+            "Value": "Mixture is non-soluble (in water).",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Kinematic_Viscosity": [
+          {
+            "Value": "<=20.5 mm2/s (40°C)",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Water_Solubility": [
+          {
+            "Value": "Insoluble",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Partition_Coefficient_n_Octanol_Water": [
+          {
+            "Value": "Does not apply to mixtures.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Vapor_Pressure": [
+          {
+            "Value": "9.4 bar (50°C)",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          },
+          {
+            "Value": "7.2 bar (20°C)",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Density": [
+          {
+            "Value": "0.817 g/ml (Active substance )",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Relative_Density": [],
+        "Relative_Vapor_Density": [
+          {
+            "Value": "Does not apply to aerosols.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Particle_Characteristics": [
+          {
+            "Value": "Does not apply to aerosols.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Dynamic_Viscosity": [],
+        "Oxidizing_Properties": [],
+        "Form": [
+          {
+            "Value": "Aerosol",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Odor_Threshold": [],
+        "Flow_Time": [],
+        "Other_Solubility": [],
+        "Bulk_Density": [],
+        "Evaporation_Rate": [],
+        "Molar_Mass": [],
+        "Explosive_Properties": [],
+        "Additional_Properties": []
+      }
+    },
+    {
+      "doc_id": "SDS_WD40_MultiUse_EN_WD40",
+      "model": "google/gemma-4-e4b@q4_k_m",
+      "mode": "pymupdf",
+      "strategy": "zero-shot-cot",
+      "parse_status": "fenced",
+      "prompt_sha1": "37e5c17b1c5a",
+      "archive_path": "tmp/final-check-20261208/none/gemma-4-e4b/09/WD40_MultiUse_EN_WD40/raw/google--gemma-4-e4b--q4--k--m/zero-shot-cot/pymupdf_09_PHYSICAL_AND_CHEMICAL_PROPERTIES_google--gemma-4-e4b--q4--k--m_zero-shot-cot_SDS_WD40_MultiUse_EN_WD40_all-sections-487a6a62_system-v1.json",
+      "archive_sha256": "b90db5a9aa39e4ad2a4afae77d75a65f3234a285a7e7b42287972ea84e7ddfdd",
+      "section": {
+        "Physical_State": [
+          {
+            "Value": "Aerosol",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          },
+          {
+            "Value": "liquid",
+            "Conditions": null,
+            "Method": null,
+            "Notes": "Active substance:"
+          }
+        ],
+        "Color": [
+          {
+            "Value": "Light brown",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Odor": [
+          {
+            "Value": "Characteristic",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Melting_or_Freezing_Point": [
+          {
+            "Value": "<-66 °C",
+            "Conditions": null,
+            "Method": "ASTM D 97",
+            "Notes": "Active substance "
+          }
+        ],
+        "Boiling_Point_or_Range": [
+          {
+            "Value": "176 °C",
+            "Conditions": null,
+            "Method": null,
+            "Notes": "Active substance "
+          }
+        ],
+        "Flammability": [
+          {
+            "Value": "Does not apply to aerosols.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Lower_Explosion_Limit": [
+          {
+            "Value": "0,6 Vol-%",
+            "Conditions": null,
+            "Method": null,
+            "Notes": "((Particulars of main substances contained) )"
+          }
+        ],
+        "Upper_Explosion_Limit": [
+          {
+            "Value": "8,0 Vol-%",
+            "Conditions": null,
+            "Method": null,
+            "Notes": "((Particulars of main substances contained) )"
+          }
+        ],
+        "Flash_Point": [
+          {
+            "Value": "47 °C",
+            "Conditions": null,
+            "Method": null,
+            "Notes": "(Liquid concentrate )"
+          }
+        ],
+        "Auto_Ignition_Temperature": [
+          {
+            "Value": "Does not apply to aerosols.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Decomposition_Temperature": {
+          "Other_Information": [
+            "There is no information available on this parameter."
+          ]
+        },
+        "pH": [
+          {
+            "Value": "Mixture is non-soluble (in water).",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Kinematic_Viscosity": [
+          {
+            "Value": "<=20,5 mm2/s",
+            "Conditions": "40°C",
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Water_Solubility": [
+          {
+            "Value": "Insoluble",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Partition_Coefficient_n_Octanol_Water": {
+          "Other_Information": [
+            "Does not apply to mixtures."
+          ]
+        },
+        "Vapor_Pressure": [
+          {
+            "Value": "9,4 bar",
+            "Conditions": "50°C",
+            "Method": null,
+            "Notes": null
+          },
+          {
+            "Value": "7,2 bar",
+            "Conditions": "20°C",
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Density": [
+          {
+            "Value": "0,817 g/ml",
+            "Conditions": null,
+            "Method": null,
+            "Notes": "(Active substance )"
+          }
+        ],
+        "Relative_Density": {
+          "Other_Information": []
+        },
+        "Relative_Vapor_Density": [
+          {
+            "Value": "Does not apply to aerosols.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Particle_Characteristics": [
+          {
+            "Value": "Does not apply to aerosols.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Dynamic_Viscosity": {
+          "Other_Information": []
+        },
+        "Oxidizing_Properties": {
+          "Other_Information": [
+            "No"
+          ]
+        },
+        "Form": [
+          {
+            "Value": "Aerosol",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Odor_Threshold": {
+          "Other_Information": []
+        },
+        "Flow_Time": {
+          "Other_Information": []
+        },
+        "Other_Solubility": [
+          {
+            "Value": "Mixture is non-soluble (in water).",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Bulk_Density": {
+          "Other_Information": []
+        },
+        "Evaporation_Rate": {
+          "Other_Information": []
+        },
+        "Molar_Mass": {
+          "Other_Information": []
+        },
+        "Explosive_Properties": [
+          {
+            "Value": "There is no information available on this parameter.",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Additional_Properties": [
+          {
+            "Property": "Aerosols:",
+            "Value": "<= 300 g/m3 (deflagration density)",
+            "Conditions": null,
+            "Method": "UN RTDG, Manual of Tests and Criteria, Part III, 31.5",
+            "Notes": null
+          },
+          {
+            "Property": "Aerosols:",
+            "Value": "<= 300 s/m3 (time equivalent)",
+            "Conditions": null,
+            "Method": "UN RTDG, Manual of Tests and Criteria, Part III, 31.5",
+            "Notes": null
+          },
+          {
+            "Property": "Aerosols:",
+            "Value": ">= 75 cm",
+            "Conditions": null,
+            "Method": "UN RTDG, Manual of Tests and Criteria, Part III, 31.4",
+            "Notes": null
+          },
+          {
+            "Property": "Oxidising liquids:",
+            "Value": "No",
+            "Conditions": null,
+            "Method": null,
+            "Notes": null
+          }
+        ],
+        "Source_Groups": [
+          {
+            "Label": "9.1 Information on basic physical and chemical properties",
+            "Fields": {
+              "Physical_State": [
+                {
+                  "Value": "Aerosol.",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                },
+                {
+                  "Value": "liquid.",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "Active substance: "
+                }
+              ],
+              "Color": [
+                {
+                  "Value": "Light brown",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Odor": [
+                {
+                  "Value": "Characteristic",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Melting_or_Freezing_Point": [
+                {
+                  "Value": "<-66 °C",
+                  "Conditions": null,
+                  "Method": "ASTM D 97",
+                  "Notes": "Active substance "
+                }
+              ],
+              "Boiling_Point_or_Range": [
+                {
+                  "Value": "176 °C",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "Active substance "
+                }
+              ],
+              "Flammability": [
+                {
+                  "Value": "Does not apply to aerosols.",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Lower_Explosion_Limit": [
+                {
+                  "Value": "0,6 Vol-%",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "((Particulars of main substances contained) )"
+                }
+              ],
+              "Upper_Explosion_Limit": [
+                {
+                  "Value": "8,0 Vol-%",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "((Particulars of main substances contained) )"
+                }
+              ],
+              "Flash_Point": [
+                {
+                  "Value": "47 °C",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "(Liquid concentrate )"
+                }
+              ],
+              "Auto_Ignition_Temperature": [
+                {
+                  "Value": "Does not apply to aerosols.",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Decomposition_Temperature": {
+                "Other_Information": [
+                  "There is no information available on this parameter."
+                ]
+              },
+              "pH": [
+                {
+                  "Value": "Mixture is non-soluble (in water).",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Kinematic_Viscosity": [
+                {
+                  "Value": "<=20,5 mm2/s",
+                  "Conditions": "40°C",
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Water_Solubility": [
+                {
+                  "Value": "Insoluble",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Partition_Coefficient_n_Octanol_Water": {
+                "Other_Information": [
+                  "Does not apply to mixtures."
+                ]
+              },
+              "Vapor_Pressure": [
+                {
+                  "Value": "9,4 bar",
+                  "Conditions": "50°C",
+                  "Method": null,
+                  "Notes": null
+                },
+                {
+                  "Value": "7,2 bar",
+                  "Conditions": "20°C",
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Density": [
+                {
+                  "Value": "0,817 g/ml",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": "(Active substance )"
+                }
+              ],
+              "Relative_Vapor_Density": [
+                {
+                  "Value": "Does not apply to aerosols.",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ],
+              "Particle_Characteristics": [
+                {
+                  "Value": "Does not apply to aerosols.",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ]
+            }
+          },
+          {
+            "Label": "9.2 Other information",
+            "Fields": {
+              "Additional_Properties": [
+                {
+                  "Property": "Explosives:",
+                  "Value": "There is no information available on this parameter.",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                },
+                {
+                  "Property": "Aerosols:",
+                  "Value": "<= 300 g/m3 (deflagration density)",
+                  "Conditions": null,
+                  "Method": "UN RTDG, Manual of Tests and Criteria, Part III, 31.5",
+                  "Notes": null
+                },
+                {
+                  "Property": "Aerosols:",
+                  "Value": "<= 300 s/m3 (time equivalent)",
+                  "Conditions": null,
+                  "Method": "UN RTDG, Manual of Tests and Criteria, Part III, 31.5",
+                  "Notes": null
+                },
+                {
+                  "Property": "Aerosols:",
+                  "Value": ">= 75 cm",
+                  "Conditions": null,
+                  "Method": "UN RTDG, Manual of Tests and Criteria, Part III, 31.4",
+                  "Notes": null
+                },
+                {
+                  "Property": "Oxidising liquids:",
+                  "Value": "No",
+                  "Conditions": null,
+                  "Method": null,
+                  "Notes": null
+                }
+              ]
+            }
+          }
+        ],
+        "9.3": {
+          "Other_Information": []
+        },
+        "9.4": {
+          "Other_Information": []
+        },
+        "9.5": {
+          "Other_Information": []
+        },
+        "9.6": {
+          "Other_Information": []
+        },
+        "9.7": {
+          "Other_Information": []
+        },
+        "9.8": {
+          "Other_Information": []
+        },
+        "9.9": {
+          "Other_Information": []
+        },
+        "9.10": {
+          "Other_Information": []
+        },
+        "9.11": {
+          "Other_Information": []
+        },
+        "9.12": {
+          "Other_Information": []
+        },
+        "9.13": {
+          "Other_Information": []
+        },
+        "9.14": {
+          "Other_Information": []
+        },
+        "9.15": {
+          "Other_Information": []
+        },
+        "9.16": {
+          "Other_Information": []
+        }
+      }
+    }
+  ],
+  "failed": [
+    {
+      "doc_id": "SDS_Abamectin_EN_Merck",
+      "model": "google/gemma-4-e4b@q4_k_m",
+      "mode": "pymupdf",
+      "strategy": "zero-shot",
+      "parse_status": "failed",
+      "prompt_sha1": "d7e50e934b77",
+      "archive_path": "tmp/final-check-20261208/none/gemma-4-e4b/09/Abamectin_EN_Merck/raw/google--gemma-4-e4b--q4--k--m/zero-shot/pymupdf_09_PHYSICAL_AND_CHEMICAL_PROPERTIES_google--gemma-4-e4b--q4--k--m_zero-shot_SDS_Abamectin_EN_Merck_all-sections-487a6a62_system-v1.json",
+      "archive_sha256": "6c8375dbc3fb52d81395170f92b02a0461977e5681f50c1092c2f46e4a25a9ce",
+      "api_error": {
+        "exception_type": "BadRequestError",
+        "message": "Error code: 400",
+        "http_status": 400,
+        "response_body": "{\"error\":\"LM Link connection entered error state peer_keepalive_timeout\"}"
+      }
+    }
+  ]
+}

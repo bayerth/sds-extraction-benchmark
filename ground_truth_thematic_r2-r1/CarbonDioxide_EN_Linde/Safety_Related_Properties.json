@@ -1,0 +1,45 @@
+{
+  "Safety_Related_Properties": {
+    "Flammability": {
+      "Flammability_of_Gases_Solids": [
+        {
+          "Assessment": "Non flammable."
+        }
+      ],
+      "Lower_Explosion_Limit": [
+        {
+          "Status": "not_applicable"
+        }
+      ],
+      "Upper_Explosion_Limit": [
+        {
+          "Status": "not_applicable"
+        }
+      ],
+      "Flash_Point": [
+        {
+          "Status": "not_applicable"
+        }
+      ]
+    },
+    "Reaction_and_Stability": {
+      "Oxidizing": [
+        {
+          "Assessment": "No oxidising properties."
+        }
+      ],
+      "Thermal_Decomposition_Temperature": [
+        {
+          "Status": "not_applicable"
+        }
+      ]
+    },
+    "Other_Hazards": {
+      "Asphyxiation_Hazard": [
+        {
+          "Assessment": "Asphyxiant in high concentrations."
+        }
+      ]
+    }
+  }
+}

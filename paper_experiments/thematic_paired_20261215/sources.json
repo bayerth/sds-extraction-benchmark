@@ -1,0 +1,18 @@
+{
+  "paper_experiments/thematic_matrix_r4_20261213/sol-results/cases.csv": "97311e1d68c2849472896b67171e94dc589117d2002b56750b9a121d5b54e969",
+  "paper_experiments/thematic_matrix_r4_20261213/gemma31b-results/cases.csv": "0195c2e832d2e686ea97b473aa47c195c3a80f916ea23f8e0da3fc36af27f69f",
+  "paper_experiments/thematic_matrix_r4_20261213/carbon-results/cases.csv": "b001512ca101f7b56f6187b2018a0c1813378e03b747b78f3955469ee70f5730",
+  "paper_experiments/thematic_matrix_r4_20261213/qwen4-results-660/cases.csv": "a747b543f7fee37c9c09e1a92ae0185d6dcf75f9cc36ee9ffb896f5d98ac35f0",
+  "paper_experiments/thematic_manuscript_r4_20261213/cases.csv": "7c53e2c91af17345ac4b8764636a4e0fba52f79bf59271255ad82a82853e45fe",
+  "real_runs/thematic-matrix-r4-20261213/e4b-text-cot/complete.json": "91bcf8e46feff816a20755e538398c28a435a2c2edd47929b94ee27f47efcfd8",
+  "real_runs/thematic-matrix-r4-20261213/e4b-text-cot/evaluations/20261213T160601.420680Z/runs.csv": "bd397225635ca41516b98cdab5136732f60e4cbea674cbfbbdd4142bdec63db9",
+  "real_runs/thematic-matrix-r4-20261213/e4b-text-cot/evaluations/20261213T160601.420680Z/fact_based_runs.csv": "caca80582123d437871aaaab20648c9eaa111cc40f9df36d71e031072ffce40a",
+  "real_runs/thematic-matrix-r4-20261213/e4b-images-cot/complete.json": "e4e68fd82503c7ac4f6730b02903d8e347d8df1d5fdd09dc4e7086c513fe66dc",
+  "real_runs/thematic-matrix-r4-20261213/e4b-images-cot/evaluations/20261213T162403.060470Z/runs.csv": "25bee218391a0b8c95e9604cde6da4493124a1537cf18277120e0a8304191ce9",
+  "real_runs/thematic-matrix-r4-20261213/e4b-images-cot/evaluations/20261213T162403.060470Z/fact_based_runs.csv": "bbd4eaec32f40f6d6b6fde20a75f8d000ddd67c986d3d87f1cd5bd54a159297e",
+  "paper_experiments/thematic_e4b_mlx_reasoning_20261215/results/cases.csv": "fef1f5edffae0e73631374345a96dfe06413cc57016db3e652f4b0934d5c31dd",
+  "paper_experiments/thematic_matrix_r4_20261213/gemma31b-results/summary.csv": "7e3e06bce5842cc2bf09c147c92fbfeda4a5ad14740dcfc9204d977c504d48c3",
+  "paper_experiments/thematic_matrix_r4_20261213/sol-results/contrasts.csv": "2527d5a98dabf69e2897de3a80216664fb49ae7d49a76c85a698a071f83bef57",
+  "paper_experiments/thematic_matrix_r4_20261213/qwen4-results-660/contrasts.csv": "7ec4f84fb6a3b0ce98eeabf68177dc4663aff7dab5be3bed06b852c1279f2d08",
+  "paper_experiments/thematic_e4b_mlx_reasoning_20261215/results/contrasts.csv": "c0cff0e3cd5f2aaf5574a1b184861573e462af3a2db771c6ddf040f3d7abdda7"
+}

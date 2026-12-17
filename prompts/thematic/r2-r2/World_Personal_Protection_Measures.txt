@@ -1,0 +1,1 @@
+Use section 8 personal protection only. Exclude standalone exposure-limit/biological-limit/DNEL/PNEC tables, engineering controls and environmental controls. Preserve glove material, thickness, breakthrough time, full-contact versus splash and other qualifying text. Keep printed subordinate heading scope with its own text; never borrow a value from another material or condition.

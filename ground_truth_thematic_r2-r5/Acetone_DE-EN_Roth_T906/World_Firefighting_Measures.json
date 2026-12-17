@@ -1,0 +1,57 @@
+{
+  "World_Firefighting_Measures": {
+    "Suitable_Media": [
+      {
+        "Source_Headings": [
+          "Extinguishing media",
+          "Suitable extinguishing media"
+        ],
+        "Text": [
+          "co-ordinate firefighting measures to the fire surroundings! water spray, alcohol resistant foam, dry extinguishing powder, BC-powder, carbon dioxide (CO₂)"
+        ]
+      }
+    ],
+    "Unsuitable_Media": [
+      {
+        "Source_Headings": [
+          "Extinguishing media",
+          "Unsuitable extinguishing media"
+        ],
+        "Text": [
+          "water jet"
+        ]
+      }
+    ],
+    "Specific_Hazards": [
+      {
+        "Source_Headings": [
+          "Special hazards arising from the substance or mixture"
+        ],
+        "Text": [
+          "Combustible. In case of insufficient ventilation and/or in use, may form flammable/explosive vapour-air mixture. Solvent vapours are heavier than air and may spread along floors. Places which are not ventilated, e.g. unventilated below ground level areas such as trenches, conduits and shafts, are particularly prone to the presence of flammable substances or mixtures. Vapours are heavier than air, spread along floors and form explosive mixtures with air. Vapours may form explosive mixtures with air."
+        ]
+      }
+    ],
+    "Hazardous_Combustion_Products": [
+      {
+        "Source_Headings": [
+          "Special hazards arising from the substance or mixture",
+          "Hazardous combustion products"
+        ],
+        "Text": [
+          "In case of fire may be liberated: Carbon monoxide (CO), Carbon dioxide (CO₂)"
+        ]
+      }
+    ],
+    "Firefighting_Procedures": [
+      {
+        "Source_Headings": [
+          "Advice for firefighters"
+        ],
+        "Text": [
+          "In case of fire and/or explosion do not breathe fumes. Fight fire with normal precautions from a reasonable distance. Wear self-contained breathing apparatus."
+        ]
+      }
+    ]
+  }
+}

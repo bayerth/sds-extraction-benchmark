@@ -1,0 +1,34 @@
+{
+  "World_Accidental_Release_Measures": {
+    "Personal_Precautions": [
+      {
+        "Source_Headings": [
+          "Personal precautions, protective equipment and emergency procedures"
+        ],
+        "Text": [
+          "Use personal protective equipment."
+        ]
+      }
+    ],
+    "Environmental_Precautions": [
+      {
+        "Source_Headings": [
+          "Environmental precautions"
+        ],
+        "Text": [
+          "Prevent product from entering drains. Prevent further leakage or spillage if safe to do so. If the product contaminates rivers and lakes or drains inform respective authorities."
+        ]
+      }
+    ],
+    "Cleaning_Up": [
+      {
+        "Source_Headings": [
+          "Methods and materials for containment and cleaning up"
+        ],
+        "Text": [
+          "Neutralize with chalk, alkali solution or ammonia. Soak up with inert absorbent material (e.g. sand, silica gel, acid binder, universal binder, sawdust). Keep in suitable, closed containers for disposal."
+        ]
+      }
+    ]
+  }
+}

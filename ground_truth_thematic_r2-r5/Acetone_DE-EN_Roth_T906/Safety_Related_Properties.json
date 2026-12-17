@@ -1,0 +1,57 @@
+{
+  "Safety_Related_Properties": {
+    "Flammability": {
+      "Flammability_of_Liquids": [
+        {
+          "Assessment": "flammable liquid in accordance with GHS criteria"
+        }
+      ],
+      "Lower_Explosion_Limit": [
+        {
+          "Unit": "vol%",
+          "Value": "2,6"
+        }
+      ],
+      "Flash_Point": [
+        {
+          "Unit": "°C",
+          "Value": "-17",
+          "Source": "ECHA Chem",
+          "Method": "c.c."
+        }
+      ],
+      "Auto_Ignition_Temperature": [
+        {
+          "Unit": "°C",
+          "Value": "465",
+          "Source": "ECHA Chem"
+        }
+      ],
+      "Upper_Explosion_Limit": [
+        {
+          "Unit": "vol%",
+          "Value": "12,8"
+        }
+      ]
+    },
+    "Reaction_and_Stability": {
+      "Thermal_Decomposition_Temperature": [
+        {
+          "Status": "not_applicable"
+        }
+      ],
+      "Oxidizing": [
+        {
+          "Assessment": "none"
+        }
+      ]
+    },
+    "Explosiveness": {
+      "Explosiveness": [
+        {
+          "Assessment": "Vapours may form explosive mixtures with air."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "Physical_Chemical_Properties": {
+    "General": {
+      "Physical_State": [
+        {
+          "Value": "Gas"
+        }
+      ],
+      "Color": [
+        {
+          "Value": "Colourless."
+        }
+      ],
+      "Odor": [
+        {
+          "Value": "Odourless."
+        }
+      ],
+      "Form": [
+        {
+          "Value": "Liquefied gas"
+        }
+      ],
+      "Odor_Threshold": [
+        {
+          "Assessment": "Odour threshold is subjective and inadequate to warn of overexposure."
+        }
+      ],
+      "Molar_Mass": [
+        {
+          "Unit": "g/mol",
+          "Value": "44"
+        }
+      ]
+    },
+    "Phase_Transitions": {
+      "Melting_Point": [
+        {
+          "Unit": "°C",
+          "Value": "-78.5",
+          "Other_Information": "Melting point at normal conditions does not exist. At atmospheric pressure solid carbon dioxide sublimes into gaseous carbon dioxide at -78.5°C; Freezing point: -56.6 °C"
+        }
+      ],
+      "Boiling_Point": [
+        {
+          "Unit": "°C",
+          "Value": "-56.6"
+        }
+      ],
+      "Vapor_Pressure": [
+        {
+          "Unit": "bar(a)",
+          "Value": "57.3",
+          "Conditions": "20 °C"
+        },
+        {
+          "Assessment": "at 50°C: No reliable data available."
+        }
+      ],
+      "Partition_Coefficient_n-Octanol/Water": [
+        {
+          "Value": "0.83"
+        }
+      ]
+    },
+    "Solutions": {
+      "Solubility_in_Water": [
+        {
+          "Unit": "mg/l",
+          "Value": "2000"
+        }
+      ],
+      "pH": [
+        {
+          "Assessment": "Not applicable for gases and gas mixtures."
+        }
+      ]
+    },
+    "Particles": {
+      "Particle_Size": [
+        {
+          "Status": "not_applicable",
+          "Assessment": "Not applicable for gases and gas mixtures."
+        }
+      ]
+    },
+    "Density": {
+      "Density": [
+        {
+          "Conditions": "20.0 °C",
+          "Unit": "g/cm³",
+          "Value": "0.771"
+        }
+      ],
+      "Relative_Density": [
+        {
+          "Value": "0.82"
+        }
+      ],
+      "Relative_Vapor_Density": [
+        {
+          "Assessment": [
+            "Not applicable.",
+            "Relative gas density: 1.52"
+          ]
+        }
+      ]
+    },
+    "Viscosity": {
+      "Kinematic_Viscosity": [
+        {
+          "Assessment": "Not applicable for gases and gas mixtures."
+        }
+      ],
+      "Dynamic_Viscosity": [
+        {
+          "Unit": "mPa·s",
+          "Value": "0.07",
+          "Assessment": "Not applicable for gases and gas mixtures.",
+          "Other_Information": "literature"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Identifiers": {
+    "Names": [
+      {
+        "Type": "Product_Name",
+        "Name": "Carbon dioxide",
+        "Language": "en",
+        "Sequence": 1
+      }
+    ],
+    "Numbers": [
+      {
+        "Type": "SDS_Number",
+        "Number": "EIGA018A",
+        "Sequence": 1
+      },
+      {
+        "Type": "Version",
+        "Number": "2.7",
+        "Sequence": 2
+      },
+      {
+        "Type": "EC_Number",
+        "Number": "204-696-9",
+        "Sequence": 3,
+        "Legal_Area": "EU"
+      },
+      {
+        "Type": "CAS_Number",
+        "Number": "124-38-9",
+        "Sequence": 4
+      },
+      {
+        "Type": "Product_Number",
+        "Number": "000010021714",
+        "Sequence": 5
+      }
+    ]
+  }
+}

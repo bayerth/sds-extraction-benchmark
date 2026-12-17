@@ -1,0 +1,57 @@
+{
+  "World_GHS_Labeling": {
+    "Signal_Words": [
+      "Warning"
+    ],
+    "Hazard_Statements": [
+      {
+        "Code": "H315",
+        "Text": "Causes skin irritation."
+      },
+      {
+        "Code": "H319",
+        "Text": "Causes serious eye irritation."
+      },
+      {
+        "Code": "H412",
+        "Text": "Harmful to aquatic life with long lasting effects."
+      }
+    ],
+    "Precautionary_Statements": [
+      {
+        "Code": "P101",
+        "Text": "If medical advice is needed, have product container or label at hand."
+      },
+      {
+        "Code": "P102",
+        "Text": "Keep out of reach of children."
+      },
+      {
+        "Code": "P280",
+        "Text": "Wear protective gloves/eye protection."
+      },
+      {
+        "Code": "P302+P352",
+        "Text": "IF ON SKIN: Wash with plenty of water."
+      },
+      {
+        "Code": "P305+P351+P338",
+        "Text": "IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing."
+      },
+      {
+        "Code": "P337+P313",
+        "Text": "If eye irritation persists: Get medical advice/attention."
+      },
+      {
+        "Code": "P501",
+        "Text": "Dispose of contents/container in accordance with national regulation."
+      }
+    ],
+    "Pictograms": [
+      "GHS07"
+    ],
+    "Regulatory_Framework": [
+      "Label elements (CLP):"
+    ]
+  }
+}

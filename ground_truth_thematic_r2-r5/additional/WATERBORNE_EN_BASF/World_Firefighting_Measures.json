@@ -1,0 +1,54 @@
+{
+  "World_Firefighting_Measures": {
+    "Suitable_Media": [
+      {
+        "Text": [
+          "Dry extinguishing media",
+          "Carbon dioxide",
+          "Foam",
+          "Water spray"
+        ]
+      }
+    ],
+    "Unsuitable_Media": [
+      {
+        "Text": [
+          "water jet"
+        ]
+      }
+    ],
+    "Specific_Hazards": [
+      {
+        "Text": [
+          "Vapors and/or decomposition products are irritants and/or toxic.",
+          "If product is heated above decomposition temperatures, acrid smoke and fumes will be released."
+        ]
+      }
+    ],
+    "Protective_Equipment": [
+      {
+        "Text": [
+          "Firefighters should be equipped with self-contained breathing apparatus and turn-out gear."
+        ]
+      }
+    ],
+    "Firefighting_Procedures": [
+      {
+        "Text": [
+          "Remove product from areas of fire or otherwise cool sealed containers with water in order to avoid pressure build-up due to heat.",
+          "Do not flood burning material with water due to potential spreading of fire.",
+          "Contain contaminated water/firefighting water.",
+          "Notify proper authorities."
+        ]
+      }
+    ],
+    "Other_Information": [
+      {
+        "Text": [
+          "Vapors are heavier than air and may accumulate in low areas and travel a considerable distance up to the source of ignition. Flash fire may occur.",
+          "Run-off water from fire may cause pollution."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "theme": "World_Handling_and_Storage",
+  "document": "SDS_AceticAcid_EN_PanReac.pdf",
+  "source_section": "07_HANDLING_AND_STORAGE",
+  "source_pages": [
+    4
+  ],
+  "source_pdf": "prompts/v3-r4/all-sections/few-shot/sds/SDS_AceticAcid_EN_PanReac.pdf",
+  "source_pdf_sha256": "c062cd22531cb9a6004a77c0e56c2326cee56e61c2064de1308b733219fb3571",
+  "source_excerpt_path": "prompts/v3-r4/all-sections/few-shot/sections/AceticAcid_EN_PanReac/07_HANDLING_AND_STORAGE.txt",
+  "source_excerpt_sha256": "e5d58605cdee337200411341d15034307d1dd719cfa8d5bba94f3390c1ae645b",
+  "reference_basis": "prompts/v3-r4/all-sections/few-shot/ground_truth/AceticAcid_EN_PanReac/07_HANDLING_AND_STORAGE.json",
+  "target_schema": "schemas_thematic_r2-r2/World_Handling_and_Storage.json",
+  "target_schema_sha256": "2c664874c46880222b1b7d404b75177c0d71153be7c1f8b36371e091c27ed880",
+  "source": "SECTION 7: Handling and storage\n· 7.1 Precautions for safe handling\nEnsure good ventilation/exhaustion at the workplace.\nEnsure good interior ventilation, especially at floor level. (Fumes are heavier than air).\n· Information about fire - and explosion protection:\nKeep ignition sources away - Do not smoke.\nProtect from heat.\nProtect against electrostatic charges.\n· 7.2 Conditions for safe storage, including any incompatibilities\n· Storage:\n· Requirements to be met by storerooms and receptacles: Provide acid-resistant floor.\n· Information about storage in one common storage facility: Store away from oxidising agents.\n· Further information about storage conditions:\nKeep container tightly sealed.\nProtect from heat and direct sunlight.\nOpen receptacle only under localised extractor facilities.\nStore under lock and key and with access restricted to technical experts or their assistants only.\n· Recommended storage temperature: Room Temperature\n· Storage class: 3 \n· 7.3 Specific end use(s) No further relevant information available.",
+  "output": {
+    "World_Handling_and_Storage": {
+      "Safe_Handling": [
+        {
+          "Text": [
+            "Ensure good ventilation/exhaustion at the workplace.",
+            "Ensure good interior ventilation, especially at floor level. (Fumes are heavier than air)."
+          ]
+        }
+      ],
+      "Fire_and_Explosion_Prevention": [
+        {
+          "Text": [
+            "Keep ignition sources away - Do not smoke.",
+            "Protect from heat.",
+            "Protect against electrostatic charges."
+          ]
+        }
+      ],
+      "Storage_Conditions": [
+        {
+          "Text": [
+            "Provide acid-resistant floor.",
+            "Keep container tightly sealed.",
+            "Protect from heat and direct sunlight.",
+            "Open receptacle only under localised extractor facilities.",
+            "Store under lock and key and with access restricted to technical experts or their assistants only.",
+            "Recommended storage temperature: Room Temperature"
+          ]
+        }
+      ],
+      "Storage_Incompatibilities": [
+        {
+          "Text": [
+            "Store away from oxidising agents."
+          ]
+        }
+      ],
+      "Specific_End_Uses": [
+        {
+          "Text": [
+            "No further relevant information available."
+          ]
+        }
+      ]
+    }
+  }
+}

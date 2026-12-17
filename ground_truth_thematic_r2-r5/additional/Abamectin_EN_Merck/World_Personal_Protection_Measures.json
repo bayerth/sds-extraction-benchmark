@@ -1,0 +1,52 @@
+{
+  "World_Personal_Protection_Measures": {
+    "Eye_and_Face_Protection": [
+      {
+        "Text": [
+          "Wear safety glasses with side shields or goggles.",
+          "If the work environment or activity involves dusty conditions, mists or aerosols, wear the appropriate goggles.",
+          "Wear a faceshield or other full face protection if there is a potential for direct contact to the face with dusts, mists, or aerosols."
+        ]
+      }
+    ],
+    "Hand_Protection": [
+      {
+        "Text": [
+          "Chemical-resistant gloves",
+          "Consider double gloving."
+        ]
+      }
+    ],
+    "Skin_and_Body_Protection": [
+      {
+        "Text": [
+          "Work uniform or laboratory coat.",
+          "Additional body garments should be used based upon the task being performed (e.g., sleevelets, apron, gauntlets, disposable suits) to avoid exposed skin surfaces.",
+          "Use appropriate degowning techniques to remove potentially contaminated clothing."
+        ]
+      }
+    ],
+    "Respiratory_Protection": [
+      {
+        "Text": [
+          "General and local exhaust ventilation is recommended to maintain vapor exposures below recommended limits.",
+          "Where concentrations are above recommended limits or are unknown, appropriate respiratory protection should be worn.",
+          "Follow OSHA respirator regulations (29 CFR 1910.134) and use NIOSH/MSHA approved respirators.",
+          "Protection provided by air purifying respirators against exposure to any hazardous chemical is limited.",
+          "Use a positive pressure air supplied respirator if there is any potential for uncontrolled release, exposure levels are unknown, or any other circumstance where air purifying respirators may not provide adequate protection."
+        ]
+      }
+    ],
+    "General_Protective_and_Hygiene_Measures": [
+      {
+        "Text": [
+          "If exposure to chemical is likely during typical use, provide eye flushing systems and safety showers close to the working place.",
+          "When using do not eat, drink or smoke.",
+          "Contaminated work clothing should not be allowed out of the workplace.",
+          "Wash contaminated clothing before re-use.",
+          "The effective operation of a facility should include review of engineering controls, proper personal protective equipment, appropriate degowning and decontamination procedures, industrial hygiene monitoring, medical surveillance and the use of administrative controls."
+        ]
+      }
+    ]
+  }
+}

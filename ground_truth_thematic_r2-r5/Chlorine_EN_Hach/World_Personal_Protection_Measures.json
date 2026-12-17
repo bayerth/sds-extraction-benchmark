@@ -1,0 +1,47 @@
+{
+  "World_Personal_Protection_Measures": {
+    "Eye_and_Face_Protection": [
+      {
+        "Text": [
+          "Wear safety glasses with side shields (or goggles)."
+        ]
+      }
+    ],
+    "Hand_Protection": [
+      {
+        "Text": [
+          "Wear suitable gloves."
+        ]
+      }
+    ],
+    "Skin_and_Body_Protection": [
+      {
+        "Text": [
+          "No special protective equipment required."
+        ]
+      }
+    ],
+    "Respiratory_Protection": [
+      {
+        "Text": [
+          "No protective equipment is needed under normal use conditions.",
+          "If exposure limits are exceeded or irritation is experienced, ventilation and evacuation may be required."
+        ]
+      }
+    ],
+    "Thermal_Hazards": [
+      {
+        "Text": [
+          "None under normal processing."
+        ]
+      }
+    ],
+    "General_Protective_and_Hygiene_Measures": [
+      {
+        "Text": [
+          "Handle in accordance with good industrial hygiene and safety practice."
+        ]
+      }
+    ]
+  }
+}

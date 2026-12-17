@@ -1,0 +1,137 @@
+{
+  "Physical_Chemical_Properties": {
+    "General": {
+      "Physical_State": [
+        {
+          "Value": "Liquid"
+        }
+      ],
+      "Color": [
+        {
+          "Value": "colorless"
+        }
+      ],
+      "Odor": [
+        {
+          "Value": "None"
+        }
+      ],
+      "Form": [
+        {
+          "Value": "aqueous solution"
+        }
+      ],
+      "Molar_Mass": [
+        {
+          "Status": "no_data"
+        }
+      ],
+      "Odor_Threshold": [
+        {
+          "Status": "no_data"
+        }
+      ]
+    },
+    "Phase_Transitions": {
+      "Melting_Point": [
+        {
+          "Unit": "°C",
+          "Value": "~ -13",
+          "Other_Information": "/ 9 °F (Estimation based on theoretical calculation)"
+        }
+      ],
+      "Boiling_Point": [
+        {
+          "Unit": "°C",
+          "Value": "106"
+        },
+        {
+          "Unit": "°F",
+          "Value": "223"
+        }
+      ],
+      "Vapor_Pressure": [
+        {
+          "Unit": "mm Hg",
+          "Value": "22.427",
+          "Other_Information": "/ 2.99 kPa at 25 °C / 77 °F (Estimation based on theoretical calculation)"
+        }
+      ],
+      "Partition_Coefficient_n-Octanol/Water": [
+        {
+          "Status": "not_applicable",
+          "Status_Text": "Not applicable"
+        }
+      ],
+      "Evaporation_Rate": [
+        {
+          "Value": "0.61",
+          "Conditions": "water = 1"
+        }
+      ]
+    },
+    "Solutions": {
+      "Solubility_in_Water": [
+        {
+          "Unit": "mg/L",
+          "Value": "> 1000",
+          "Assessment": [
+            "Soluble",
+            "25 °C / 77 °F"
+          ]
+        }
+      ],
+      "pH": [
+        {
+          "Value": "13.40"
+        }
+      ]
+    },
+    "Particles": {
+      "Particle_Size": [
+        {
+          "Status": "no_data"
+        }
+      ],
+      "Particle_Size_Distribution": [
+        {
+          "Status": "no_data"
+        }
+      ]
+    },
+    "Density": {
+      "Relative_Density": [
+        {
+          "Value": "1.246",
+          "Assessment": "water = 1 / air = 1"
+        }
+      ],
+      "Relative_Vapor_Density": [
+        {
+          "Value": "0.62",
+          "Conditions": "air = 1"
+        }
+      ],
+      "Bulk_Density": [
+        {
+          "Status_Text": "Not applicable",
+          "Status": "not_applicable"
+        }
+      ]
+    },
+    "Viscosity": {
+      "Dynamic_Viscosity": [
+        {
+          "Status_Text": "No data available",
+          "Status": "no_data"
+        }
+      ],
+      "Kinematic_Viscosity": [
+        {
+          "Status_Text": "No data available",
+          "Status": "no_data"
+        }
+      ]
+    }
+  }
+}

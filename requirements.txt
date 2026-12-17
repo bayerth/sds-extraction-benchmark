@@ -1,0 +1,9 @@
+-e ../connectors
+pymupdf>=1.24
+pymupdf4llm>=0.0.17
+jsonschema>=4.0
+json-repair>=0.30
+pyyaml>=6.0
+# optional
+# anthropic>=0.40
+# bert-score>=0.3.13

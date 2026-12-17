@@ -1,0 +1,18 @@
+{
+  "World_GHS_Classification": {
+    "Regulatory_Framework": [
+      "GHS Classification"
+    ],
+    "Classification": [
+      {
+        "Hazard_Class": "Skin corrosion",
+        "Hazard_Category": "1A",
+        "Hazard_Statements": "H314 Causes severe skin burns and eye damage."
+      },
+      {
+        "Hazard_Class": "Serious eye damage",
+        "Hazard_Category": "1"
+      }
+    ]
+  }
+}

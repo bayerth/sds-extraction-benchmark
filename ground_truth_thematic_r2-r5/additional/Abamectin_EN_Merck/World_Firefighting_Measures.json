@@ -1,0 +1,53 @@
+{
+  "World_Firefighting_Measures": {
+    "Suitable_Media": [
+      {
+        "Text": [
+          "Water spray",
+          "Alcohol-resistant foam",
+          "Carbon dioxide (CO2)",
+          "Dry chemical"
+        ]
+      }
+    ],
+    "Unsuitable_Media": [
+      {
+        "Text": [
+          "None known."
+        ]
+      }
+    ],
+    "Specific_Hazards": [
+      {
+        "Text": [
+          "Exposure to combustion products may be a hazard to health."
+        ]
+      }
+    ],
+    "Hazardous_Combustion_Products": [
+      {
+        "Text": [
+          "Carbon oxides"
+        ]
+      }
+    ],
+    "Protective_Equipment": [
+      {
+        "Text": [
+          "In the event of fire, wear self-contained breathing apparatus.",
+          "Use personal protective equipment."
+        ]
+      }
+    ],
+    "Firefighting_Procedures": [
+      {
+        "Text": [
+          "Use extinguishing measures that are appropriate to local circumstances and the surrounding environment.",
+          "Use water spray to cool unopened containers.",
+          "Remove undamaged containers from fire area if it is safe to do so.",
+          "Evacuate area."
+        ]
+      }
+    ]
+  }
+}
